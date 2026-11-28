@@ -22,10 +22,10 @@
     \|x + y\|_\iota \le \max(\|x\|_\iota, \|y\|_\iota)
     $$
     가 성립한다 (공통 거듭제곱 인자를 묶어 내어 직접 유도 — 덧셈을 아무리 많이 해도 $N$배가 붙지 않고 최댓값 $1$ 안에 그대로 머무는 기적 같은 성질)
-  - 초거리 행렬식 부등식: $n \times n$ 행렬 $A$의 모든 성분이 $\|A_{ij}\|_\iota \le 1$을 만족하면, 라이프니츠 전개 $\det A = \sum_{\pi \in S_n} \operatorname{sgn}(\pi)\prod_i A_{i, \pi(i)}$에 초거리 삼각부등식을 적용해 즉시 $\|\det A\|_\iota \le 1$을 얻는다.
+  - 초거리 행렬식 부등식: $n \times n$ 행렬 $A$의 모든 성분이 $\|A_{ij}\|_\iota \le 1$을 만족하면, 라이프니츠 전개 $\det A = \sum_{\pi \in S_n} \mathrm{sgn}(\pi)\prod_i A_{i, \pi(i)}$에 초거리 삼각부등식을 적용해 즉시 $\|\det A\|_\iota \le 1$을 얻는다.
   - **르장드르 팩토리얼 부치 공식**: $v_p(m!) = \sum_{k=1}^\infty \lfloor m / p^k \rfloor = \frac{m - s_p(m)}{p - 1} < \frac{m}{p - 1}$, 따라서 $\|m!\|_p \approx p^{-m/(p-1)}$
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
-  - [`main_proof` 제3장](../../main_proof/README.md) 3.3절의 $\iota \mid \ell$, $\mathcal{O}_\iota$, $\|x\|_\iota$ 정의와, **정리 3.4 증명 Step 2에서** 내적 적분성 $\|\langle \varphi, \varphi'\rangle\|_\iota \le 1$과 초거리 삼각부등식만으로 행렬식 상계 $\|\det v'\|_{\bar{\iota}} \|\operatorname{Gram}(\xi)\|_\iota \|\det v\|_\iota \le 1$을 단번에 도출하는 핵심 단계를 이해할 수 있으며, [`main_proof` 제5장](../../main_proof/README.md) 5.1절 명제 5.1(3)의 팩토리얼 부치 균형 계산도 대비된다.
+  - [`main_proof` 제3장](../../main_proof/README.md) 3.3절의 $\iota \mid \ell$, $\mathcal{O}_\iota$, $\|x\|_\iota$ 정의와, **정리 3.4 증명 Step 2에서** 내적 적분성 $\|\langle \varphi, \varphi'\rangle\|_\iota \le 1$과 초거리 삼각부등식만으로 행렬식 상계 $\|\det v'\|_{\bar{\iota}} \|\mathrm{Gram}(\xi)\|_\iota \|\det v\|_\iota \le 1$을 단번에 도출하는 핵심 단계를 이해할 수 있으며, [`main_proof` 제5장](../../main_proof/README.md) 5.1절 명제 5.1(3)의 팩토리얼 부치 균형 계산도 대비된다.
 
 ---
 

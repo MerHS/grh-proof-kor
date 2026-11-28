@@ -17,7 +17,7 @@
   - 무한 자리 $\tau \in \Phi$에서의 최고 가중치 표현인 **바일 가군(Weyl module)** 과 가중치 설정($V_X$는 $\tau \in \Phi_a$에서 가중치 $(a, 0, \dots, 0)$, 그 외 자리에서 $0$; 리프트 지표는 자리별 가중치 $\kappa(\tau) \in \{b, a/x_1\}$와 간극 $\Delta = 2r^8$ 이동을 가짐)
   - 모든 $\ell$-진 매장 $\iota \mid \ell$에서 바일 좌표가 $\mathcal{O}_\iota$에 속하는 **적분 원천 형식(Integral source forms)** $V_X^{\mathrm{int}} \subset V_X^{\mathrm{ram}}$
 - **다룰 정리 및 보조정리**:
-  - 바일 좌표 유리수 내적과 복소 자기동형사상 $\sigma \in \operatorname{Aut}(\mathbb{C})$ 켤레 작용: 바일 기저에서 내적 행렬 $G_0 \in M_{d_0}(\mathbb{Q})$가 유리수 성분이므로 $\sigma \in \operatorname{Aut}(\mathbb{C})$를 취해도 $G_0$는 변하지 않고 좌표에만 $\sigma$가 걸려 제3.3절의 켤레 노름 제곱 $\|\Theta_1 v\|_\sigma^2$ 공리를 정확히 만족한다.
+  - 바일 좌표 유리수 내적과 복소 자기동형사상 $\sigma \in \mathrm{Aut}(\mathbb{C})$ 켤레 작용: 바일 기저에서 내적 행렬 $G_0 \in M_{d_0}(\mathbb{Q})$가 유리수 성분이므로 $\sigma \in \mathrm{Aut}(\mathbb{C})$를 취해도 $G_0$는 변하지 않고 좌표에만 $\sigma$가 걸려 제3.3절의 켤레 노름 제곱 $\|\Theta_1 v\|_\sigma^2$ 공리를 정확히 만족한다.
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제4장](../../main_proof/README.md) 4.1절 마지막 문단의 바일 값 좌표(Weyl-value coordinates) 내적 구조와 4.2절의 적분 부분집합 $V_X^{\mathrm{int}}$ 정의를 완전히 이해할 수 있다.
 

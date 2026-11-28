@@ -41,7 +41,7 @@ $$
 
 홀수 소수 $d$와 $d \nmid a$인 정수를 고정하고, 절반 집합 $H := \left\{1, 2, \dots, \frac{d-1}{2}\right\}$을 생각하자. 각 $k \in H$에 대하여 $ak$를 $d$로 나눈 **최소절대잉여** $r_k \in \left[-\frac{d-1}{2}, \frac{d-1}{2}\right] \setminus \{0\}$ ($ak \equiv r_k \pmod d$)를 택한다.
 - 만약 두 절댓값이 $|r_j| = |r_k|$로 같다면 $r_j = \pm r_k$인데, $j, k \in H$이므로 $j + k < d$이고 $j - k \in (-d, d)$여서 $r_j = -r_k$는 불가능하고 $j = k$여야 한다. 따라서 절댓값들의 집합 $\{|r_1|, \dots, |r_{(d-1)/2}|\}$는 원래 집합 $H$의 재배열이다.
-- 음수인 $r_k < 0$의 개수를 $\mu$라 하면, 모든 식 $ak \equiv \operatorname{sgn}(r_k)|r_k| \pmod d$를 변변 곱했을 때
+- 음수인 $r_k < 0$의 개수를 $\mu$라 하면, 모든 식 $ak \equiv \mathrm{sgn}(r_k)|r_k| \pmod d$를 변변 곱했을 때
   $$
   a^{\frac{d-1}{2}} \left(\frac{d-1}{2}\right)! \equiv (-1)^\mu \left(\frac{d-1}{2}\right)! \pmod d
   $$

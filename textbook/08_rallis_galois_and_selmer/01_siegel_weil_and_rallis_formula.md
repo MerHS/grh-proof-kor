@@ -37,7 +37,7 @@
   - **가짜 리프트 직교 소거 및 단일 단계 높이 상계(정리 7.2)**:
     1. 바일 가군 조밀 프레임 전개로 $U_\vartheta$의 $\ell$-진 적분성($\ell \nmid \mathrm{Nm}(\vartheta)$)과 $U_1$ 노름 증폭 상계 확보(정리 7.2(1)).
     2. 쌍곡 평면 귀납 상승과 등방 영-모드 소거로 모든 가짜 리프트의 $U(V^\circ)$ 주기가 소멸하여 참 리프트 상 $U_\vartheta z$와 직교함 증명(정리 7.2(2)).
-    3. 교환 공식 3회 적용으로 항등식 $\frac{Z_j(1)}{Z_j(\vartheta)} = \frac{\det(\operatorname{pr} U_\vartheta)}{\det(\operatorname{pr} U_1)} \cdot \left(\frac{\mathcal{L}_j(\vartheta)}{\mathcal{L}_j(1)}\right)^{-d_T}$ 도출(정리 7.2(3)).
+    3. 교환 공식 3회 적용으로 항등식 $\frac{Z_j(1)}{Z_j(\vartheta)} = \frac{\det(\mathrm{pr}\, U_\vartheta)}{\det(\mathrm{pr}\, U_1)} \cdot \left(\frac{\mathcal{L}_j(\vartheta)}{\mathcal{L}_j(1)}\right)^{-d_T}$ 도출(정리 7.2(3)).
     4. 임계 $L$-값 곱을 $k/2$개 주 쌍과 $5m$개 분기 쌍으로 쪼개고, 각 주 쌍마다 계수 $1$ 세타 리프트 $\varphi_\vartheta$의 랄리스 4인자 분해를 적용하면 첫째 인자 $\|\varphi_1\|^2$에서 $-\sum s_\infty$가, 넷째 인자(12-복사본 정밀 시험 형식 [`06_cm_theta_and_seesaw/01`단원](../06_cm_theta_and_seesaw/01_cm_elliptic_curves_and_formal_groups.md))에서 $+\sum s_{\mathrm{fin}}$이 나와 **정확히 $-k\cdot\mathrm{dir}$이 높이에 박히는 과정(정리 7.2(4))**.
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제7장](../../main_proof/README.md) **7.2절 전체(정리 7.2 진술과 증명 끝까지)** 를 완벽히 이해할 수 있다.

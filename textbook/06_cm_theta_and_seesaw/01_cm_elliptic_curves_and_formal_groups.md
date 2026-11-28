@@ -32,10 +32,10 @@
 - **도입 동기 및 직관**: 앞 절이 "$p$-진 가분성이 최소한 이만큼은 나온다(상계)"를 주었다면, 제7장의 하계를 만들려면 거꾸로 "가분성이 그보다 더 많이 나오지는 않는다(하계/정밀성)"는 보장도 함께 필요하다. 라그랑주의 네 제곱수 정리로 만든 $6$개 벡터로 이차 교차 간섭을 지우고, **베렌트 희소성으로** 자리 충돌을 최대 한 쌍으로 묶어 $12$개 복사본 위에서 정확한 등호급 하계를 달성한다.
 - **설명할 핵심 개념**:
   - 분수 아이디얼 격자 $\mathfrak{a}_0$ 안의 총길이 $M = p_0 p_1$인 **조밀 프레임(Tight frame)** 과 동시 단원 선형형식 조건
-  - 주기 상수 $\Omega = \exp\left(\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$로 정규화한 대역 적분 진공 데이터 $\theta^\circ$
+  - 주기 상수 $\Omega = \exp\left(\gamma - \mathrm{Re}\,\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$로 정규화한 대역 적분 진공 데이터 $\theta^\circ$
   - 총 이론적 부치 합 $S_p = \sum_{\sigma \in \Phi} v(\pi_p)\sum_{e \in I_p^+}\left(\frac{\kappa(\sigma)}{p^e} - \kappa(-p^e\sigma)\right)_+$와 12-복사본 최소 테일러 부치 $v_{12}(\ell)$
 - **다룰 정리 및 보조정리**:
-  - **차울라-셀베르그 주기 공식(Chowla–Selberg formula)** 과 진공 데이터 적분성(명제 5.2(1)–(2)) (Selberg–Chowla 1967 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 왜 허수 이차체 타원곡선의 실수 주기가 정확히 $\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)$(제2.1절의 상수 $-1 - c_1$)를 품고 있어서 나중에 제5.4절에서 해석적 상수 $c_1$을 감쪽같이 지워 주는지 그 산술적 기원을 설명한다.
+  - **차울라-셀베르그 주기 공식(Chowla–Selberg formula)** 과 진공 데이터 적분성(명제 5.2(1)–(2)) (Selberg–Chowla 1967 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 왜 허수 이차체 타원곡선의 실수 주기가 정확히 $\gamma - \mathrm{Re}\,\frac{L'}{L}(1, \chi_K)$(제2.1절의 상수 $-1 - c_1$)를 품고 있어서 나중에 제5.4절에서 해석적 상수 $c_1$을 감쪽같이 지워 주는지 그 산술적 기원을 설명한다.
   - **카츠 미분 가분성 극한 및 12-복사본 정밀성(명제 5.2(3))**: 페케테 보조정리(열가법 수열의 극한), $\mathbb{Z}_p$ 위 네 제곱수 합을 이용한 $\sum_{c=0}^5 \delta_c^2 = 0$ ($\delta_0 = 1$) 치환, 그리고 [`03_algebraic_number_theory/03`단원](../03_algebraic_number_theory/03_behrend_sets_and_siegel_walfisz.md)의 $\Phi_b$ 베렌트 희소성(각 자리가 최대 하나의 수반 자리 $(-p^e)\tau$와만 가깝게 만날 수 있음)을 결합하여 $v_p(\ell!) + v_{12}(\ell) \le S_p + 2\sum_\tau v_p(B_\tau)$를 달성하는 명시적 시험 데이터의 존재성을 보인다.
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제5장](../../main_proof/README.md) **5.1절 전체(명제 5.1 ~ 명제 5.2 증명 끝까지)** 와, [`main_proof` 제7장](../../main_proof/README.md) 7.2절 정리 7.2(4) 증명에서 12-복사본 정밀 하계가 $+\sum_\sigma s_{\mathrm{fin}}(\kappa(\sigma), \sigma)$를 높이에 주입하는 원리를 이해할 수 있다.

@@ -17,7 +17,7 @@
   - **이산 계열 표현(Discrete series representation)** 의 최저 $K$-타입 행렬 계수 $\Phi_l(g)$와 가중치 간극 가우시안 $Q_w(X)$
   - 1차 허수 위상 진동을 죽여 적분 상쇄를 막는 교대 이차형식 기반 위치 고정 부분군 $R$
 - **다룰 정리 및 보조정리**:
-  - **행렬 계수 비콤팩트 감쇠 및 라플라스 주기 하계(명제 6.2(1)–(2))** (Harish-Chandra 1966, Flensted-Jensen 1980 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 유니타리 항등식 $g \operatorname{diag}(\varepsilon) g^H = \operatorname{diag}(\varepsilon)$과 극분해로부터 비콤팩트 감쇠를 얻고, 항등원 근방의 원뿔 부등식 $\|\theta(s)\| \le 2\operatorname{Re}\theta(s) + 6\beta^{-50N}G(s)$와 큰 공·작은 공 덮개 비교로 라플라스 주기 적분의 양수 하계를 증명하는 논리 해설.
+  - **행렬 계수 비콤팩트 감쇠 및 라플라스 주기 하계(명제 6.2(1)–(2))** (Harish-Chandra 1966, Flensted-Jensen 1980 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 유니타리 항등식 $g \mathrm{diag}(\varepsilon) g^H = \mathrm{diag}(\varepsilon)$과 극분해로부터 비콤팩트 감쇠를 얻고, 항등원 근방의 원뿔 부등식 $\|\theta(s)\| \le 2\mathrm{Re}\,\theta(s) + 6\beta^{-50N}G(s)$와 큰 공·작은 공 덮개 비교로 라플라스 주기 적분의 양수 하계를 증명하는 논리 해설.
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제6장](../../main_proof/README.md) **6.2절 명제 6.2(1)–(2)의 진술과 증명을** 이해할 수 있다.
 

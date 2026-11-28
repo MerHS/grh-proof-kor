@@ -26,13 +26,13 @@
 
 ---
 
-## 2. 아이디얼 유군($\operatorname{Cl}(\mathcal{O}_K)$), 상이 아이디얼, 근판별식($\mathrm{rd}_E$)
+## 2. 아이디얼 유군($\mathrm{Cl}(\mathcal{O}_K)$), 상이 아이디얼, 근판별식($\mathrm{rd}_E$)
 
 - **도입 동기 및 직관**: 소 아이디얼 $I_i$ 자체는 한 원소의 배수(주 아이디얼)가 아닐 수 있지만, 유군이라는 유한개의 방 안에 충분히 많은 소 아이디얼들을 집어넣으면 같은 방에 들어간 두 아이디얼이 짝을 이루어 **단일 원소 $\bar{\pi}_M \in \mathcal{O}_K$로 생성되는 주 아이디얼을** 만들어 낸다.
 - **설명할 핵심 개념**:
-  - 주 아이디얼이 아닌 정도를 측정하는 몫군인 **아이디얼 유군(Ideal class group)** $\operatorname{Cl}(\mathcal{O}_K)$와 유수(Class number) $h_K := |\operatorname{Cl}(\mathcal{O}_K)|$ ($I \bar{I} = (p)$이므로 유군 안에서 $[\bar{I}] = [I]^{-1}$)
+  - 주 아이디얼이 아닌 정도를 측정하는 몫군인 **아이디얼 유군(Ideal class group)** $\mathrm{Cl}(\mathcal{O}_K)$와 유수(Class number) $h_K := |\mathrm{Cl}(\mathcal{O}_K)|$ ($I \bar{I} = (p)$이므로 유군 안에서 $[\bar{I}] = [I]^{-1}$)
   - 수체 격자의 기본 평행육면체 부피 제곱인 판별식 $|d_E|$와 차원당 평균 길이 척도인 **근판별식(Root discriminant)** $\mathrm{rd}_E := |d_E|^{1/[E:\mathbb{Q}]}$
-  - 대각합 쌍대 격자와의 차이를 재는 **상대 상이 아이디얼(Relative different ideal)** $\mathfrak{D}_{E/K}$ (원분 다항식의 미분 $\Phi_{q_1}'(\zeta_{q_1})$으로 생성됨)과 주기 상수 $\Omega := \exp\left(\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$
+  - 대각합 쌍대 격자와의 차이를 재는 **상대 상이 아이디얼(Relative different ideal)** $\mathfrak{D}_{E/K}$ (원분 다항식의 미분 $\Phi_{q_1}'(\zeta_{q_1})$으로 생성됨)과 주기 상수 $\Omega := \exp\left(\gamma - \mathrm{Re}\,\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E}$
 - **다룰 정리 및 보조정리**:
   - 아이디얼 유군의 유한성(민코프스키 격자점 정리 — [`appendix/02`](../../appendix/02_algebra_and_geometry_theorems/README.md) 연계) 및 유군 비둘기집 구성: 서로 다른 $h_K + 1$개의 완전분해 소수 $(p_i) = I_i J_i$ ($J_i = \bar{I}_i$)를 뽑으면 비둘기집 원리에 의해 $i \neq j$가 존재해 $[I_i] = [I_j]$이고, 따라서 $[I_i J_j] = [I_i][I_j]^{-1} = 1$이므로 $I_i J_j = (\bar{\pi}_M)$은 주 아이디얼이며 $\bar{\pi}_M \pi_M = p_i p_j = M$을 만족한다.
   - 탑 판별식 공식과 근판별식 범위: $\gcd(q_1, d) = 1$인 $E = K(\zeta_{q_1})$에서 $\Phi_{q_1}'(\zeta_{q_1}) = T(s)\zeta_{q_1}^{T(s)-1}\Phi_{q_0}'(\zeta_{q_1}^{T(s)})$를 이용해 $\mathrm{rd}_E \in [x^{10}, x^{12}]$ 및 $1 \le \mathrm{rd}_E \le q_1 d$임을 확인한다

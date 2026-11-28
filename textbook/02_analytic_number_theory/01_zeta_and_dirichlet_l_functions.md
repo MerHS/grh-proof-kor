@@ -13,13 +13,13 @@
 
 - **도입 동기 및 직관**: $(1 + 2^{-s} + 4^{-s} + \cdots)(1 + 3^{-s} + 9^{-s} + \cdots)(1 + 5^{-s} + \cdots)$의 괄호를 전개할 때, 모든 자연수 $n = 2^a 3^b 5^c \cdots$가 단 한 번씩만 빠짐없이 만들어지는 장면을 보여 주며, 오일러 곱이 곧 '산술의 기본 정리의 해석학적 초상화'임을 각인시킨다.
 - **설명할 핵심 개념**:
-  - $\operatorname{Re}(s) > 1$에서의 리만 제타 급수 수렴성(적분 판정법 $\int_1^\infty x^{-\sigma}\,dx = \frac{1}{\sigma - 1}$ 비교)과 **오일러 곱(Euler product)** 항등식
+  - $\mathrm{Re}(s) > 1$에서의 리만 제타 급수 수렴성(적분 판정법 $\int_1^\infty x^{-\sigma}\,dx = \frac{1}{\sigma - 1}$ 비교)과 **오일러 곱(Euler product)** 항등식
   - $s = 1$ 근처에서의 극점 거동과 **오일러-마스케로니 상수(Euler–Mascheroni constant)** $\gamma := \lim_{N \to \infty}\left(\sum_{n=1}^N \frac{1}{n} - \log N\right) \approx 0.5772$
   - 전해석 보정 함수 $E_1(s) := (s - 1)\zeta(s)$의 $s = 1$ 테일러 전개: $E_1(1) = 1$, $E_1'(1) = \gamma \implies \frac{E_1'}{E_1}(1) = \gamma$
 - **다룰 정리 및 보조정리**:
-  - 오일러 곱 수렴 및 $\operatorname{Re}(s) > 1$ 무영점성: $\operatorname{Re}(s) > 1$에서 무한 곱이 $0$ 아닌 값으로 수렴하므로 $\zeta(s) \neq 0$이다
+  - 오일러 곱 수렴 및 $\mathrm{Re}(s) > 1$ 무영점성: $\mathrm{Re}(s) > 1$에서 무한 곱이 $0$ 아닌 값으로 수렴하므로 $\zeta(s) \neq 0$이다
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
-  - [`main_proof` 제2장](../../main_proof/README.md) 2.1절에서 $q = 1$일 때 $\frac{E_1'}{E_1}(1) = \gamma$를 대입하여 상수 $c_1 = -1 - \left(\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)\right)$를 유도하는 식(이후 제3~5장에서 주기 상수 $\Omega$와 정확히 상쇄되는 상수)을 완전히 이해할 수 있다.
+  - [`main_proof` 제2장](../../main_proof/README.md) 2.1절에서 $q = 1$일 때 $\frac{E_1'}{E_1}(1) = \gamma$를 대입하여 상수 $c_1 = -1 - \left(\gamma - \mathrm{Re}\,\frac{L'}{L}(1, \chi_K)\right)$를 유도하는 식(이후 제3~5장에서 주기 상수 $\Omega$와 정확히 상쇄되는 상수)을 완전히 이해할 수 있다.
 
 ---
 
@@ -36,7 +36,7 @@
     \frac{1}{\varphi(q)}\sum_{\psi \bmod q} \psi(n) = \mathbf{1}_{n \equiv 1 \pmod q}
     $$
     가 성립한다 (유한 아벨군 지표 합에서 비자명 원소를 곱해도 합이 불변임을 이용해 직접 증명)
-  - 유도 지표의 오일러 곱 변환 공식: $q \mid q_0$일 때 추가된 소인수 $p \mid q_0, p \nmid q$에서의 오일러 인자만 빠지므로 $\operatorname{Re}(s) > 0$ 전체(유리형 연속 후)에서 $L(s, \tilde{\chi}) = L(s, \chi)\prod_{p \mid q_0, p \nmid q}(1 - \chi(p)p^{-s})$가 성립한다
+  - 유도 지표의 오일러 곱 변환 공식: $q \mid q_0$일 때 추가된 소인수 $p \mid q_0, p \nmid q$에서의 오일러 인자만 빠지므로 $\mathrm{Re}(s) > 0$ 전체(유리형 연속 후)에서 $L(s, \tilde{\chi}) = L(s, \chi)\prod_{p \mid q_0, p \nmid q}(1 - \chi(p)p^{-s})$가 성립한다
   - 이차 비틀림 비주지표 보조정리: 홀수 소수 $d \neq 2$와 $\gcd(q, d) = 1$에 대해 $\psi \bmod q$와 르장드르 지표 $\chi_K = (\cdot / d)$의 곱 $\psi\chi_K$는 법 $qd$에서 **절대 주지표가 될 수 없다** (중국인의 나머지 정리로 $n \equiv 1 \pmod q$이고 $\chi_K(n) = -1$인 $n$을 잡아 직접 증명)
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제2장](../../main_proof/README.md) 2.1절 정리 2.1(1) 증명에서 지표 직교성으로 $\lambda_{d,q}(n)$을 펼치고 왜 $\psi = 1$만 극점 항을 주는지 이해할 수 있으며, [`main_proof` 제4장](../../main_proof/README.md) 4.3절 최종 완결 증명의 유도 지표 $\tilde{\chi}$ 환원 논리를 완벽히 이해할 수 있다.
@@ -52,6 +52,6 @@
 - **다룰 정리 및 보조정리**:
   - **리만 $\zeta$-함수 및 디리클레 $L$-함수의 해석적 연속과 함수방정식** (Riemann 1859, Hurwitz 1882 — 구체적 포아송 합·세타 함수 증명은 [`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계):
     1. $\Lambda(s) = \Lambda(1 - s)$는 $s = 0, 1$에서의 단순극점을 제외하면 전해석이며, $\zeta(0) = -\frac{1}{2} \neq 0$이다.
-    2. 임의의 법 $N$의 디리클레 지표 $\chi$와 $\operatorname{Re}(s) \neq 0, s \neq 1$인 $s$에 대해, $L(s, \chi) = 0$이면 $\gamma_\chi(s) = 0$이거나 $L(1 - s, \chi^{-1}) = 0$이다(비원시 지표의 유한 오일러 인자 비율은 허수축 $\operatorname{Re}(s) = 0$ 밖에서 영점도 극점도 없음).
+    2. 임의의 법 $N$의 디리클레 지표 $\chi$와 $\mathrm{Re}(s) \neq 0, s \neq 1$인 $s$에 대해, $L(s, \chi) = 0$이면 $\gamma_\chi(s) = 0$이거나 $L(1 - s, \chi^{-1}) = 0$이다(비원시 지표의 유한 오일러 인자 비율은 허수축 $\mathrm{Re}(s) = 0$ 밖에서 영점도 극점도 없음).
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - **🎯 [`main_proof` 제1장 전체(`01_introduction_and_main_results.md`: 정리 1.1, 정리 1.2, 명제 1.3의 증명 처음부터 마지막 줄까지)]를 100% 자력으로 읽고 이해할 수 있다.**

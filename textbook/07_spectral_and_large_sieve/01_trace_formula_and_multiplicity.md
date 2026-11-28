@@ -16,7 +16,7 @@
   - 유한체 행렬군 $GL_r(\mathbb{F}_q)$의 켤레류와 특성다항식 분류, **그린 커스피달 지표(Green's cuspidal character)** (Green 1955 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계) 및 중심 멱등원 $e_0 = \sum_c e_c$
   - 주레벨 밖의 분해 자리들이 생성하는 **구면 헤케 대수(Spherical Hecke algebra)** 의 가환 작용
 - **다룰 정리 및 보조정리**:
-  - **나쁜 타입의 희귀성 부등식(정리 6.5(3))**: $\mathbb{F}_q$ 위 차수 $r$인 일계수 다항식 $q^r$개 중 비-허용 다항식은 기껏해야 $(1 + q_2 + r)q^{r-1}$개뿐이고 원시 기약 다항식은 최소 $\varphi(q^r - 1)/r$개 존재하므로, 그린 중심 멱등원의 항등원 계수 합집합 경계를 통해 $p_i \ge b^{10}$에서 $\operatorname{Re}((1 - e_{p_i})(1)) \le \frac{1}{2b^8}$이 성립함을 보인다(대부분의 스펙트럼이 '좋은 형식'임).
+  - **나쁜 타입의 희귀성 부등식(정리 6.5(3))**: $\mathbb{F}_q$ 위 차수 $r$인 일계수 다항식 $q^r$개 중 비-허용 다항식은 기껏해야 $(1 + q_2 + r)q^{r-1}$개뿐이고 원시 기약 다항식은 최소 $\varphi(q^r - 1)/r$개 존재하므로, 그린 중심 멱등원의 항등원 계수 합집합 경계를 통해 $p_i \ge b^{10}$에서 $\mathrm{Re}((1 - e_{p_i})(1)) \le \frac{1}{2b^8}$이 성립함을 보인다(대부분의 스펙트럼이 '좋은 형식'임).
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제6장](../../main_proof/README.md) 6.1절 명제 6.1 증명(1)~(2) 도입부와 **6.4절 정리 6.5(3)의 증명 전체를** 이해할 수 있다.
 
@@ -29,7 +29,7 @@
   - 초커스피달 시험함수에 대한 **단순 아서-셀베르그 대각합 공식(Simple Arthur–Selberg trace formula)** 비교 원리(타원 궤도 적분과 부호수 무관 안정 이산 계열 지표 일치)
   - 완전 정부호 공간 $W_m$ 위의 격자 **종 질량(Genus mass)** $\mathrm{mass}_r$과 무한 자리 바일 차원 곱 $\mathrm{deg} := \prod_{v \in \Phi} d(w_v)$
 - **다룰 정리 및 보조정리**:
-  - **좋은 형식 공간 중복도 일치 및 차원 상계(명제 6.1)** (Arthur–Clozel 1989, Labesse 2011 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 모든 교차 헤케 연산자 $T$에 대해 $\operatorname{Tr}(T \mid V_{\mathrm{good}}(Y_0)) = \operatorname{Tr}(T \mid V_{\mathrm{good}}(W_m))$이므로 뉴턴 항등식(거듭제곱 대각합이 특성다항식 계수를 결정함)과 라그랑주 보간 사영에 의해 두 공간은 동형이며, [`05_unitary_modular_forms_overview/01`단원](../05_unitary_modular_forms_overview/01_hermitian_chains_and_unitary_groups.md)의 자유 레벨 성질에 의해
+  - **좋은 형식 공간 중복도 일치 및 차원 상계(명제 6.1)** (Arthur–Clozel 1989, Labesse 2011 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 모든 교차 헤케 연산자 $T$에 대해 $\mathrm{Tr}(T \mid V_{\mathrm{good}}(Y_0)) = \mathrm{Tr}(T \mid V_{\mathrm{good}}(W_m))$이므로 뉴턴 항등식(거듭제곱 대각합이 특성다항식 계수를 결정함)과 라그랑주 보간 사영에 의해 두 공간은 동형이며, [`05_unitary_modular_forms_overview/01`단원](../05_unitary_modular_forms_overview/01_hermitian_chains_and_unitary_groups.md)의 자유 레벨 성질에 의해
     $$
     d_T = \dim_{\mathbb{C}} V_{\mathrm{good}}(W_m) \le \dim_{\mathbb{C}} V_{\mathrm{prin}}(W_m) = |\mathfrak{G}| \cdot \mathrm{deg} \cdot \mathrm{mass}_r
     $$

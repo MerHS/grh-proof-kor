@@ -21,10 +21,10 @@
 임의의 복소수 $z = x + iy$ (단, $x, y \in \mathbb{R}$)는 복소평면 위의 점 $(x, y)$, 혹은 원점에서 $(x, y)$를 가리키는 평면 벡터에 일대일로 대응한다. 이때 가로 좌표 $x$를 $z$의 **실수부(Real part)**, 세로 좌표 $y$를 $z$의 **허수부(Imaginary part)라** 부르고 기호로 다음과 같이 쓴다.
 
 $$
-\operatorname{Re}(x + iy) = x, \qquad \operatorname{Im}(x + iy) = y
+\mathrm{Re}(x + iy) = x, \qquad \mathrm{Im}(x + iy) = y
 $$
 
-허수부 $\operatorname{Im}(z)$는 $iy$가 아니라 $i$ 앞에 붙은 **실수 계수 $y$ 자체임에** 주의하자. 실제로 점 $(x, y)$에 대응하는 복소수 $x + iy$에 $i$를 곱해 보면
+허수부 $\mathrm{Im}(z)$는 $iy$가 아니라 $i$ 앞에 붙은 **실수 계수 $y$ 자체임에** 주의하자. 실제로 점 $(x, y)$에 대응하는 복소수 $x + iy$에 $i$를 곱해 보면
 
 $$
 i(x + iy) = ix + i^2 y = -y + ix
@@ -32,16 +32,16 @@ $$
 
 가 되어 새로운 좌표 $(-y, x)$로 이동한다. 고등학교 기하와 벡터에서 배운 두 평면 벡터 $(x, y)$와 $(-y, x)$의 내적을 계산하면 $x(-y) + y(x) = 0$이므로 두 벡터는 정확히 수직이며, 원점으로부터의 거리도 $\sqrt{(-y)^2 + x^2} = \sqrt{x^2 + y^2}$로 동일하다. 즉, 대수적 규칙 $i^2 = -1$은 2차원 평면의 $90^\circ$ 회전 기하학과 한 치의 오차도 없이 일치한다.
 
-> **기호 관례 안내 ($z = x + iy$ 와 $s = \sigma + it$)**: 일반 복소해석학에서는 복소수 변수를 주로 $z = x + iy$로 쓰지만, 해석적 정수론에서는 1859년 베른하르트 리만의 원전 논문 이래로 제타 함수와 $L$-함수의 복소수 변수를 $s = \sigma + it$ (단, $\sigma = \operatorname{Re}(s) \in \mathbb{R}$, $t = \operatorname{Im}(s) \in \mathbb{R}$)로 표기하는 전통을 따른다. 본 교재와 [`main_proof/`](../../main_proof/README.md) 역시 이 표준 기호를 사용한다.
+> **기호 관례 안내 ($z = x + iy$ 와 $s = \sigma + it$)**: 일반 복소해석학에서는 복소수 변수를 주로 $z = x + iy$로 쓰지만, 해석적 정수론에서는 1859년 베른하르트 리만의 원전 논문 이래로 제타 함수와 $L$-함수의 복소수 변수를 $s = \sigma + it$ (단, $\sigma = \mathrm{Re}(s) \in \mathbb{R}$, $t = \mathrm{Im}(s) \in \mathbb{R}$)로 표기하는 전통을 따른다. 본 교재와 [`main_proof/`](../../main_proof/README.md) 역시 이 표준 기호를 사용한다.
 
 ### 1.2 리만 가설의 지리학: 우반평면, 임계띠, 임계선, 그리고 거울 대칭 $s \mapsto 1 - s$
 
-복소평면에서 실수부 $\sigma = \operatorname{Re}(s)$에 부등식이나 등식 조건을 걸면 세로 방향으로 끝없이 뻗은 직선이나 영역이 만들어진다. 리만 가설 증명의 무대가 되는 네 가지 핵심 구역을 익혀 두자.
+복소평면에서 실수부 $\sigma = \mathrm{Re}(s)$에 부등식이나 등식 조건을 걸면 세로 방향으로 끝없이 뻗은 직선이나 영역이 만들어진다. 리만 가설 증명의 무대가 되는 네 가지 핵심 구역을 익혀 두자.
 
-1. **절대수렴 반평면($\operatorname{Re}(s) > 1$)**: 세로 직선 $\sigma = 1$의 오른쪽 영역이다. 이곳에서는 무한급수 $\sum_{n=1}^{\infty} n^{-s}$가 안전하게 수렴하며 영점이 전혀 존재하지 않는다.
-2. **임계띠(Critical strip, $0 < \operatorname{Re}(s) < 1$)**: 허수축 $\sigma = 0$과 직선 $\sigma = 1$ 사이에 끼어 있는 폭 $1$짜리 무한 수직 띠 영역이다. 디리클레 $L$-함수의 모든 비자명 영점(Nontrivial zero)들이 서식하는 핵심 지대이다.
-3. **임계선(Critical line, $\operatorname{Re}(s) = \frac{1}{2}$)**: 임계띠의 정중앙을 세로로 가르는 직선이다. 일반화 리만 가설은 임계띠 안의 모든 영점이 예외 없이 이 가느다란 직선 위에 정렬되어 있다고 주장한다.
-4. **우반평면(Right half-plane, $\operatorname{Re}(s) > \frac{1}{2}$)**: 임계선 $\sigma = \frac{1}{2}$의 오른쪽 절반 전체 영역이다.
+1. **절대수렴 반평면($\mathrm{Re}(s) > 1$)**: 세로 직선 $\sigma = 1$의 오른쪽 영역이다. 이곳에서는 무한급수 $\sum_{n=1}^{\infty} n^{-s}$가 안전하게 수렴하며 영점이 전혀 존재하지 않는다.
+2. **임계띠(Critical strip, $0 < \mathrm{Re}(s) < 1$)**: 허수축 $\sigma = 0$과 직선 $\sigma = 1$ 사이에 끼어 있는 폭 $1$짜리 무한 수직 띠 영역이다. 디리클레 $L$-함수의 모든 비자명 영점(Nontrivial zero)들이 서식하는 핵심 지대이다.
+3. **임계선(Critical line, $\mathrm{Re}(s) = \frac{1}{2}$)**: 임계띠의 정중앙을 세로로 가르는 직선이다. 일반화 리만 가설은 임계띠 안의 모든 영점이 예외 없이 이 가느다란 직선 위에 정렬되어 있다고 주장한다.
+4. **우반평면(Right half-plane, $\mathrm{Re}(s) > \frac{1}{2}$)**: 임계선 $\sigma = \frac{1}{2}$의 오른쪽 절반 전체 영역이다.
 
 ```mermaid
 flowchart LR
@@ -53,7 +53,7 @@ flowchart LR
     Axis1 --- Conv["절대수렴 영역<br>Re(s) &gt; 1"]
 ```
 
-왜 하필 $\operatorname{Re}(s) = \frac{1}{2}$이 대칭의 중심이 될까? 주증명 제1장에서 완비된 $L$-함수는 변수 $s$를 $1 - s$로 바꾸어도 함수의 영점 여부가 보존되는 함수방정식 대칭성을 갖는다. $s = \sigma + it$를 변환 $s \mapsto 1 - s$에 대입해 보자.
+왜 하필 $\mathrm{Re}(s) = \frac{1}{2}$이 대칭의 중심이 될까? 주증명 제1장에서 완비된 $L$-함수는 변수 $s$를 $1 - s$로 바꾸어도 함수의 영점 여부가 보존되는 함수방정식 대칭성을 갖는다. $s = \sigma + it$를 변환 $s \mapsto 1 - s$에 대입해 보자.
 
 $$
 1 - s = 1 - (\sigma + it) = (1 - \sigma) + i(-t)
@@ -62,28 +62,28 @@ $$
 따라서 실수부는 다음과 같은 반사 공식을 만족한다.
 
 $$
-\operatorname{Re}(1 - s) = 1 - \operatorname{Re}(s)
+\mathrm{Re}(1 - s) = 1 - \mathrm{Re}(s)
 $$
 
 예를 들어 임계띠 왼쪽에 있는 점 $\sigma = 0.2$는 $1 - 0.2 = 0.8$로 보내지고, 오른쪽에 있는 점 $\sigma = 0.7$은 $1 - 0.7 = 0.3$으로 보내진다. 변환 전후에 가로 위치가 바뀌지 않는 중심축은 $\sigma = 1 - \sigma$, 즉 정확히 **임계선** $\sigma = \frac{1}{2}$이다.
 
-이 단순한 산술에서 주증명 제1장 명제 1.3의 핵심 부등식 논리가 바로 나온다. 만약 어떤 점 $s$와 그 대칭점 $1 - s$가 둘 다 우반평면 $\operatorname{Re}(z) > \frac{1}{2}$에 놓일 수 없다면, 두 부등식
+이 단순한 산술에서 주증명 제1장 명제 1.3의 핵심 부등식 논리가 바로 나온다. 만약 어떤 점 $s$와 그 대칭점 $1 - s$가 둘 다 우반평면 $\mathrm{Re}(z) > \frac{1}{2}$에 놓일 수 없다면, 두 부등식
 
 $$
-\operatorname{Re}(s) \le \frac{1}{2}, \qquad \operatorname{Re}(1 - s) = 1 - \operatorname{Re}(s) \le \frac{1}{2}
+\mathrm{Re}(s) \le \frac{1}{2}, \qquad \mathrm{Re}(1 - s) = 1 - \mathrm{Re}(s) \le \frac{1}{2}
 $$
 
-이 동시에 성립해야 한다. 두 번째 부등식을 이항하면 $\operatorname{Re}(s) \ge \frac{1}{2}$이므로, $\frac{1}{2} \le \operatorname{Re}(s) \le \frac{1}{2}$에 의해 $\operatorname{Re}(s) = \frac{1}{2}$이 필연적으로 강제된다.
+이 동시에 성립해야 한다. 두 번째 부등식을 이항하면 $\mathrm{Re}(s) \ge \frac{1}{2}$이므로, $\frac{1}{2} \le \mathrm{Re}(s) \le \frac{1}{2}$에 의해 $\mathrm{Re}(s) = \frac{1}{2}$이 필연적으로 강제된다.
 
 ### 1.3 켤레복소수, 절댓값, 극형식
 
 복소수 $z = x + iy$ ($x, y \in \mathbb{R}$)에 대하여 허수부의 부호만 반대로 바꾼 복소수를 **켤레복소수(Complex conjugate)라** 하며 $\bar{z}$로 표기한다. 기하학적으로 $\bar{z}$는 점 $(x, y)$를 가로축(실수축)에 대해 상하 대칭이동한 점 $(x, -y)$이다.
 
 $$
-\bar{z} := x - iy, \qquad \operatorname{Re}(z) = \frac{z + \bar{z}}{2}, \qquad \operatorname{Im}(z) = \frac{z - \bar{z}}{2i}
+\bar{z} := x - iy, \qquad \mathrm{Re}(z) = \frac{z + \bar{z}}{2}, \qquad \mathrm{Im}(z) = \frac{z - \bar{z}}{2i}
 $$
 
-특히 어떤 복소수 $z$가 실수일 필요충분조건은 $\operatorname{Im}(z) = 0$, 즉 $z = \bar{z}$이다.
+특히 어떤 복소수 $z$가 실수일 필요충분조건은 $\mathrm{Im}(z) = 0$, 즉 $z = \bar{z}$이다.
 
 원점 $(0, 0)$에서 점 $(x, y)$까지의 피타고라스 거리를 복소수 $z$의 **절댓값(Modulus 또는 Absolute value)** 또는 크기라 부르고 $|z|$로 쓴다. $z$와 $\bar{z}$를 곱하면 합차 공식에 의해 허수부가 깔끔하게 사라지면서 거리 제곱이 튀어나온다.
 
@@ -141,11 +141,11 @@ $$
    $$
 
 **증명.**
-(1) 기하학적으로 원점에서 $z$를 거쳐 $z + w$로 가는 삼각형에서 한 변의 길이 $|z + w|$는 나머지 두 변의 길이 합 $|z| + |w|$를 넘을 수 없다. 대수적으로도 임의의 복소수 $\alpha$에 대해 $\operatorname{Re}(\alpha) \le \sqrt{(\operatorname{Re}\alpha)^2 + (\operatorname{Im}\alpha)^2} = |\alpha|$임을 이용하면 깔끔하게 증명된다.
+(1) 기하학적으로 원점에서 $z$를 거쳐 $z + w$로 가는 삼각형에서 한 변의 길이 $|z + w|$는 나머지 두 변의 길이 합 $|z| + |w|$를 넘을 수 없다. 대수적으로도 임의의 복소수 $\alpha$에 대해 $\mathrm{Re}(\alpha) \le \sqrt{(\mathrm{Re}\,\alpha)^2 + (\mathrm{Im}\,\alpha)^2} = |\alpha|$임을 이용하면 깔끔하게 증명된다.
 $$
 \begin{aligned}
 |z + w|^2 &= (z + w)(\bar{z} + \bar{w}) = z\bar{z} + (z\bar{w} + \overline{z\bar{w}}) + w\bar{w} \\
-&= |z|^2 + 2\operatorname{Re}(z\bar{w}) + |w|^2 \\
+&= |z|^2 + 2\mathrm{Re}(z\bar{w}) + |w|^2 \\
 &\le |z|^2 + 2|z\bar{w}| + |w|^2 = |z|^2 + 2|z||w| + |w|^2 = \big(|z| + |w|\big)^2
 \end{aligned}
 $$
@@ -202,15 +202,15 @@ $$
 모든 복소수 $z \in \mathbb{C}$에 대하여 다음이 성립한다.
 
 $$
-|e^z| = e^{\operatorname{Re}(z)} > 0
+|e^z| = e^{\mathrm{Re}(z)} > 0
 $$
 
 따라서 복소평면 전체에서 $e^z \neq 0$이다(복소지수함수는 영점을 단 하나도 갖지 않는다).
 
 **증명.**
-$z = x + iy$ ($x = \operatorname{Re}(z), y = \operatorname{Im}(z) \in \mathbb{R}$)로 놓자. 실수 지수함수는 항상 양수($e^x > 0$)이므로 정리 1.1(2)와 $|e^{iy}| = 1$에 의해
+$z = x + iy$ ($x = \mathrm{Re}(z), y = \mathrm{Im}(z) \in \mathbb{R}$)로 놓자. 실수 지수함수는 항상 양수($e^x > 0$)이므로 정리 1.1(2)와 $|e^{iy}| = 1$에 의해
 $$
-|e^z| = |e^x \cdot e^{iy}| = |e^x| \cdot |e^{iy}| = e^x \cdot 1 = e^{\operatorname{Re}(z)} > 0
+|e^z| = |e^x \cdot e^{iy}| = |e^x| \cdot |e^{iy}| = e^x \cdot 1 = e^{\mathrm{Re}(z)} > 0
 $$
 이다. 절댓값이 $0$보다 엄격히 크므로 $e^z$는 절대 $0$이 될 수 없다. $\square$
 
@@ -280,13 +280,13 @@ $$
 
 이다. 이 분해식 하나에 제타 함수와 $L$-함수를 움직이는 두 가지 물리적 역할이 고스란히 담겨 있다.
 
-1. **실수부 $\sigma = \operatorname{Re}(s)$는 막대기의 길이(진폭 감쇠)만 결정한다**:
+1. **실수부 $\sigma = \mathrm{Re}(s)$는 막대기의 길이(진폭 감쇠)만 결정한다**:
    $|e^{-it\log n}| = 1$이므로 $n^{-s}$의 절댓값은 허수부 $t$와 완전히 무관하게 오직 실수부 $\sigma$만으로 결정된다.
    $$
-   |n^{-s}| = n^{-\sigma} = \frac{1}{n^{\operatorname{Re}(s)}}
+   |n^{-s}| = n^{-\sigma} = \frac{1}{n^{\mathrm{Re}(s)}}
    $$
-   예를 들어 $s = \frac{1}{2} + 14.1347i$일 때 $|2^{-s}| = 2^{-1/2} = \frac{1}{\sqrt{2}} \approx 0.7071$이다. 또한 무한급수 $\sum_{n=1}^{\infty} |n^{-s}| = \sum_{n=1}^{\infty} \frac{1}{n^\sigma}$는 고등학교 미적분의 적분판정법($\int_1^\infty x^{-\sigma}\,dx$가 $\sigma > 1$일 때만 유한값 $\frac{1}{\sigma - 1}$로 수렴함)에 의해 **$\operatorname{Re}(s) > 1$일 때 절대수렴한다.**
-2. **허수부 $t = \operatorname{Im}(s)$는 로그 주파수 $\log n$으로 막대기를 회전시킨다**:
+   예를 들어 $s = \frac{1}{2} + 14.1347i$일 때 $|2^{-s}| = 2^{-1/2} = \frac{1}{\sqrt{2}} \approx 0.7071$이다. 또한 무한급수 $\sum_{n=1}^{\infty} |n^{-s}| = \sum_{n=1}^{\infty} \frac{1}{n^\sigma}$는 고등학교 미적분의 적분판정법($\int_1^\infty x^{-\sigma}\,dx$가 $\sigma > 1$일 때만 유한값 $\frac{1}{\sigma - 1}$로 수렴함)에 의해 **$\mathrm{Re}(s) > 1$일 때 절대수렴한다.**
+2. **허수부 $t = \mathrm{Im}(s)$는 로그 주파수 $\log n$으로 막대기를 회전시킨다**:
    $t = 0$(실수축)일 때는 모든 항 $n^{-\sigma} > 0$가 양의 실수축 오른쪽 한 방향으로만 나란히 더해지므로 합이 절대 $0$이 될 수 없다. 반면 허수부 $t$를 키우면 각 항 $n^{-s}$는 원점 주위를 각속도 $\log n$으로 시계 방향으로 회전한다($n = 1$은 $\log 1 = 0$이라 $1$에 고정되고, $n = 2, 3, 4, \dots$는 점점 빠른 속도로 돈다). 해석적 연속으로 확장된 임계선 $\sigma = \frac{1}{2}$ 위에서 특별한 높이 $t$(예: 첫 번째 영점 $t_1 \approx 14.134725\dots$)를 맞추면, 이 무수한 회전 화살표들이 기적적인 평형을 이루어 원점 $0$에서 정확히 상쇄된다. 그것이 바로 제타 함수와 $L$-함수의 **영점(Zero)이다.**
 
 ### 3.2 국소 오일러 인자 $1 - \chi(p)p^{-\rho}$의 무영점 부등식
@@ -295,28 +295,28 @@ $$
 
 **정리 1.5 (국소 오일러 인자의 우반평면 무영점성)**
 소수 $p \ge 2$와 절댓값이 $1$ 이하인 복소수 $\alpha \in \mathbb{C}$ ($|\alpha| \le 1$, 예: 디리클레 지표 값 $\alpha = \chi(p)$)를 고정하자.
-1. 실수부가 양수인 모든 복소수 $\rho \in \mathbb{C}$ ($\operatorname{Re}(\rho) > 0$)에 대하여 다음 부등식이 성립한다.
+1. 실수부가 양수인 모든 복소수 $\rho \in \mathbb{C}$ ($\mathrm{Re}(\rho) > 0$)에 대하여 다음 부등식이 성립한다.
    $$
-   |1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\operatorname{Re}(\rho)} \ge 1 - 2^{-\operatorname{Re}(\rho)} > 0
+   |1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\mathrm{Re}(\rho)} \ge 1 - 2^{-\mathrm{Re}(\rho)} > 0
    $$
-   따라서 반평면 $\operatorname{Re}(\rho) > 0$ 전체에서 $1 - \alpha p^{-\rho} \neq 0$이다.
-2. 나아가 $|\alpha| \le 1$일 때 만약 $1 - \alpha p^{-s} = 0$이 되는 점 $s \in \mathbb{C}$가 존재한다면, 반드시 $|\alpha| = 1$이고 $\operatorname{Re}(s) = 0$이어야 한다(즉, 영점은 오직 허수축 위에만 놓일 수 있다).
+   따라서 반평면 $\mathrm{Re}(\rho) > 0$ 전체에서 $1 - \alpha p^{-\rho} \neq 0$이다.
+2. 나아가 $|\alpha| \le 1$일 때 만약 $1 - \alpha p^{-s} = 0$이 되는 점 $s \in \mathbb{C}$가 존재한다면, 반드시 $|\alpha| = 1$이고 $\mathrm{Re}(s) = 0$이어야 한다(즉, 영점은 오직 허수축 위에만 놓일 수 있다).
 
 **증명.**
 (1) 복소수 $z := \alpha p^{-\rho}$의 크기를 계산하자. 정리 1.1(2)와 3.1절의 크기 공식에 의해
 $$
-|z| = |\alpha| \cdot |p^{-\rho}| = |\alpha| p^{-\operatorname{Re}(\rho)}
+|z| = |\alpha| \cdot |p^{-\rho}| = |\alpha| p^{-\mathrm{Re}(\rho)}
 $$
-이다. 가정에서 $|\alpha| \le 1$, $p \ge 2$, $\operatorname{Re}(\rho) > 0$이므로 지수·거듭제곱의 단조성에 의해 $p^{\operatorname{Re}(\rho)} \ge 2^{\operatorname{Re}(\rho)} > 2^0 = 1$이다. 역수를 취하면 $0 < p^{-\operatorname{Re}(\rho)} \le 2^{-\operatorname{Re}(\rho)} < 1$이므로
+이다. 가정에서 $|\alpha| \le 1$, $p \ge 2$, $\mathrm{Re}(\rho) > 0$이므로 지수·거듭제곱의 단조성에 의해 $p^{\mathrm{Re}(\rho)} \ge 2^{\mathrm{Re}(\rho)} > 2^0 = 1$이다. 역수를 취하면 $0 < p^{-\mathrm{Re}(\rho)} \le 2^{-\mathrm{Re}(\rho)} < 1$이므로
 $$
-|z| = |\alpha| p^{-\operatorname{Re}(\rho)} \le 1 \cdot 2^{-\operatorname{Re}(\rho)} < 1
+|z| = |\alpha| p^{-\mathrm{Re}(\rho)} \le 1 \cdot 2^{-\mathrm{Re}(\rho)} < 1
 $$
 을 얻는다. 이제 정리 1.2(2)의 역삼각부등식 $|1 - z| \ge 1 - |z|$를 적용하면
 $$
-|1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\operatorname{Re}(\rho)} \ge 1 - 2^{-\operatorname{Re}(\rho)} > 0
+|1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\mathrm{Re}(\rho)} \ge 1 - 2^{-\mathrm{Re}(\rho)} > 0
 $$
 이므로 $1 - \alpha p^{-\rho} \neq 0$이다.
-(2) 만약 $1 - \alpha p^{-s} = 0$이면 $\alpha p^{-s} = 1$이므로 양변의 절댓값을 취하면 $|\alpha| p^{-\operatorname{Re}(s)} = 1$이다. 만약 $\alpha = 0$이면 좌변이 $0 \neq 1$이라 모순이므로 $0 < |\alpha| \le 1$이다. 따라서 $p^{\operatorname{Re}(s)} = |\alpha| \le 1$로부터 $\operatorname{Re}(s) \le 0$이어야 한다. 그런데 만약 $|\alpha| < 1$이라면 디리클레 지표에서는 $\alpha = \chi(p) = 0$뿐이고(일반적인 $|\alpha| \le 1$에서도 $|\alpha| = 1$인 단위근인 경우를 기준으로 보면), 특히 디리클레 지표 값 $\chi(p)$는 항상 $0$이거나 단위근($|\chi(p)| = 1$)이므로 $|\chi(p)| = 1$이 강제되어 $p^{-\operatorname{Re}(s)} = 1$, 즉 $-\operatorname{Re}(s)\log p = 0$에서($\log p \ge \log 2 > 0$) $\operatorname{Re}(s) = 0$을 얻는다. $\square$
+(2) 만약 $1 - \alpha p^{-s} = 0$이면 $\alpha p^{-s} = 1$이므로 양변의 절댓값을 취하면 $|\alpha| p^{-\mathrm{Re}(s)} = 1$이다. 만약 $\alpha = 0$이면 좌변이 $0 \neq 1$이라 모순이므로 $0 < |\alpha| \le 1$이다. 따라서 $p^{\mathrm{Re}(s)} = |\alpha| \le 1$로부터 $\mathrm{Re}(s) \le 0$이어야 한다. 그런데 만약 $|\alpha| < 1$이라면 디리클레 지표에서는 $\alpha = \chi(p) = 0$뿐이고(일반적인 $|\alpha| \le 1$에서도 $|\alpha| = 1$인 단위근인 경우를 기준으로 보면), 특히 디리클레 지표 값 $\chi(p)$는 항상 $0$이거나 단위근($|\chi(p)| = 1$)이므로 $|\chi(p)| = 1$이 강제되어 $p^{-\mathrm{Re}(s)} = 1$, 즉 $-\mathrm{Re}(s)\log p = 0$에서($\log p \ge \log 2 > 0$) $\mathrm{Re}(s) = 0$을 얻는다. $\square$
 
 ---
 
@@ -325,13 +325,13 @@ $$
 방금 다진 기초만으로도 [`main_proof/`](../../main_proof/README.md)의 시작과 끝을 장식하는 두 핵심 대목의 기하학적·대수적 논리를 직접 읽어 낼 수 있다.
 
 1. **제1장 1.2절 명제 1.3 증명 (우반평면 무영점성 $\implies$ 임계선 정리)**:
-   - 임계띠 조건 $0 < \operatorname{Re}(s) < 1$이 주어지면 왜 자동으로 "비원시 지표의 국소 오일러 인자 영점들이 제외되는가"? 정리 1.5(2)에서 증명했듯이 국소 오일러 인자 $1 - \chi(p)p^{-s}$의 영점은 오직 허수축 $\operatorname{Re}(s) = 0$ 위에만 생길 수 있는데, $0 < \operatorname{Re}(s) < 1$이면 $\operatorname{Re}(s) \neq 0$이므로 임계띠 내부에는 그런 부수적 영점이 절대 침범하지 못한다.
-   - 이어서 함수방정식으로 $L(1 - s, \chi^{-1}) = 0$을 얻은 뒤, 우반평면 무영점 가정을 $s$와 $1 - s$에 각각 적용해 $\operatorname{Re}(s) \le \frac{1}{2}$과 $1 - \operatorname{Re}(s) = \operatorname{Re}(1 - s) \le \frac{1}{2}$을 이끌어 내고 $\operatorname{Re}(s) = \frac{1}{2}$로 조이는 과정은 1.2절에서 살펴본 거울 대칭 산술 그대로이다.
+   - 임계띠 조건 $0 < \mathrm{Re}(s) < 1$이 주어지면 왜 자동으로 "비원시 지표의 국소 오일러 인자 영점들이 제외되는가"? 정리 1.5(2)에서 증명했듯이 국소 오일러 인자 $1 - \chi(p)p^{-s}$의 영점은 오직 허수축 $\mathrm{Re}(s) = 0$ 위에만 생길 수 있는데, $0 < \mathrm{Re}(s) < 1$이면 $\mathrm{Re}(s) \neq 0$이므로 임계띠 내부에는 그런 부수적 영점이 절대 침범하지 못한다.
+   - 이어서 함수방정식으로 $L(1 - s, \chi^{-1}) = 0$을 얻은 뒤, 우반평면 무영점 가정을 $s$와 $1 - s$에 각각 적용해 $\mathrm{Re}(s) \le \frac{1}{2}$과 $1 - \mathrm{Re}(s) = \mathrm{Re}(1 - s) \le \frac{1}{2}$을 이끌어 내고 $\mathrm{Re}(s) = \frac{1}{2}$로 조이는 과정은 1.2절에서 살펴본 거울 대칭 산술 그대로이다.
 2. **제4장 4.3절 주정리 1.1·1.2의 최종 완결 증명 (Final Closure Proof)**:
-   - 증명의 대단원에서 법 $q$의 지표 $\chi$를 배수 법 $q_0 = 18480 q$의 유도 지표 $\tilde{\chi}$로 올려 $\operatorname{Re}(\rho) > \frac{1}{2}$에서 $L(\rho, \tilde{\chi}) \neq 0$을 먼저 얻는다. 이때 두 $L$-함수 사이에는 유한 개의 소수 인자 차이인
+   - 증명의 대단원에서 법 $q$의 지표 $\chi$를 배수 법 $q_0 = 18480 q$의 유도 지표 $\tilde{\chi}$로 올려 $\mathrm{Re}(\rho) > \frac{1}{2}$에서 $L(\rho, \tilde{\chi}) \neq 0$을 먼저 얻는다. 이때 두 $L$-함수 사이에는 유한 개의 소수 인자 차이인
      $$
      L(\rho, \tilde{\chi}) = L(\rho, \chi) \prod_{\substack{p \mid q_0 \\ p \nmid q}} \big(1 - \chi(p)p^{-\rho}\big)
      $$
-     가 성립한다. $\operatorname{Re}(\rho) > \frac{1}{2} > 0$이므로 정리 1.5(1)에 의해 유한 곱의 각 인자 $1 - \chi(p)p^{-\rho}$는 절대 $0$이 아니다. 곱해서 $0$이 아닌데 오른쪽 유한 곱이 $0$이 아니므로, 즉시 원래 함수도 $L(\rho, \chi) \neq 0$이라는 최종 결론이 도출된다.
+     가 성립한다. $\mathrm{Re}(\rho) > \frac{1}{2} > 0$이므로 정리 1.5(1)에 의해 유한 곱의 각 인자 $1 - \chi(p)p^{-\rho}$는 절대 $0$이 아니다. 곱해서 $0$이 아닌데 오른쪽 유한 곱이 $0$이 아니므로, 즉시 원래 함수도 $L(\rho, \chi) \neq 0$이라는 최종 결론이 도출된다.
 
 다음 단원인 [`02_modular_arithmetic_and_primes.md`](./02_modular_arithmetic_and_primes.md)에서는 방금 등장한 $q_0 = 18480 q$와 나머지 조건들이 작동하는 무대인 가우스의 합동식과 르장드르 기호를 살펴본다.

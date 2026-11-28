@@ -19,7 +19,7 @@
 ## 세부 단원 목록 (초안 작성 완료 · 본문 집필 예정)
 
 - [ ] [`01_cm_elliptic_curves_and_formal_groups.md`](./01_cm_elliptic_curves_and_formal_groups.md) — **CM 타원곡선, 형식군 프로베니우스 합동, 차울라-셀베르그 주기 $\Omega$**
-  - 복소평면을 격자로 접어 만든 도넛인 타원곡선(Elliptic curve)과 바이어슈트라스 $\wp$ 함수, 허수 이차체 $K$에 의한 복소곱셈(Complex Multiplication, CM)과 원점 근처의 테일러 급수 군 법칙인 형식군(Formal group)을 소개한다. 비활성·분기 소수에서 프로베니우스 사상이 만드는 세타 함수 합동과 카츠(Katz) 미분 가분성 원리, 차울라-셀베르그 주기 공식(Chowla–Selberg formula, [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계)이 왜 해석적 상수 $\gamma - \operatorname{Re}\frac{L'}{L}(1, \chi_K)$를 주기 $\Omega$ 속에 정확히 심어 놓는지 밝힌다.
+  - 복소평면을 격자로 접어 만든 도넛인 타원곡선(Elliptic curve)과 바이어슈트라스 $\wp$ 함수, 허수 이차체 $K$에 의한 복소곱셈(Complex Multiplication, CM)과 원점 근처의 테일러 급수 군 법칙인 형식군(Formal group)을 소개한다. 비활성·분기 소수에서 프로베니우스 사상이 만드는 세타 함수 합동과 카츠(Katz) 미분 가분성 원리, 차울라-셀베르그 주기 공식(Chowla–Selberg formula, [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계)이 왜 해석적 상수 $\gamma - \mathrm{Re}\,\frac{L'}{L}(1, \chi_K)$를 주기 $\Omega$ 속에 정확히 심어 놓는지 밝힌다.
 
 - [ ] [`02_weil_representation_and_seesaw.md`](./02_weil_representation_and_seesaw.md) — **바일 표현과 쿠들라의 반복 시소 항등식(Iterated Seesaw Identity)**
   - 슈뢰딩거-바일 표현(Weil representation)과 세타 커널의 기본 작동 원리를 다룬다. 다루기 까다로운 부정부호 사슬 위의 리프트 $\Theta_\vartheta(\mathcal{P}\varphi)$를, 쌍대군 적분의 순서를 시소처럼 맞바꾸는 쿠들라의 **시소 쌍대성(Seesaw duality, 1984)을** $m$번 반복 적용하여 순수하게 유한 합으로 계산 가능한 완전 정부호 사슬 리프트 $\widetilde{\Theta}_{\vartheta,\Psi}(\varphi)$로 바꾸는 정리 5.3의 기하학을 해설한다.

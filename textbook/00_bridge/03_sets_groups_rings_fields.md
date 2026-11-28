@@ -73,7 +73,7 @@ $$
 
 준동형사상 $\pi : G \to G'$에 대하여 가장 중요한 두 부분군은 다음과 같다.
 - **핵(Kernel)**: 목표 군의 항등원 $1$로 찌부러지는 원소들의 모임 $\ker\pi := \{g \in G : \pi(g) = 1\} \le G$
-- **상(Image)**: 실제로 화살표를 맞는 목표 원소들의 모임 $\operatorname{im}\pi := \{\pi(g) : g \in G\} \le G'$
+- **상(Image)**: 실제로 화살표를 맞는 목표 원소들의 모임 $\mathrm{im}\,\pi := \{\pi(g) : g \in G\} \le G'$
 
 **정리 3.3 (제1 동형 정리와 전사 준동형사상의 섬유 크기 공식)**
 유한군 사이의 전사 준동형사상 $\pi : G \twoheadrightarrow G'$가 주어졌을 때, $\ker\pi$는 $G$의 정규부분군이고 몫군 동형 $G / \ker\pi \cong G'$가 성립한다. 특히 목표 군의 각 원소 $y \in G'$로 떨어지는 역상(섬유) $\pi^{-1}(y) = \{g \in G : \pi(g) = y\}$는 모두 $\ker\pi$의 잉여류로서 크기가 $|\ker\pi|$로 동일하며, 따라서 다음 공식이 성립한다.
@@ -131,20 +131,20 @@ $$
 
 가환환 $R$의 부분집합 $I \subseteq R$가 덧셈 부분군이면서, **환의 어떤 원소 $r \in R$을 곱해도 다시 $I$ 안으로 빨려 들어가는 흡수 성질**(모든 $r \in R, x \in I$에 대해 $rx \in I$)을 가질 때 $I$를 $R$의 **아이디얼(Ideal)이라** 부른다. 가장 친숙한 예는 고정된 원소 $a \in R$의 배수들을 모두 모은 **주 아이디얼(Principal ideal)** $(a) := aR = \{ar : r \in R\}$이다(예: 정수환 $\mathbb{Z}$에서 짝수 전체의 집합 $(2) = 2\mathbb{Z}$). 일반 수체(예: $K = \mathbb{Q}(\sqrt{-d})$)의 정수환에서는 소인수분해의 유일성이 원소 수준에서 깨질 수 있는데, 에른스트 쿠머와 리하르트 데데킨트가 원소 대신 이 아이디얼을 기본 단위로 삼아 유일 소인수분해를 되살려 낸 이야기는 [`03_algebraic_number_theory`](../03_algebraic_number_theory/README.md)에서 본격적으로 다룬다.
 
-### 2.2 체(Field)와 복소 자기동형군 $\operatorname{Aut}(\mathbb{C})$
+### 2.2 체(Field)와 복소 자기동형군 $\mathrm{Aut}(\mathbb{C})$
 
 가환환 $F$에서 $1 \neq 0$이고 **$0$을 제외한 모든 원소가 곱셈 역원을 가질 때**($F^\times = F \setminus \{0\}$), 즉 덧셈·뺄셈·곱셈·나눗셈 사칙연산이 완전히 자유로운 수 체계를 **체(Field)라** 부른다.
 
 - 유리수체 $\mathbb{Q}$, 실수체 $\mathbb{R}$, 복소수체 $\mathbb{C}$는 무한히 많은 원소를 가진 체이다.
 - 소수 $p$에 대하여 법 $p$의 나머지 환 $\mathbb{F}_p := \mathbb{Z}/p\mathbb{Z}$는 $0$ 아닌 원소 $1, 2, \dots, p - 1$이 모두 $p$와 서로소이므로 [`02`단원 정리 2.1(3)](./02_modular_arithmetic_and_primes.md)에 의해 전부 곱셈 역원을 갖는다. 따라서 $\mathbb{F}_p$는 원소가 $p$개인 **유한체(Finite field)를** 이룬다.
 
-체 $F$에서 자기 자신으로 가는 일대일 대응 $\sigma : F \to F$가 덧셈과 곱셈을 모두 보존할 때($\sigma(x + y) = \sigma(x) + \sigma(y)$, $\sigma(xy) = \sigma(x)\sigma(y)$), $\sigma$를 체 $F$의 **자기동형사상(Field automorphism)이라** 부르며, 이들의 모임 $\operatorname{Aut}(F)$는 함수의 합성 아래 군을 이룬다.
+체 $F$에서 자기 자신으로 가는 일대일 대응 $\sigma : F \to F$가 덧셈과 곱셈을 모두 보존할 때($\sigma(x + y) = \sigma(x) + \sigma(y)$, $\sigma(xy) = \sigma(x)\sigma(y)$), $\sigma$를 체 $F$의 **자기동형사상(Field automorphism)이라** 부르며, 이들의 모임 $\mathrm{Aut}(F)$는 함수의 합성 아래 군을 이룬다.
 
-주증명 제3.3절부터 제7장까지 거의 모든 크기 조건에는 **"모든 $\sigma \in \operatorname{Aut}(\mathbb{C})$에 대하여 $|\sigma(z)| \le e^c$"** 라는 문구가 따라붙는다. 왜 그냥 $|z| \le e^c$라고 하지 않고 모든 복소 자기동형사상 $\sigma \in \operatorname{Aut}(\mathbb{C})$를 다 확인하는 것일까?
+주증명 제3.3절부터 제7장까지 거의 모든 크기 조건에는 **"모든 $\sigma \in \mathrm{Aut}(\mathbb{C})$에 대하여 $|\sigma(z)| \le e^c$"** 라는 문구가 따라붙는다. 왜 그냥 $|z| \le e^c$라고 하지 않고 모든 복소 자기동형사상 $\sigma \in \mathrm{Aut}(\mathbb{C})$를 다 확인하는 것일까?
 
-1. 임의의 $\sigma \in \operatorname{Aut}(\mathbb{C})$는 $\sigma(0) = 0$, $\sigma(1) = 1$을 만족하므로, $1$을 반복해서 더하고 빼서 만든 모든 정수 $n \in \mathbb{Z}$와 그 나눗셈인 **모든 유리수 $q \in \mathbb{Q}$를 제자리에 그대로 고정한다**($\sigma(q) = q$).
-2. 반면 유리수가 아닌 대수적 수들은 갈루아 켤레(Galois conjugate)로 이동할 수 있다. 가장 친숙한 예는 [`01`단원](./01_complex_plane_and_euler.md)의 켤레복소수 사상 $z \mapsto \bar{z}$ ($i \mapsto -i$)이다. 더 일반적으로 $\sigma \in \operatorname{Aut}(\mathbb{C})$는 $X^2 + d = 0$의 근 $\sqrt{-d}$를 $\pm\sqrt{-d}$로 보내고, $q_1$차 원시 단위근 $\zeta_{q_1}$을 다른 원시 단위근 $\zeta_{q_1}^k$ ($\gcd(k, q_1) = 1$)로 치환한다.
-3. 따라서 어떤 대수적 수 $\alpha$에 대해 모든 $\sigma \in \operatorname{Aut}(\mathbb{C})$에서 $|\sigma(\alpha)|$가 유계라는 것은, **$\alpha$ 자신뿐만 아니라 $\alpha$의 모든 대수적 켤레 형제들의 복소수 크기를 한꺼번에 통제한다는** 뜻이다. 제3.3절 명제 3.3(1)에서 이 켤레들을 모두 곱해 유리수 노름 $q = N_{F/\mathbb{Q}}(\eta) \in \mathbb{Q}^\times$로 내려보낼 때 이 동시 통제가 핵심 열쇠로 쓰인다.
+1. 임의의 $\sigma \in \mathrm{Aut}(\mathbb{C})$는 $\sigma(0) = 0$, $\sigma(1) = 1$을 만족하므로, $1$을 반복해서 더하고 빼서 만든 모든 정수 $n \in \mathbb{Z}$와 그 나눗셈인 **모든 유리수 $q \in \mathbb{Q}$를 제자리에 그대로 고정한다**($\sigma(q) = q$).
+2. 반면 유리수가 아닌 대수적 수들은 갈루아 켤레(Galois conjugate)로 이동할 수 있다. 가장 친숙한 예는 [`01`단원](./01_complex_plane_and_euler.md)의 켤레복소수 사상 $z \mapsto \bar{z}$ ($i \mapsto -i$)이다. 더 일반적으로 $\sigma \in \mathrm{Aut}(\mathbb{C})$는 $X^2 + d = 0$의 근 $\sqrt{-d}$를 $\pm\sqrt{-d}$로 보내고, $q_1$차 원시 단위근 $\zeta_{q_1}$을 다른 원시 단위근 $\zeta_{q_1}^k$ ($\gcd(k, q_1) = 1$)로 치환한다.
+3. 따라서 어떤 대수적 수 $\alpha$에 대해 모든 $\sigma \in \mathrm{Aut}(\mathbb{C})$에서 $|\sigma(\alpha)|$가 유계라는 것은, **$\alpha$ 자신뿐만 아니라 $\alpha$의 모든 대수적 켤레 형제들의 복소수 크기를 한꺼번에 통제한다는** 뜻이다. 제3.3절 명제 3.3(1)에서 이 켤레들을 모두 곱해 유리수 노름 $q = N_{F/\mathbb{Q}}(\eta) \in \mathbb{Q}^\times$로 내려보낼 때 이 동시 통제가 핵심 열쇠로 쓰인다.
 
 ### 2.3 군환 $\mathbb{C}[\mathfrak{G}]$와 중심 멱등원(Central Idempotent) $e_0$
 

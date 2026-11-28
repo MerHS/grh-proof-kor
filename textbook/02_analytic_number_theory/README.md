@@ -25,7 +25,7 @@
   - 오일러 곱에 로그 미분 $-L'/L$을 취할 때 자연스럽게 튀어나오는 폰 망골트 함수(von Mangoldt function) $\Lambda(n)$의 정체, 초등적인 팩토리얼 추정 $\log(N!)$으로부터 체비쇼프·메르텐스 부등식 $\sum_{n \le N} \frac{\Lambda(n)}{n} \le 2\log N$을 이끌어내는 방법, 그리고 부분합 수열과 적분을 자유자재로 오가는 아벨 부분합 공식(Abel summation by parts)을 다룬다.
 
 - [ ] [`03_zero_free_region_and_tauberian.md`](./03_zero_free_region_and_tauberian.md) — **고전적 무영점 영역과 정량적 타우버 정리**
-  - 1896년 아다마르(Hadamard)와 드 라 발레푸생(de la Vallée Poussin)이 소수 정리를 증명하며 확립한 경계선 $\operatorname{Re}(s) \ge 1$ 위의 무영점 정리와 좁은 무영점 영역 $\operatorname{Re}(s) \ge 1 - l^{-26}$에서의 로그 도함수 크기 경계([`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)를 소개한다. 이어서 라플라스 변환된 함수 $F(s)$의 테일러 계수 성장률과 립시츠 완만 변화(Lipschitz slow variation)로부터 원래 나머지항의 다중로그 감쇠 $|R_q(y)| \le (\log y)^{-B}$를 뽑아내는 정량적 타우버 정리(Tauberian theorem, 정리 2.5)의 원리를 설명한다.
+  - 1896년 아다마르(Hadamard)와 드 라 발레푸생(de la Vallée Poussin)이 소수 정리를 증명하며 확립한 경계선 $\mathrm{Re}(s) \ge 1$ 위의 무영점 정리와 좁은 무영점 영역 $\mathrm{Re}(s) \ge 1 - l^{-26}$에서의 로그 도함수 크기 경계([`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)를 소개한다. 이어서 라플라스 변환된 함수 $F(s)$의 테일러 계수 성장률과 립시츠 완만 변화(Lipschitz slow variation)로부터 원래 나머지항의 다중로그 감쇠 $|R_q(y)| \le (\log y)^{-B}$를 뽑아내는 정량적 타우버 정리(Tauberian theorem, 정리 2.5)의 원리를 설명한다.
 
 - [ ] [`04_landau_lemma_and_quadratic_twists.md`](./04_landau_lemma_and_quadratic_twists.md) — **단측 란다우 보조정리와 이차 비틀림 극점 분리**
   - 피적분함수 $h(v) \ge 0$의 부호가 변하지 않으면 수렴횡좌표 $\sigma_c$라는 실수 점 위에 반드시 특이점이 막혀 있어야 한다는 **란다우 보조정리(Landau's lemma)의** 아름다운 증명을 따라간다. 여기에 큰 체 영점 밀도 추정(Large-sieve zero-density estimate, [`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)으로 이차 비틀림 $E_{\chi\chi_K}$의 영점을 직사각형 밖으로 치워버림으로써, 단측 상계 $R_{q_0}(y) \le y^{\beta-1}$만으로 $L(\rho, \psi) \neq 0$을 얻는 제2장의 핵심 설계를 완성한다.

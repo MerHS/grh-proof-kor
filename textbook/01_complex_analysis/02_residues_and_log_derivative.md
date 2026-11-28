@@ -9,21 +9,21 @@
 
 ---
 
-## 1. 영점의 위수($\operatorname{ord}_\rho f$)와 국소 인수분해
+## 1. 영점의 위수($\mathrm{ord}_\rho f$)와 국소 인수분해
 
 - **도입 동기 및 직관**: 다항식 $(z - 2)^3(z + 1)$에서 $z = 2$가 $3$중근이듯, 일반 정칙함수에서도 테일러 급수의 첫 번째 영 아닌 항의 차수가 그 영점의 '겹친 횟수'를 정해 준다는 다항식 비유로 시작한다.
 - **설명할 핵심 개념**:
-  - 항등적으로 $0$이 아닌 정칙함수 $f$의 점 $\rho \in \mathbb{C}$에서의 **영점 위수(Order of vanishing)** $\operatorname{ord}_\rho f \in \{0, 1, 2, \dots\}$
-  - $\operatorname{ord}_\rho f = 0 \iff f(\rho) \neq 0$ (무영점 조건의 대수적 표현)
+  - 항등적으로 $0$이 아닌 정칙함수 $f$의 점 $\rho \in \mathbb{C}$에서의 **영점 위수(Order of vanishing)** $\mathrm{ord}_\rho f \in \{0, 1, 2, \dots\}$
+  - $\mathrm{ord}_\rho f = 0 \iff f(\rho) \neq 0$ (무영점 조건의 대수적 표현)
 - **다룰 정리 및 보조정리**:
-  - 정칙함수의 국소 인수분해 보조정리: $\operatorname{ord}_\rho f = m$이면 점 $\rho$의 열린 근방에서 $h(\rho) \neq 0$인 정칙함수 $h(z)$가 유일하게 존재하여
+  - 정칙함수의 국소 인수분해 보조정리: $\mathrm{ord}_\rho f = m$이면 점 $\rho$의 열린 근방에서 $h(\rho) \neq 0$인 정칙함수 $h(z)$가 유일하게 존재하여
     $$
     f(z) = (z - \rho)^m h(z)
     $$
     로 인수분해된다 ([`01_holomorphic_and_meromorphic.md`](./01_holomorphic_and_meromorphic.md)의 테일러 급수에서 $(z - \rho)^m$을 묶어 내어 직접 유도)
   - 영점의 고립성: $f \not\equiv 0$이면 $h(\rho) \neq 0$의 연속성에 의해 $\rho$ 주변의 충분히 작은 원판 안에는 $\rho$ 외의 다른 영점이 없다
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
-  - [`main_proof` 제2장](../../main_proof/README.md) 2.1절 정리 2.1 진술의 $\operatorname{ord}_\rho f$ 정의와, 2.2절 정리 2.3 증명에서 $n(\rho) := \sum_{\chi \bmod q_0} \operatorname{ord}_\rho E_\chi = 0$으로부터 모든 지표에 대해 음 아닌 정수 항 $\operatorname{ord}_\rho E_\psi = 0$, 즉 $E_\psi(\rho) \neq 0$을 얻는 논리를 이해할 수 있다.
+  - [`main_proof` 제2장](../../main_proof/README.md) 2.1절 정리 2.1 진술의 $\mathrm{ord}_\rho f$ 정의와, 2.2절 정리 2.3 증명에서 $n(\rho) := \sum_{\chi \bmod q_0} \mathrm{ord}_\rho E_\chi = 0$으로부터 모든 지표에 대해 음 아닌 정수 항 $\mathrm{ord}_\rho E_\psi = 0$, 즉 $E_\psi(\rho) \neq 0$을 얻는 논리를 이해할 수 있다.
 
 ---
 
@@ -39,12 +39,12 @@
 - **다룰 정리 및 보조정리**:
   - 로그 도함수의 극점·유수 정리: 전해석함수 $E(z) \not\equiv 0$에 대하여 $\frac{E'(z)}{E(z)}$는 유리형 함수이며, 임의의 $\rho \in \mathbb{C}$에서
     $$
-    \lim_{\substack{z \to \rho \\ z \neq \rho}} (z - \rho)\frac{E'(z)}{E(z)} = \operatorname{ord}_\rho E
+    \lim_{\substack{z \to \rho \\ z \neq \rho}} (z - \rho)\frac{E'(z)}{E(z)} = \mathrm{ord}_\rho E
     $$
     가 성립한다 ($E(z) = (z - \rho)^m h(z)$를 대입해 $\frac{E'}{E}(z) = \frac{m}{z - \rho} + \frac{h'}{h}(z)$에서 $h'/h$가 $\rho$에서 정칙임을 이용해 3줄 만에 직접 증명)
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제2장](../../main_proof/README.md) **2.1절 정리 2.1(3)의 증명 전체** — $G_q(z)$의 유수 계산으로부터 $g(z) = \frac{G_q(z)/z - c_q}{z - 1}$의 $\rho \neq 1$에서의 유수가 정확히
     $$
-    \frac{\sum_{\psi \bmod q}\big(\operatorname{ord}_\rho E_\psi - \operatorname{ord}_\rho E_{\psi\chi_K}\big)}{\varphi(q)\,\rho(1 - \rho)}
+    \frac{\sum_{\psi \bmod q}\big(\mathrm{ord}_\rho E_\psi - \mathrm{ord}_\rho E_{\psi\chi_K}\big)}{\varphi(q)\,\rho(1 - \rho)}
     $$
     으로 도출되는 모든 식 변형을 자력으로 따라갈 수 있다.

@@ -19,7 +19,7 @@
     $$
   - 이차 비틀림 가중치 $\Lambda_K(n) := \Lambda(n)(1 - \chi_K(n))$ 및 합동 가중치 $\lambda_{d,q}(n) := \Lambda_K(n)\mathbf{1}_{n \equiv 1 \pmod q}$ ($0 \le \lambda_{d,q}(n) \le 2\Lambda(n) \le 2\log n$)
 - **다룰 정리 및 보조정리**:
-  - 로그 도함수의 디리클레 급수 공식($\operatorname{Re}(s) > 1$):
+  - 로그 도함수의 디리클레 급수 공식($\mathrm{Re}(s) > 1$):
     $$
     -\frac{L'}{L}(s, \chi) = \sum_{n=1}^{\infty} \Lambda(n)\chi(n)n^{-s} = \frac{\mathbf{1}_{\chi = 1}}{s - 1} - \frac{E_\chi'}{E_\chi}(s)
     $$

@@ -8,7 +8,7 @@
   - **출처**: B. Riemann (1859); A. Hurwitz (1882); H. L. Montgomery & R. C. Vaughan, *Multiplicative Number Theory I* (2007)
   - **활용처**: 제1장 명제 1.3 (우반평면 무영점성으로부터 임계선 정리 도출)
 
-- [ ] `classical_zero_free_region.md` — **$\operatorname{Re}(s) \ge 1$ 무영점 정리와 고전적 무영점 영역에서의 로그 도함수 경계**
+- [ ] `classical_zero_free_region.md` — **$\mathrm{Re}(s) \ge 1$ 무영점 정리와 고전적 무영점 영역에서의 로그 도함수 경계**
   - **출처**: J. Hadamard (1896), C.-J. de la Vallée Poussin (1896); Montgomery & Vaughan (2007)
   - **활용처**: 제2장 정리 2.1(2), 명제 2.4(2), 제4.3절 최종 완결 증명 ($L(1, \chi) \neq 0$)
 

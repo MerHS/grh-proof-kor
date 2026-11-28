@@ -20,10 +20,10 @@
 ## 세부 단원 목록 (초안 작성 완료 · 본문 집필 예정)
 
 - [ ] [`01_quadratic_and_cyclotomic_cm_fields.md`](./01_quadratic_and_cyclotomic_cm_fields.md) — **허수 이차체, 원분 다항식, 원분 CM 체 $E = K(\zeta_{q_1})$와 갈루아 군**
-  - 유리수에 대수적 수를 덧붙인 수체(Number field)의 차수 $[E:\mathbb{Q}]$, 실수 매장 없이 오직 켤레 복소 매장만 갖는 완전 허수 체이자 완전 실수 부분체 위의 이차 확장인 **CM 체(CM field)의** 개념을 소개한다. 갈루아 군(Galois group) $\operatorname{Gal}(E/K) \cong (\mathbb{Z}/q_1\mathbb{Z})^\times$가 무한 자리 집합 $\Phi$와 일대일로 대응하며 노름 $N_{E/K}(y) = \prod_{v \in \Phi} \Phi_v(y)$를 만드는 제3.1절의 구조를 해설한다.
+  - 유리수에 대수적 수를 덧붙인 수체(Number field)의 차수 $[E:\mathbb{Q}]$, 실수 매장 없이 오직 켤레 복소 매장만 갖는 완전 허수 체이자 완전 실수 부분체 위의 이차 확장인 **CM 체(CM field)의** 개념을 소개한다. 갈루아 군(Galois group) $\mathrm{Gal}(E/K) \cong (\mathbb{Z}/q_1\mathbb{Z})^\times$가 무한 자리 집합 $\Phi$와 일대일로 대응하며 노름 $N_{E/K}(y) = \prod_{v \in \Phi} \Phi_v(y)$를 만드는 제3.1절의 구조를 해설한다.
 
 - [ ] [`02_ideals_splitting_and_class_group.md`](./02_ideals_splitting_and_class_group.md) — **대수적 정수환, 소수 분해 법칙, 아이디얼 유군과 근판별식**
-  - 수체 속의 '정수'인 대수적 정수환 $\mathcal{O}_K, \mathcal{O}_E$에서 유일 소인수분해가 깨지는 현상과 이를 복구하는 아이디얼(Ideal), 유일 소인수분해로부터 벗어난 정도를 재는 유한군인 **아이디얼 유군(Ideal class group)** $\operatorname{Cl}(\mathcal{O}_K)$와 유수 $h_K$를 다룬다. 소수 $p$의 분해(완전분해 $\chi_K(p)=1$, 비활성 $\chi_K(p)=-1$, 분기 $p=d$), 페르마의 두 제곱수 합 정리($N = \pi_N \bar{\pi}_N$), 그리고 격자 부피의 기하학적 척도인 판별식·근판별식(Root discriminant) $\mathrm{rd}_E$와 상이 아이디얼(Different ideal)을 설명한다.
+  - 수체 속의 '정수'인 대수적 정수환 $\mathcal{O}_K, \mathcal{O}_E$에서 유일 소인수분해가 깨지는 현상과 이를 복구하는 아이디얼(Ideal), 유일 소인수분해로부터 벗어난 정도를 재는 유한군인 **아이디얼 유군(Ideal class group)** $\mathrm{Cl}(\mathcal{O}_K)$와 유수 $h_K$를 다룬다. 소수 $p$의 분해(완전분해 $\chi_K(p)=1$, 비활성 $\chi_K(p)=-1$, 분기 $p=d$), 페르마의 두 제곱수 합 정리($N = \pi_N \bar{\pi}_N$), 그리고 격자 부피의 기하학적 척도인 판별식·근판별식(Root discriminant) $\mathrm{rd}_E$와 상이 아이디얼(Different ideal)을 설명한다.
 
 - [ ] [`03_behrend_sets_and_siegel_walfisz.md`](./03_behrend_sets_and_siegel_walfisz.md) — **허용 데이터 구성의 두 도구: 구면 베렌트 집합과 지겔-발피시 정리**
   - 정리 3.1에서 허용 데이터(Admissible data)의 존재성을 증명할 때 쓰이는 두 가지 핵심 도구를 배운다. 첫째, 고차원 격자 구면 위에 비둘기집 원리를 적용해 3항 등차수열(Three-term arithmetic progression)을 전혀 포함하지 않으면서도 밀도가 높은 집합을 만드는 **베렌트 구성(Behrend construction, 1946)과** 희소성 조건 $\mathrm{Sparse}(s, L, \Phi_b)$의 의미를 다룬다. 둘째, 짧은 구간 안에서 합동 조건 $p \equiv 1 \pmod{q_2^2}$을 만족하는 소수를 찾아 유군 비둘기집 원리로 주레벨 $M = p_0 p_1$과 레벨 소수 $N$을 뽑아내는 지겔-발피시 정리(Siegel–Walfisz theorem, [`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)를 살펴본다.

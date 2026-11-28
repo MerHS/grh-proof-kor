@@ -29,13 +29,13 @@
 - **설명할 핵심 개념**:
   - [`00_bridge/01`단원](../00_bridge/01_complex_plane_and_euler.md)의 원시 단위근 $\mu_{q_1}^*$을 근으로 갖는 **$q_1$차 원분 다항식(Cyclotomic polynomial)** $\Phi_{q_1}(X) := \prod_{w \in \mu_{q_1}^*}(X - w) \in \mathbb{Z}[X]$ ($\deg \Phi_{q_1} = \varphi(q_1)$)
   - 완전 실수 체 $E^+$ 위의 순허수 이차 확장인 **CM 체(CM field)** $E := K(\zeta_{q_1})$ (모든 복소 매장에서 복소 켤레가 동일한 체 자기동형사상으로 작동하는 특별한 수체)
-  - **갈루아 군(Galois group)** $\operatorname{Gal}(E/K)$와 **무한 자리(Infinite places)** 집합 $\Phi$, 축소 준동형사상 $\pi_{m_0} : \Phi \twoheadrightarrow (\mathbb{Z}/m_0\mathbb{Z})^\times$, 정수 $\nu$에 대응하는 자리 이동 연산 $\nu\sigma := u(\nu)\sigma$
+  - **갈루아 군(Galois group)** $\mathrm{Gal}(E/K)$와 **무한 자리(Infinite places)** 집합 $\Phi$, 축소 준동형사상 $\pi_{m_0} : \Phi \twoheadrightarrow (\mathbb{Z}/m_0\mathbb{Z})^\times$, 정수 $\nu$에 대응하는 자리 이동 연산 $\nu\sigma := u(\nu)\sigma$
 - **다룰 정리 및 보조정리**:
   - 서로소 원분체의 선형독립성과 갈루아 동형: $\gcd(q_1, d) = 1$이고 $K \subset \mathbb{Q}(\zeta_d)$이면 $\mathbb{Q}(\zeta_{q_1}) \cap K = \mathbb{Q}$이므로 $\Phi_{q_1}(X)$는 $K$ 위에서도 기약이며, 표준 동형사상
     $$
-    \Phi \xrightarrow{\sim} \operatorname{Gal}(E/K) \xrightarrow{\sim} (\mathbb{Z}/q_1\mathbb{Z})^\times, \qquad f := |\Phi| = \varphi(q_1) = \varphi(q_0)T(s)
+    \Phi \xrightarrow{\sim} \mathrm{Gal}(E/K) \xrightarrow{\sim} (\mathbb{Z}/q_1\mathbb{Z})^\times, \qquad f := |\Phi| = \varphi(q_1) = \varphi(q_0)T(s)
     $$
     이 성립한다 (기준 $K$-매장 $E \hookrightarrow \mathbb{C}$를 고정했을 때 왜 각 무한 자리 $v \in \Phi$마다 $K$-매장 $\Phi_v$가 유일한지 — 두 켤레 매장은 허수 체 $K$ 위에서 부호가 달라지므로 둘 중 정확히 하나만 $K$-항등이 됨을 직접 증명)
   - 원분 다항식 거듭제곱 치환 항등식: $T(s)$의 모든 소인수($2, 3$)가 $q_0$를 나누므로 $\Phi_{q_1}(X) = \Phi_{q_0}(X^{T(s)})$이며, 상대 노름에 대해 $\prod_{v \in \Phi}\Phi_v(y) = N_{E/K}(y)$ 및 $N_{E/K}(\zeta_{q_1}) = 1$ ($q_1 > 2$)이 성립한다
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
-  - [`main_proof` 제3장](../../main_proof/README.md) **3.1절(2)의 원분 CM 체 단락 전체**($\Phi \cong \operatorname{Gal}(E/K) \cong (\mathbb{Z}/q_1\mathbb{Z})^\times$, 단위근 노름, 축소 사상 $\pi_{m_0}$과 자리 작용 기호 $\nu\sigma$)를 한 줄도 빠짐없이 완벽하게 이해할 수 있다.
+  - [`main_proof` 제3장](../../main_proof/README.md) **3.1절(2)의 원분 CM 체 단락 전체**($\Phi \cong \mathrm{Gal}(E/K) \cong (\mathbb{Z}/q_1\mathbb{Z})^\times$, 단위근 노름, 축소 사상 $\pi_{m_0}$과 자리 작용 기호 $\nu\sigma$)를 한 줄도 빠짐없이 완벽하게 이해할 수 있다.

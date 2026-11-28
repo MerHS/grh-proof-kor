@@ -15,7 +15,7 @@
 - **설명할 핵심 개념**:
   - 가환환 $O$ 위의 가군 $U, V$와 부분가군 $N \subseteq M \subseteq V$, $O$-선형사상 $f : U \to_O V$
   - **공길이 가분성(Colength divisibility)** 정의: 임의의 유한 원소 모임 $\phi_1, \dots, \phi_n \in M$에 대하여 $\det m \mid z$이고 모든 $i$에 대해 $\sum_{k=1}^n m_{ik}\phi_k \in N$을 만족하는 정사각 행렬 $m \in M_{n \times n}(O)$가 존재할 때, **"$N$은 $M$ 안에서 $z$를 나누는 공길이를 갖는다"** 고 한다
-  - 자기준동형사상 $y \in \operatorname{End}_O(V)$의 법 $p^n$ 전사 공길이 상계 조건($y(M) + p^n M$이 $M$ 안에서 $p^l$을 나누는 공길이를 가짐, $l \le c$)
+  - 자기준동형사상 $y \in \mathrm{End}_O(V)$의 법 $p^n$ 전사 공길이 상계 조건($y(M) + p^n M$이 $M$ 안에서 $p^l$을 나누는 공길이를 가짐, $l \le c$)
 - **다룰 정리 및 보조정리**:
   - **공길이 가분성 연산 법칙(명제 3.2(1)–(2))**:
     1. *단조성과 추이성*: $N$이 $M$에서 $z$를 나누는 공길이를 갖고 $P$가 $N$에서 $a$를 나누는 공길이를 가지면, 두 변환 행렬을 곱한 $m'm$ ($\det(m'm) = \det m' \det m \mid za$)에 의해 $P$는 $M$에서 $za$를 나누는 공길이를 갖는다.
@@ -34,6 +34,6 @@
   - 유한생성 가군 몫 $M/N$의 조르당-횔더 사슬 길이인 **가군 길이(Length of a module)** $\ell_O(M/N)$
 - **다룰 정리 및 보조정리**:
   - 부치환 위 선형범함수의 핵 공길이 보조정리(명제 3.2(3) 전반부): 부치 정역 $O$ 위의 선형형식 $f : V \to_O O$와 $a \in O$에 대하여, $M \cap f^{-1}(aO)$는 $M$ 안에서 $a$를 나누는 공길이를 갖는다($\phi_1, \dots, \phi_n$ 중 아이디얼 $(f(\phi_p))$를 최대화하는 인덱스 $p$를 잡고 $f(\phi_i) = c_i f(\phi_p)$, $c_i \in O$로 써서 단위행렬의 $p$번째 열만 바꾼 행렬 $\det m = a$를 명시적으로 구성해 직접 증명)
-  - **스미스 표준형(Smith normal form)** 과 DVR 길이 부등식(명제 3.2(3) 후반부, [`appendix/02`](../../appendix/02_algebra_and_geometry_theorems/README.md) 연계): 유한생성 DVR 가군에서 $m = Q \operatorname{diag}(a_1, \dots, a_n) P$ 대각화를 쓰면 $M / (M \cap N)$이 $\bigoplus_j O / (a_j)$의 몫이 되므로 $\ell_O(M / N) \le \sum_j v(a_j) = v(\det m) \le v(z)$가 성립한다
+  - **스미스 표준형(Smith normal form)** 과 DVR 길이 부등식(명제 3.2(3) 후반부, [`appendix/02`](../../appendix/02_algebra_and_geometry_theorems/README.md) 연계): 유한생성 DVR 가군에서 $m = Q \mathrm{diag}(a_1, \dots, a_n) P$ 대각화를 쓰면 $M / (M \cap N)$이 $\bigoplus_j O / (a_j)$의 몫이 되므로 $\ell_O(M / N) \le \sum_j v(a_j) = v(\det m) \le v(z)$가 성립한다
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제3장](../../main_proof/README.md) **3.3절 명제 3.2 전체를** 완독할 수 있으며, 제5.1절 명제 5.1(3)의 영-프레임(Zero-frame) 유계 분모 소거법과 제7장의 셀머 군 가군 길이 계산으로 이어지는 기초가 완성된다.

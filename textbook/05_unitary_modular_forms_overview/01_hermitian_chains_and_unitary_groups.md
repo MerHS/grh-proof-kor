@@ -14,13 +14,13 @@
 - **도입 동기 및 직관**: 구면(완전 정부호 공간) 위의 함수는 유한차원 벡터처럼 다루기 아주 쉽지만, 스펙트럼 큰 체와 갈루아 표현의 다리를 놓으려면 쌍곡 공간(부정부호 공간)을 거쳐야만 한다. 그래서 증명에서는 위쪽에는 다루기 쉬운 **완전 정부호 사슬** $X_0 \to \dots \to X_m$을 깔고, 아래쪽에는 **부정부호에서 출발해 마지막 $m$번째 칸에서 완전 정부호 $Y_m \subset X_m$으로 합류하는 사슬** $Y_0 \to \dots \to Y_m$을 나란히 놓아 두 사슬을 시소처럼 연결한다.
 - **설명할 핵심 개념**:
   - CM 확장 $E / E^+$ 위의 에르미트 공간과 대칭군인 **유니타리 군(Unitary group)** $U(V) = \{g \in GL(V) : \langle gv, gw \rangle = \langle v, w \rangle\}$
-  - 부호수 $(1, 1)$을 갖는 기본 블록인 **쌍곡 평면(Hyperbolic plane)** $H$ (그람 행렬 $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ 또는 $\operatorname{diag}(1, -1)$)
+  - 부호수 $(1, 1)$을 갖는 기본 블록인 **쌍곡 평면(Hyperbolic plane)** $H$ (그람 행렬 $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ 또는 $\mathrm{diag}(1, -1)$)
   - 네 공간 가족의 계수(Rank)와 부호수 지도(Table 3.1 연계):
-    - 상단 완전 정부호 사슬 $X_0 \to \dots \to X_m$: $\operatorname{rk} X_j = n_j = k + j(t + 1)$
-    - 하단 목표 사슬 $Y_0 \to \dots \to Y_m$: $\operatorname{rk} Y_j = r + jt$, 여기서 $Y_0 = X_0 \perp H^{\oplus (m-2)/2} \perp \langle -N \rangle$로 출발하여 매 단계 부정부호 차원을 하나씩 줄여 종착역 $Y_m \subset X_m$에서는 완전 정부호가 됨.
+    - 상단 완전 정부호 사슬 $X_0 \to \dots \to X_m$: $\mathrm{rk}\, X_j = n_j = k + j(t + 1)$
+    - 하단 목표 사슬 $Y_0 \to \dots \to Y_m$: $\mathrm{rk}\, Y_j = r + jt$, 여기서 $Y_0 = X_0 \perp H^{\oplus (m-2)/2} \perp \langle -N \rangle$로 출발하여 매 단계 부정부호 차원을 하나씩 줄여 종착역 $Y_m \subset X_m$에서는 완전 정부호가 됨.
     - 보조 대각 공간 $W_j$ (계수 $r$) 및 단일 단계 완전 정부호 목표 공간 $V_j$ (계수 $r + t = 6r$)
 - **다룰 정리 및 보조정리**:
-  - 매개변수 호환성 확인: $m = 2^{e_1+1}$ (짝수), $r = 3^{e_2+1}$ (홀수), $k = r + 1 - m$ (짝수), $t = 5r$ (홀수)일 때 $\operatorname{rk} Y_0 = k + (m - 2) + 1 = r$ 및 $\operatorname{rk} X_m - \operatorname{rk} Y_m = (k + mt + m) - (r + mt) = 1$ (종착역에서 정확히 여차원 $1$ 부분공간 제한 $X_m \to Y_m$이 일어남)
+  - 매개변수 호환성 확인: $m = 2^{e_1+1}$ (짝수), $r = 3^{e_2+1}$ (홀수), $k = r + 1 - m$ (짝수), $t = 5r$ (홀수)일 때 $\mathrm{rk}\, Y_0 = k + (m - 2) + 1 = r$ 및 $\mathrm{rk}\, X_m - \mathrm{rk}\, Y_m = (k + mt + m) - (r + mt) = 1$ (종착역에서 정확히 여차원 $1$ 부분공간 제한 $X_m \to Y_m$이 일어남)
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제3장](../../main_proof/README.md) **3.1절(3)의 에르미트 공간 사슬 정의와 Table 3.1 전체**, 그리고 [`main_proof` 제5장](../../main_proof/README.md) 5.2절 도입부의 사슬 계수 관계($s_j = m - 1 - j$, $s_m = 0$)를 명확히 이해할 수 있다.
 
