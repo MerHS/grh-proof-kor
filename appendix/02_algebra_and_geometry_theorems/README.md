@@ -4,13 +4,13 @@
 
 ## 수록 예정 정리 목록
 
-- [ ] `quadratic_reciprocity_and_two_squares.md` — **가우스의 이차상호법칙과 페르마의 두 제곱수 합 정리**
-  - **출처**: P. de Fermat / L. Euler (1749); C. F. Gauss, *Disquisitiones Arithmeticae* (1801)
-  - **활용처**: 제3.1절 ($q_1$의 소인수들이 $K$에서 완전분해됨을 확인), 정리 3.1(3) ($N = a_0^2 + b_0^2 = \pi_N \bar{\pi}_N$)
+- [x] [`quadratic_reciprocity_and_two_squares.md`](./quadratic_reciprocity_and_two_squares.md) — **가우스의 이차상호법칙과 페르마의 두 제곱수 합 정리**
+  - **출처**: P. de Fermat / L. Euler (1754); C. F. Gauss, *Disquisitiones Arithmeticae* (1801); G. Eisenstein (1844)
+  - **활용처**: [`00_bridge/02`단원](../../textbook/00_bridge/02_modular_arithmetic_and_primes.md), 제3.1절 ($q_1$의 소인수들이 $K$에서 완전분해됨을 확인), 정리 3.1(3) ($N = a_0^2 + b_0^2 = \pi_N \bar{\pi}_N$)
 
-- [ ] `hadamard_and_fischer_inequalities.md` — **아다마르 행렬식 부등식, 피셔 블록 부등식, 외거듭제곱 코시-슈바르츠**
+- [x] [`hadamard_and_fischer_inequalities.md`](./hadamard_and_fischer_inequalities.md) — **아다마르 행렬식 부등식, 피셔 블록 부등식, 외거듭제곱 코시-슈바르츠**
   - **출처**: J. Hadamard (1893); E. Fischer (1908)
-  - **활용처**: 제3장 명제 3.3(2), 정리 3.4, 제4장 정리 4.2(4) (짧은 벡터들의 공부피 상계)
+  - **활용처**: [`00_bridge/04`단원](../../textbook/00_bridge/04_linear_algebra_and_hermitian_spaces.md), 제3장 명제 3.3(2), 정리 3.4, 제4장 정리 4.2(4) (짧은 벡터들의 공부피 상계)
 
 - [ ] `smith_normal_form_and_nakayama.md` — **부치환 위의 스미스 표준형, 나카야마 보조정리, 아미츠르 항등식과 피팅 아이디얼**
   - **출처**: H. J. S. Smith (1861); T. Nakayama (1951); H. Fitting (1936); S. A. Amitsur (1980)
