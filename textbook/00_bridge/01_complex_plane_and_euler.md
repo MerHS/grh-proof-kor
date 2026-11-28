@@ -43,15 +43,9 @@ $$
 3. **임계선(Critical line, $\mathrm{Re}(s) = \frac{1}{2}$)**: 임계띠의 정중앙을 세로로 가르는 직선이다. 일반화 리만 가설은 임계띠 안의 모든 영점이 예외 없이 이 가느다란 직선 위에 정렬되어 있다고 주장한다.
 4. **우반평면(Right half-plane, $\mathrm{Re}(s) > \frac{1}{2}$)**: 임계선 $\sigma = \frac{1}{2}$의 오른쪽 절반 전체 영역이다.
 
-```mermaid
-flowchart LR
-    L["왼쪽 영역<br>Re(s) &lt; 0"] --- Axis0["허수축<br>Re(s) = 0"]
-    Axis0 --- StripL["임계띠 왼쪽 절반<br>0 &lt; Re(s) &lt; 1/2"]
-    StripL --- Crit["임계선 (거울 중심축)<br>Re(s) = 1/2"]
-    Crit --- StripR["임계띠 오른쪽 절반<br>1/2 &lt; Re(s) &lt; 1"]
-    StripR --- Axis1["경계선<br>Re(s) = 1"]
-    Axis1 --- Conv["절대수렴 영역<br>Re(s) &gt; 1"]
-```
+![복소평면의 리만 가설 지리학과 함수방정식 거울 대칭](../../img/00_bridge/01_critical_strip_symmetry.png)
+
+> **그림 1.1**: 복소평면 $s = \sigma + it$ 위의 주요 영역과 함수방정식 대칭 $s \leftrightarrow 1 - s$. 임계띠 왼쪽 절반($0 < \mathrm{Re}(s) < \frac{1}{2}$)에 가상의 영점 $s$가 있다면 중심 $(\frac{1}{2}, 0)$ 대칭에 의해 우반평면($\mathrm{Re}(1 - s) > \frac{1}{2}$)에도 반드시 영점이 나타나므로, 우반평면의 무영점성만 보이면 모든 비자명 영점은 임계선 $\mathrm{Re}(s) = \frac{1}{2}$ 위에 갇힌다.
 
 왜 하필 $\mathrm{Re}(s) = \frac{1}{2}$이 대칭의 중심이 될까? 주증명 제1장에서 완비된 $L$-함수는 변수 $s$를 $1 - s$로 바꾸어도 함수의 영점 여부가 보존되는 함수방정식 대칭성을 갖는다. $s = \sigma + it$를 변환 $s \mapsto 1 - s$에 대입해 보자.
 
@@ -317,6 +311,10 @@ $$
 $$
 이므로 $1 - \alpha p^{-\rho} \neq 0$이다.
 (2) 만약 $1 - \alpha p^{-s} = 0$이면 $\alpha p^{-s} = 1$이므로 양변의 절댓값을 취하면 $|\alpha| p^{-\mathrm{Re}(s)} = 1$이다. 만약 $\alpha = 0$이면 좌변이 $0 \neq 1$이라 모순이므로 $0 < |\alpha| \le 1$이다. 따라서 $p^{\mathrm{Re}(s)} = |\alpha| \le 1$로부터 $\mathrm{Re}(s) \le 0$이어야 한다. 그런데 만약 $|\alpha| < 1$이라면 디리클레 지표에서는 $\alpha = \chi(p) = 0$뿐이고(일반적인 $|\alpha| \le 1$에서도 $|\alpha| = 1$인 단위근인 경우를 기준으로 보면), 특히 디리클레 지표 값 $\chi(p)$는 항상 $0$이거나 단위근($|\chi(p)| = 1$)이므로 $|\chi(p)| = 1$이 강제되어 $p^{-\mathrm{Re}(s)} = 1$, 즉 $-\mathrm{Re}(s)\log p = 0$에서($\log p \ge \log 2 > 0$) $\mathrm{Re}(s) = 0$을 얻는다. $\square$
+
+![복소 거듭제곱의 진폭·위상 분해와 국소 오일러 인자의 무영점 기하학](../../img/00_bridge/01_complex_power_and_euler_factor.png)
+
+> **그림 1.2**: (a) $s = \frac{1}{2} + 14.135i$에서 복소 거듭제곱 $n^{-s} = n^{-\sigma} e^{-it\log n}$이 실수부 $\sigma$에 의해 반지름 $n^{-1/2}$ 원 위로 수축하면서 허수부 $t$에 의해 각도 $-t\log n$만큼 회전하는 모습. (b) $\mathrm{Re}(\rho) = \sigma > 0$일 때 복소수 $z = \alpha p^{-\rho}$ ($|\alpha| \le 1$)는 반지름 $p^{-\sigma} < 1$인 허용 원판 안에 갇히므로, 점 $1$까지의 거리 $|1 - \alpha p^{-\rho}|$는 최소 안전 간격 $1 - p^{-\sigma} > 0$ 이상 벌어져 절대 $0$이 될 수 없다.
 
 ---
 

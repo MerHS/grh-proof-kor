@@ -1,0 +1,22 @@
+# 시각 자료 생성 스크립트 (`src/`)
+
+이 디렉토리는 [`textbook/`](../textbook/README.md) 및 [`main_proof/`](../main_proof/README.md) 본문 이해를 돕기 위해 `img/` 아래에 삽입되는 그래프와 기하 도표를 생성하는 파이썬 코드를 관리한다.
+
+## 구조
+
+- [`plot_style.py`](./plot_style.py): 한국어 폰트, Computer Modern 수식 폰트, 공통 색상 팔레트 및 축 스타일을 정의하는 공용 모듈이다.
+- [`00_bridge/generate_figures.py`](./00_bridge/generate_figures.py): [`textbook/00_bridge/`](../textbook/00_bridge/README.md) 4개 단원의 시각 자료 7종을 `img/00_bridge/`에 렌더링한다.
+
+## 실행 방법
+
+각 스크립트 상단에는 PEP 723 인라인 의존성 메타데이터(`matplotlib`, `numpy`)가 선언되어 있으므로 `uv`로 바로 실행하거나, 패키지가 설치된 파이썬 환경에서 직접 실행할 수 있다.
+
+```bash
+uv run src/00_bridge/generate_figures.py
+```
+
+또는 가상환경 파이썬으로 직접 실행한다.
+
+```bash
+python src/00_bridge/generate_figures.py
+```
