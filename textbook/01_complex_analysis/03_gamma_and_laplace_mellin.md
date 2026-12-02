@@ -236,7 +236,7 @@ $\sigma_1 - \sigma_2 > 0$, $v \ge 0$, $h(v) \ge 0$이므로 피적분함수 $u_n
 
 ## 3. 이 단원을 마치면 바로 읽을 수 있는 주증명(`main_proof/`) 대목
 
-이로써 `textbook/01_complex_analysis/`의 세 단원이 모두 완성되었다. 본 단원의 도구들은 [`main_proof/`](../../main_proof/README.md) 제1~2장의 다음 대목들과 직결된다.
+이로써 `textbook/01_complex_analysis/`의 세 단원이 모두 완성되었다. 본 단원의 도구들은 [`main_proof/`](../../main_proof/README.md) [제1장](../../main_proof/01_introduction_and_main_results.md)~[제2장](../../main_proof/02_analytic_reduction.md)의 다음 대목들과 직결된다.
 
 1. **제1장 1.2절 명제 1.3 증명 전체 (아르키메데스 인자 $\gamma_\chi(s)$와 $\Gamma_{\mathbb{R}}(s)$ 처리)**:
    - (a) 디리클레 $L$-함수의 임계띠 $0 < \mathrm{Re}(s) < 1$에서 정리 3.1(2)에 의해 $\mathrm{Re}(s + \delta_\chi) > 0 \implies \gamma_\chi(s) \neq 0$이므로, 함수방정식에서 감마 인자가 영점을 흡수할 가능성을 완전히 배제하고 $L(s, \chi) = 0 \implies L(1 - s, \chi^{-1}) = 0$을 얻는다.

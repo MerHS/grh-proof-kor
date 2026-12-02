@@ -19,12 +19,12 @@
 
 ### 1부: 해석적 환원 (영점 문제를 소수 나머지 단측 상계로 바꾸기)
 
-- [ ] `01_introduction_and_main_results.md` — **제1장: 서론 및 주정리**
+- [x] [`01_introduction_and_main_results.md`](./01_introduction_and_main_results.md) — **제1장: 서론 및 주정리**
   - **원문 대응**: Section 1 (Theorem 1.1, Theorem 1.2, Proposition 1.3)
   - **핵심 내용**: 디리클레 $L$-함수(Dirichlet $L$-function) $L(s, \chi)$에 대한 일반화 리만 가설(GRH)과 리만 제타 함수 $\zeta(s)$에 대한 리만 가설(RH)의 정확한 진술. 완비 $L$-함수의 함수방정식(Functional equation) 대칭성을 이용해 "임계선 $\mathrm{Re}(s) = \frac{1}{2}$ 위에만 영점이 있다"는 주장을 **"우반평면 $\mathrm{Re}(s) > \frac{1}{2}$에서 영점이 없다"로** 환원한다.
   - **선수 교재**: [`textbook/00_bridge/`](../textbook/00_bridge/README.md), [`textbook/01_complex_analysis/`](../textbook/01_complex_analysis/README.md), [`textbook/02_analytic_number_theory/01`단원](../textbook/02_analytic_number_theory/01_zeta_and_dirichlet_l_functions.md)
 
-- [ ] `02_analytic_reduction.md` — **제2장: 해석적 환원과 단측 무영점 판정법**
+- [x] [`02_analytic_reduction.md`](./02_analytic_reduction.md) — **제2장: 해석적 환원과 단측 무영점 판정법**
   - **원문 대응**: Section 2 (Theorem 2.1, Lemma 2.2, Theorem 2.3, Proposition 2.4, Theorem 2.5)
   - **핵심 내용**: 가중 소수 거듭제곱 나머지항 $R_q(y)$의 이동 라플라스 변환(Shifted Laplace transform)과 유수(Residue) 분석, 이차 비틀림 극점 분리(Quadratic-twist pole separation)와 단측 란다우 보조정리(One-sided Landau's lemma)를 결합한 **단측 무영점 판정법(정리 2.3)**: 절댓값 상계가 아닌 위쪽 상계 $R_{q_0}(y) \le y^{\beta - 1}$만으로 $\mathrm{Re}(\rho) > \beta$의 무영점성이 도출됨을 증명한다. 아울러 고전적 무영점 영역과 정량적 타우버 정리(Tauberian theorem)로 임의 다중로그 감쇠 $|R_q(y)| \le (\log y)^{-B}$를 확립한다.
   - **선수 교재**: [`textbook/01_complex_analysis/`](../textbook/01_complex_analysis/README.md), [`textbook/02_analytic_number_theory/`](../textbook/02_analytic_number_theory/README.md) 전체

@@ -75,5 +75,5 @@ $$
 
 ## 4. 주증명(`main_proof/`)에서의 활용 위치
 
-1. **제2장 2.2절 보조정리 2.2(2) (단측 란다우 보조정리 증명)**: 정리 A(토넬리 정리)를 $u_n(v) = \frac{((\sigma_1 - \sigma_2)v)^n}{n!}h(v)e^{(1-\sigma_1)v} \ge 0$에 적용하여, 만약 수렴횡좌표 $s = \sigma_c$에 특이점이 없다면 테일러 합 $H(\sigma_2) < \infty$가 곧바로 $\int_{v_0}^\infty h(v)e^{(1-\sigma_2)v}\,dv < \infty$ ($\sigma_2 < \sigma_c$)를 뜻하게 되어 $\sigma_c$의 정의에 모순됨을 증명한다.
+1. **[제2장 2.2절 보조정리 2.2(2) (단측 란다우 보조정리 증명)](../../main_proof/02_analytic_reduction.md)**: 정리 A(토넬리 정리)를 $u_n(v) = \frac{((\sigma_1 - \sigma_2)v)^n}{n!}h(v)e^{(1-\sigma_1)v} \ge 0$에 적용하여, 만약 수렴횡좌표 $s = \sigma_c$에 특이점이 없다면 테일러 합 $H(\sigma_2) < \infty$가 곧바로 $\int_{v_0}^\infty h(v)e^{(1-\sigma_2)v}\,dv < \infty$ ($\sigma_2 < \sigma_c$)를 뜻하게 되어 $\sigma_c$의 정의에 모순됨을 증명한다.
 2. **제5장 5.4절 명제 5.6(2) (단일 단계 제트 로그 크기 $s_\infty(a)$와 주항 $s_{\mathrm{main}}$의 선형 항 상쇄)**: 테일러 제트 노름에서 발생하는 $s_\infty(a) = \log(a!) + a\log(M/\Omega)$에 정리 B의 스털링 상계 $\log(a!) \le a\log a - a + 1 + \frac{1}{2}\log a$와 차울라-셀베르그 주기 관계식 $\log\Omega = -1 - c_1 + \log(2\pi/\mathrm{rd}_E)$를 대입하면, 스털링 공식의 **$-a$ 항과** $-\log\Omega$에서 나온 **$+a$ 항이 정확히 상쇄되어** 남는 주항이 레벨 소수 하한 $N \ge N_-$에 의해 흡수된다.

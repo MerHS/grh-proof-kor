@@ -218,7 +218,7 @@ $$
 1^2 \equiv 1, \quad 2^2 \equiv 4, \quad 3^2 \equiv 2, \quad 4^2 \equiv (-3)^2 \equiv 2, \quad 5^2 \equiv (-2)^2 \equiv 4, \quad 6^2 \equiv (-1)^2 \equiv 1 \pmod 7
 $$
 
-놀랍게도 $0$이 아닌 $6$개의 나머지 중 정확히 절반인 $\{1, 2, 4\}$만 제곱수로 나타나고, 나머지 절반인 $\{3, 5, 6\}$은 어떤 정수를 제곱해도 절대 나타나지 않는다. 이는 모든 홀수 소수 $d$에서 보편적인 현상이다. $x, y \in (\mathbb{Z}/d\mathbb{Z})^\times$에 대하여 $x^2 \equiv y^2 \pmod d \iff d \mid (x - y)(x + y) \iff y \equiv \pm x \pmod d$이고, $d$가 홀수 소수이면 $x \not\equiv -x \pmod d$이므로 항상 $\{x, -x\}$ 두 개씩 짝을 지어 같은 제곱수를 만들어 내기 때문이다. 따라서 $d - 1$개의 원소 중 정확히 절반인 $\frac{d - 1}{2}$개가 법 $d$의 제곱수(**이차잉여, Quadratic residue**)가 되고, 나머지 $\frac{d - 1}{2}$개는 제곱수가 아닌 수(**이차비잉여, Quadratic non-residue**)가 된다.
+놀랍게도 $0$이 아닌 $6$개의 나머지 중 정확히 절반인 $\{1, 2, 4\}$만 제곱수로 나타나고, 나머지 절반인 $\{3, 5, 6\}$은 어떤 정수를 제곱해도 절대 나타나지 않는다. 이는 모든 홀수 소수 $d$에서 보편적인 현상이다. $x, y \in (\mathbb{Z}/d\mathbb{Z})^\times$에 대하여 $x^2 \equiv y^2 \pmod d \iff d \mid (x - y)(x + y) \iff y \equiv \pm x \pmod d$이고, $d$가 홀수 소수이면 $x \not\equiv -x \pmod d$이므로 항상 $\{x, -x\}$ 두 개씩 짝을 지어 같은 제곱수를 만들어 내기 때문이다. 따라서 $d - 1$개의 원소 중 정확히 절반인 $\frac{d - 1}{2}$개가 법 $d$의 제곱수인 **이차잉여(Quadratic residue)가** 되고, 나머지 $\frac{d - 1}{2}$개는 제곱수가 아닌 수인 **이차비잉여(Quadratic non-residue)가** 된다.
 
 1798년 아드리앵마리 르장드르(Adrien-Marie Legendre)는 정수 $n$이 홀수 소수 $d$에 대해 어느 쪽에 속하는지를 $+1, -1, 0$ 세 숫자로 알려 주는 **르장드르 기호(Legendre symbol)를** 도입하였다. 주증명에서는 허수 이차체 $K = \mathbb{Q}(\sqrt{-d})$와의 연결 때문에 이 기호를 $\chi_K(n)$으로도 함께 표기한다.
 

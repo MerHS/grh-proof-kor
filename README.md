@@ -226,7 +226,7 @@ flowchart TD
 다행히 본 증명의 아키텍처는 **제4장에서 정리 A, B, C의 진술만 조합하여 전체 증명을 먼저 완결짓고, 제5·6·7장에서 세 정리를 각각 독립적으로 증명하는 모듈형 구조로** 설계되어 있다. 따라서 모든 독자에게 다음의 **2단계 등반 코스를** 강력히 권한다.
 
 1. **1차 등반 — 주 줄기 완주 코스 (`textbook/00~05` + `main_proof` 1~4장)**
-   - 먼저 [`textbook/00_bridge/`](./textbook/00_bridge/README.md) ~ [`textbook/02_analytic_number_theory/`](./textbook/02_analytic_number_theory/README.md)를 읽고 **주증명 제1장과 제2장을** 직접 읽는다. 여기까지 오면 복소평면의 영점 문제가 왜 $R_{q_0}(y) \le y^{-1/2+\varepsilon}$이라는 초등적인 소수 합 상계 문제로 바뀌는지 완전히 자기 것이 된다.
+   - 먼저 [`textbook/00_bridge/`](./textbook/00_bridge/README.md) ~ [`textbook/02_analytic_number_theory/`](./textbook/02_analytic_number_theory/README.md)를 읽고 **주증명 [제1장](./main_proof/01_introduction_and_main_results.md)과 [제2장](./main_proof/02_analytic_reduction.md)을** 직접 읽는다. 여기까지 오면 복소평면의 영점 문제가 왜 $R_{q_0}(y) \le y^{-1/2+\varepsilon}$이라는 초등적인 소수 합 상계 문제로 바뀌는지 완전히 자기 것이 된다.
    - 이어서 [`textbook/03_algebraic_number_theory/`](./textbook/03_algebraic_number_theory/README.md) ~ [`textbook/05_unitary_modular_forms_overview/`](./textbook/05_unitary_modular_forms_overview/README.md)를 읽고 **주증명 제3장과 제4장을** 읽는다. 정리 A, B, C는 '무엇을 입력받아 어떤 부등식을 출력하는 상자인지' 그 의미만 정확히 이해한 채 받아들이면, 제4장에서 거대 주항 $d_T\mathcal{M}$이 소거되며 일반화 리만 가설이 증명되는 **정상 조망을 먼저 완주할** 수 있다.
 2. **2차 등반 — 세 기둥 격파 코스 (`textbook/06~08` + `main_proof` 5~7장)**
    - 전체 퍼즐이 어떻게 맞춰지는지 완벽히 파악한 뒤에는 세 기둥이 왜 참인지 하나씩 뚜껑을 열어 확인할 차례이다.

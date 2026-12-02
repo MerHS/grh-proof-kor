@@ -294,7 +294,7 @@ $$
    |1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\mathrm{Re}(\rho)} \ge 1 - 2^{-\mathrm{Re}(\rho)} > 0
    $$
    따라서 반평면 $\mathrm{Re}(\rho) > 0$ 전체에서 $1 - \alpha p^{-\rho} \neq 0$이다.
-2. 나아가 $|\alpha| \le 1$일 때 만약 $1 - \alpha p^{-s} = 0$이 되는 점 $s \in \mathbb{C}$가 존재한다면, 반드시 $|\alpha| = 1$이고 $\mathrm{Re}(s) = 0$이어야 한다(즉, 영점은 오직 허수축 위에만 놓일 수 있다).
+2. 나아가 $|\alpha| \le 1$일 때 만약 $1 - \alpha p^{-s} = 0$이 되는 점 $s \in \mathbb{C}$가 존재한다면 반드시 $\alpha \neq 0$이고 $\mathrm{Re}(s) = \frac{\log|\alpha|}{\log p} \le 0$이다. 특히 모든 디리클레 지표 값 $\alpha = \chi(p)$처럼 **$|\alpha| \in \{0, 1\}$인 경우**, $1 - \alpha p^{-s} = 0$이면 반드시 $|\alpha| = 1$이고 $\mathrm{Re}(s) = 0$이어야 한다(즉, 영점은 오직 허수축 위에만 놓일 수 있다).
 
 **증명.**
 (1) 복소수 $z := \alpha p^{-\rho}$의 크기를 계산하자. 정리 1.1(2)와 3.1절의 크기 공식에 의해
@@ -310,7 +310,7 @@ $$
 |1 - \alpha p^{-\rho}| \ge 1 - |\alpha| p^{-\mathrm{Re}(\rho)} \ge 1 - 2^{-\mathrm{Re}(\rho)} > 0
 $$
 이므로 $1 - \alpha p^{-\rho} \neq 0$이다.
-(2) 만약 $1 - \alpha p^{-s} = 0$이면 $\alpha p^{-s} = 1$이므로 양변의 절댓값을 취하면 $|\alpha| p^{-\mathrm{Re}(s)} = 1$이다. 만약 $\alpha = 0$이면 좌변이 $0 \neq 1$이라 모순이므로 $0 < |\alpha| \le 1$이다. 따라서 $p^{\mathrm{Re}(s)} = |\alpha| \le 1$로부터 $\mathrm{Re}(s) \le 0$이어야 한다. 그런데 만약 $|\alpha| < 1$이라면 디리클레 지표에서는 $\alpha = \chi(p) = 0$뿐이고(일반적인 $|\alpha| \le 1$에서도 $|\alpha| = 1$인 단위근인 경우를 기준으로 보면), 특히 디리클레 지표 값 $\chi(p)$는 항상 $0$이거나 단위근($|\chi(p)| = 1$)이므로 $|\chi(p)| = 1$이 강제되어 $p^{-\mathrm{Re}(s)} = 1$, 즉 $-\mathrm{Re}(s)\log p = 0$에서($\log p \ge \log 2 > 0$) $\mathrm{Re}(s) = 0$을 얻는다. $\square$
+(2) 만약 $1 - \alpha p^{-s} = 0$이면 $\alpha p^{-s} = 1$이므로 양변의 절댓값을 취하면 $|\alpha| p^{-\mathrm{Re}(s)} = 1$이다. 만약 $\alpha = 0$이면 좌변이 $0 \neq 1$이라 모순이므로 $0 < |\alpha| \le 1$이고, $p^{\mathrm{Re}(s)} = |\alpha| \le 1$의 양변에 자연로그를 취해 $\log p \ge \log 2 > 0$으로 나누면 $\mathrm{Re}(s) = \frac{\log|\alpha|}{\log p} \le 0$이다. 특히 $|\alpha| \in \{0, 1\}$인 경우(예: 모든 디리클레 지표 값 $\alpha = \chi(p)$)에는 $\alpha \neq 0$으로부터 즉시 $|\alpha| = 1$이 강제되므로 $\log|\alpha| = \log 1 = 0$, 즉 $\mathrm{Re}(s) = 0$을 얻는다. $\square$
 
 ![복소 거듭제곱의 진폭·위상 분해와 국소 오일러 인자의 무영점 기하학](../../img/00_bridge/01_complex_power_and_euler_factor.png)
 
@@ -322,7 +322,7 @@ $$
 
 방금 다진 기초만으로도 [`main_proof/`](../../main_proof/README.md)의 시작과 끝을 장식하는 두 핵심 대목의 기하학적·대수적 논리를 직접 읽어 낼 수 있다.
 
-1. **제1장 1.2절 명제 1.3 증명 (우반평면 무영점성 $\implies$ 임계선 정리)**:
+1. **[제1장 1.2절 명제 1.3 증명](../../main_proof/01_introduction_and_main_results.md) (우반평면 무영점성 $\implies$ 임계선 정리)**:
    - 임계띠 조건 $0 < \mathrm{Re}(s) < 1$이 주어지면 왜 자동으로 "비원시 지표의 국소 오일러 인자 영점들이 제외되는가"? 정리 1.5(2)에서 증명했듯이 국소 오일러 인자 $1 - \chi(p)p^{-s}$의 영점은 오직 허수축 $\mathrm{Re}(s) = 0$ 위에만 생길 수 있는데, $0 < \mathrm{Re}(s) < 1$이면 $\mathrm{Re}(s) \neq 0$이므로 임계띠 내부에는 그런 부수적 영점이 절대 침범하지 못한다.
    - 이어서 함수방정식으로 $L(1 - s, \chi^{-1}) = 0$을 얻은 뒤, 우반평면 무영점 가정을 $s$와 $1 - s$에 각각 적용해 $\mathrm{Re}(s) \le \frac{1}{2}$과 $1 - \mathrm{Re}(s) = \mathrm{Re}(1 - s) \le \frac{1}{2}$을 이끌어 내고 $\mathrm{Re}(s) = \frac{1}{2}$로 조이는 과정은 1.2절에서 살펴본 거울 대칭 산술 그대로이다.
 2. **제4장 4.3절 주정리 1.1·1.2의 최종 완결 증명 (Final Closure Proof)**:

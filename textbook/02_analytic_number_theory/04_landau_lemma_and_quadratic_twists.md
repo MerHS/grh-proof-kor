@@ -54,7 +54,7 @@ $$
   $$
   H(s) = \int_{v_0}^{\infty} e^{(\beta - s)v}\,dv - \left(g(s) - \int_0^{v_0} f(v)e^{(1-s)v}\,dv\right) = \frac{e^{(\beta - s)v_0}}{s - \beta} - g(s) + \int_0^{v_0} f(v)e^{(1-s)v}\,dv
   $$
-  이다. 우변은 $\mathrm{Re}(s) > 0$ 전체에서 정의된 유리형 함수이고 좌변 $H(s)$는 $\mathrm{Re}(s) > \sigma_c$에서 정칙이므로, 항등 정리([`01_complex_analysis/01`단원 정리 1.2](../01_complex_analysis/01_holomorphic_and_meromorphic.md))에 의해 위 등식은 $\mathrm{Re}(s) > \max(\sigma_c, 0)$ 전체에서 정칙함수들의 항등식으로 성립한다.
+  이다. 우변은 $\mathrm{Re}(s) > 0$ 전체에서 정의된 유리형 함수이고 좌변 $H(s)$는 $\mathrm{Re}(s) > \sigma_c$에서 정칙이므로, 항등 정리([`01_complex_analysis/01`단원 정리 1.2](../01_complex_analysis/01_holomorphic_and_meromorphic.md))에 의해 위 등식은 $\mathrm{Re}(s) > \max(\sigma_c, \beta)$ 전체에서 정칙함수들의 항등식으로 성립한다.
 
 - **2단계 (귀류법 가정 $\sigma_c > \beta$ 와 토넬리 정리에 의한 실수축 특이점 강제)**:
   만약 $\sigma_c \le \beta$라면 이미 5단계 결론으로 직행하므로, 결론을 부정하여 **$\sigma_c > \beta$ ($> 0$)라고 가정하자.** 먼저 $H(s)$의 유리형 연속(위 분해식의 우변)이 실수 점 $s = \sigma_c$ 근방에서 정칙일 수 없음을 보이자([`01_complex_analysis/03`단원 그림 3.1(b)](../01_complex_analysis/03_gamma_and_laplace_mellin.md)).
@@ -178,16 +178,16 @@ $$
 
 ## 3. 🎯 중간 기착지 1 도달: 주증명 제1장 · 제2장 완독 안내
 
-축하한다. 이로써 [`00_bridge/`](../00_bridge/README.md), [`01_complex_analysis/`](../01_complex_analysis/README.md), 그리고 본 파트 [`02_analytic_number_theory/`](./README.md)에 걸친 **1단계 기초(해석적 환원 트랙)** 가 모두 완성되었다. 이제 독자는 주증명 [`main_proof/`](../../main_proof/README.md)의 **제1장과 제2장 전체를 단 한 줄의 막힘도 없이 처음부터 끝까지 완독할 준비가 끝났다.**
+축하한다. 이로써 [`00_bridge/`](../00_bridge/README.md), [`01_complex_analysis/`](../01_complex_analysis/README.md), 그리고 본 파트 [`02_analytic_number_theory/`](./README.md)에 걸친 **1단계 기초(해석적 환원 트랙)** 가 모두 완성되었다. 이제 독자는 주증명 [`main_proof/`](../../main_proof/README.md)의 **[제1장](../../main_proof/01_introduction_and_main_results.md)과 [제2장](../../main_proof/02_analytic_reduction.md) 전체를 단 한 줄의 막힘도 없이 처음부터 끝까지 완독할 준비가 끝났다.**
 
 주증명 제1~2장의 각 정리·명제·보조정리가 지금까지 배운 어느 단원과 대응하는지 한눈에 점검해 보자.
 
 | 주증명 항목 (`GRH_Proof_EN.tex` 1~2장) | 핵심 수학적 역할 | 직결되는 교과서 단원 |
 | :--- | :--- | :--- |
-| **정리 1.1 · 정리 1.2 · 명제 1.3** | 함수방정식 대칭으로 GRH와 RH를 우반평면 무영점성($\mathrm{Re}(s) > \frac{1}{2}$)으로 환원 | [`01_complex_analysis/03`](../01_complex_analysis/03_gamma_and_laplace_mellin.md), [`02_analytic_number_theory/01`](./01_zeta_and_dirichlet_l_functions.md) |
-| **정리 2.1 (1)~(3)** | $R_q(e^v)$의 이동 라플라스 변환 $\frac{G_q(s)/s - c_q}{s - 1}$, $G_q(1) = c_q$, 단순극점 유수 공식 도출 | [`01_complex_analysis/01~03`](../01_complex_analysis/README.md), [`02_analytic_number_theory/01~02`](./02_von_mangoldt_and_abel_summation.md) |
-| **보조정리 2.2 (1)~(2) · 정리 2.3** | 이차 비틀림 극점 분리 + 단측 란다우 보조정리 $\implies$ **단측 무영점 판정법** ($R_{q_0}(y) \le y^{\beta-1} \implies L(\rho, \psi) \neq 0$) | **본 단원 (`04_landau_lemma_and_quadratic_twists.md`)** |
-| **명제 2.4 (1)~(2) · 정리 2.5** | 립시츠 완만 변화 + 무영점 영역 로그 도함수 경계 + 타우버 정리 $\implies$ 임의 다중로그 감쇠 $|R_q(y)| \le (\log y)^{-B}$ | [`02_analytic_number_theory/02`](./02_von_mangoldt_and_abel_summation.md), [`03`](./03_zero_free_region_and_tauberian.md) |
+| **[정리 1.1 · 정리 1.2 · 명제 1.3](../../main_proof/01_introduction_and_main_results.md)** | 함수방정식 대칭으로 GRH와 RH를 우반평면 무영점성($\mathrm{Re}(s) > \frac{1}{2}$)으로 환원 | [`01_complex_analysis/03`](../01_complex_analysis/03_gamma_and_laplace_mellin.md), [`02_analytic_number_theory/01`](./01_zeta_and_dirichlet_l_functions.md) |
+| **[정리 2.1 (1)~(3)](../../main_proof/02_analytic_reduction.md)** | $R_q(e^v)$의 이동 라플라스 변환 $\frac{G_q(s)/s - c_q}{s - 1}$, $G_q(1) = c_q$, 단순극점 유수 공식 도출 | [`01_complex_analysis/01~03`](../01_complex_analysis/README.md), [`02_analytic_number_theory/01~02`](./02_von_mangoldt_and_abel_summation.md) |
+| **[보조정리 2.2 (1)~(2) · 정리 2.3](../../main_proof/02_analytic_reduction.md)** | 이차 비틀림 극점 분리 + 단측 란다우 보조정리 $\implies$ **단측 무영점 판정법** ($R_{q_0}(y) \le y^{\beta-1} \implies L(\rho, \psi) \neq 0$) | **본 단원 (`04_landau_lemma_and_quadratic_twists.md`)** |
+| **[명제 2.4 (1)~(2) · 정리 2.5](../../main_proof/02_analytic_reduction.md)** | 립시츠 완만 변화 + 무영점 영역 로그 도함수 경계 + 타우버 정리 $\implies$ 임의 다중로그 감쇠 $|R_q(y)| \le (\log y)^{-B}$ | [`02_analytic_number_theory/02`](./02_von_mangoldt_and_abel_summation.md), [`03`](./03_zero_free_region_and_tauberian.md) |
 
 제1장과 제2장을 음미하고 나면 우리의 남은 질문은 오직 단 하나로 압축된다:
 

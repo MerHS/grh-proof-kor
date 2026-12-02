@@ -78,4 +78,4 @@ $$
 
 ## 4. 주증명(`main_proof/`)에서의 활용 위치
 
-1. **제2장 2.2절 보조정리 2.2(1) 및 정리 2.3 증명**: 검사하고자 하는 목표 점 $\rho$ ($\mathrm{Re}(\rho) > \beta > \frac{1}{2}$, $\rho \neq 1$)가 주어질 때마다 $T := |\mathrm{Im}(\rho)|$로 놓아 깨끗한 소수 $d \equiv d_0 \pmod{q_0}$를 하나 선택한다. 그러면 $\{\mathrm{Re}(s) > \beta,\; |\mathrm{Im}(s)| \le T\}$ 안에서 방해꾼 항 $\mathrm{ord}_s E_{\chi\chi_K} = 0$이 완전히 사라져 유수 공식이 $r(s) = \frac{\sum_\chi \mathrm{ord}_s E_\chi}{\varphi(q_0)s(1 - s)}$로 정화되며, 실수축 부호 조건 $r(x) \ge 0$과 목표 점 $\rho$의 비소거 조건이 동시에 확보된다.
+1. **[제2장 2.2절 보조정리 2.2(1) 및 정리 2.3 증명](../../main_proof/02_analytic_reduction.md)**: 검사하고자 하는 목표 점 $\rho$ ($\mathrm{Re}(\rho) > \beta > \frac{1}{2}$, $\rho \neq 1$)가 주어질 때마다 $T := |\mathrm{Im}(\rho)|$로 놓아 깨끗한 소수 $d \equiv d_0 \pmod{q_0}$를 하나 선택한다. 그러면 $\{\mathrm{Re}(s) > \beta,\; |\mathrm{Im}(s)| \le T\}$ 안에서 방해꾼 항 $\mathrm{ord}_s E_{\chi\chi_K} = 0$이 완전히 사라져 유수 공식이 $r(s) = \frac{\sum_\chi \mathrm{ord}_s E_\chi}{\varphi(q_0)s(1 - s)}$로 정화되며, 실수축 부호 조건 $r(x) \ge 0$과 목표 점 $\rho$의 비소거 조건이 동시에 확보된다.

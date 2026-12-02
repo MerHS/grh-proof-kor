@@ -213,9 +213,9 @@ $$
 
 ## 4. 이 단원을 마치면 바로 읽을 수 있는 주증명(`main_proof/`) 대목
 
-1. **제2장 2.1절 정리 2.1(1) 및 2.1(3) 증명 전체**:
+1. **[제2장 2.1절 정리 2.1(1) 및 2.1(3) 증명 전체](../../main_proof/02_analytic_reduction.md)**:
    - 2.1절에서 유도한 $-\frac{L'}{L}(s, \chi) = \frac{\mathbf{1}_{\chi=1}}{s - 1} - \frac{E_\chi'}{E_\chi}(s)$ 공식과 3절에서 직접 계산한 $g(z)$의 유수 공식이 원문의 한 글자도 빠짐없이 그대로 등장한다.
-2. **제2장 2.2절 정리 2.3 (단측 무영점 판정법) 증명**:
+2. **[제2장 2.2절 정리 2.3 (단측 무영점 판정법) 증명](../../main_proof/02_analytic_reduction.md)**:
    - 이차 비틀림 극점 분리(보조정리 2.2(1))로 관심 직사각형 안에서 $\mathrm{ord}_s E_{\chi\chi_K} = 0$을 만든 뒤 $n(s) := \sum_{\chi \bmod q_0} \mathrm{ord}_s E_\chi \in \mathbb{N}$으로 놓으면 유수가 $r(s) = \frac{n(s)}{\varphi(q_0)\,s(1 - s)}$로 단순화된다.
    - 실수 $x > \beta$에서 $\beta < x < 1$이면 $x(1 - x) > 0, n(x) \ge 0 \implies r(x) \ge 0$이고, $x \ge 1$이면 무영점성에 의해 $n(x) = 0 \implies r(x) = 0$임을 확인한 뒤 단측 란다우 보조정리로 $r(\rho) = 0 \implies n(\rho) = 0 \implies \mathrm{ord}_\rho E_\psi = 0 \implies L(\rho, \psi) \neq 0$을 얻는 전 과정을 막힘없이 따라갈 수 있다.
 

@@ -11,7 +11,7 @@
 ## 연결 관계
 
 - **선수 지식**: [`00_bridge/02`단원](../00_bridge/02_modular_arithmetic_and_primes.md), [`01_complex_analysis/`](../01_complex_analysis/README.md)
-- **다음 단계**: **중간 기착지 1** — [`main_proof` 제1장·제2장](../../main_proof/README.md) 완독 후 [`03_algebraic_number_theory/`](../03_algebraic_number_theory/README.md)로 이동
+- **다음 단계**: **중간 기착지 1** — [`main_proof` 제1장](../../main_proof/01_introduction_and_main_results.md) · [제2장](../../main_proof/02_analytic_reduction.md) 완독 후 [`03_algebraic_number_theory/`](../03_algebraic_number_theory/README.md)로 이동
 - **연계 부록**: [`appendix/01_analytic_theorems/`](../../appendix/01_analytic_theorems/README.md) ([함수방정식](../../appendix/01_analytic_theorems/functional_equation_of_l_functions.md), [고전적 무영점 영역·타우버 정리](../../appendix/01_analytic_theorems/classical_zero_free_region.md), [이차 비틀림 영점 밀도](../../appendix/01_analytic_theorems/quadratic_twist_zero_density.md), [토넬리 정리](../../appendix/01_analytic_theorems/tonelli_and_stirling_bounds.md))
 
 ---

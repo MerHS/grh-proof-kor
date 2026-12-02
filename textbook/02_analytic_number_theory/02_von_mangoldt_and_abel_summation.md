@@ -104,7 +104,7 @@ $$
 \lambda_{d,q}(n) = \Lambda(n)\big(1 - \chi_K(n)\big)\frac{1}{\varphi(q)}\sum_{\psi \bmod q} \psi(n) = \frac{1}{\varphi(q)}\sum_{\psi \bmod q}\big(\psi(n) - (\psi\chi_K)(n)\big)\Lambda(n)
 $$
 
-이다. 양변에 $n^{-s}$ ($\mathrm{Re}(s) > 1$)를 곱해 모든 $n \ge 1$에 대해 합산하고 정리 2.1(3)을 적용하자.
+이다($\psi$는 법 $q$의 지표이고 $\psi\chi_K$는 법 $qd$의 지표이므로, $d \mid n$인 소수 거듭제곱 $n = d^k$에서도 $\chi_K(d^k) = 0$과 $(\psi\chi_K)(d^k) = 0$이 동시에 성립해 양변 모두 $\Lambda(d^k)\mathbf{1}_{d^k \equiv 1 \pmod q}$로 정확히 일치한다; 또한 주증명 정리 2.1은 제3장의 설정에 맞추어 $d \equiv 7 \pmod 8$로 적혀 있으나 실제 증명에는 홀수 소수 조건 $d \neq 2$와 $\gcd(q, d) = 1$만 쓰인다). 양변에 $n^{-s}$ ($\mathrm{Re}(s) > 1$)를 곱해 모든 $n \ge 1$에 대해 합산하고 정리 2.1(3)을 적용하자.
 - 앞쪽의 $\sum_{n=1}^\infty \Lambda(n)\psi(n)n^{-s} = -\frac{L'}{L}(s, \psi) = \frac{\mathbf{1}_{\psi=1}}{s - 1} - \frac{E_\psi'}{E_\psi}(s)$에서는 법 $q$의 주지표 **$\psi = 1$일 때 단 한 번** 극점 항 $\frac{1}{s - 1}$이 나온다.
 - 뒤쪽의 $-\sum_{n=1}^\infty \Lambda(n)(\psi\chi_K)(n)n^{-s} = \frac{L'}{L}(s, \psi\chi_K) = -\frac{\mathbf{1}_{\psi\chi_K = 1}}{s - 1} + \frac{E_{\psi\chi_K}'}{E_{\psi\chi_K}}(s)$에서는 [`01`단원 정리 1.3(2)](./01_zeta_and_dirichlet_l_functions.md)에 의해 **어떤 $\psi \bmod q$에 대해서도 $\psi\chi_K$가 법 $qd$의 주지표가 될 수 없으므로** 극점 항이 전부 $0$으로 사라진다.
 
@@ -216,8 +216,8 @@ $$
 
 정리 2.3의 유한·무한 아벨 부분합 공식에 적절한 수열과 가중치만 대입하면 주증명 제2.1절과 제2.3절의 두 핵심 계산이 저절로 풀린다.
 
-1. **주증명 정리 2.1(1)의 두 번째 등식 (이동 멜린 표현 유도)**:
-   $r \in \{0, 1\}$과 $\mathrm{Re}(s) > 2$를 고정하자. 수열을 $a_k := \lambda_{d,q}(k)k^{r-1}$로 놓으면 누적합은 정의에 의해 $A_r(t) = \sum_{k=1}^{\lfloor t \rfloor}\lambda_{d,q}(k)k^{r-1} = \lfloor t \rfloor^r S_r(\lfloor t \rfloor)$...가 아니라 $S_r(t) = t^{-r}\sum_{k=1}^{\lfloor t \rfloor}\lambda_{d,q}(k)k^{r-1}$이므로 **모든 실수 $t \ge 1$에서 정확히 $A_r(t) = t^r S_r(t)$이다.** 정리 2.2(3)($t = e^v$)에 의해 $0 \le A_r(t) \le 2 t^{1+r}$이므로 지수 $\alpha = 1 + r$이다. 한편 $\mathrm{Re}(s) > 2$이므로 $w := s + r - 1$로 놓으면 $\mathrm{Re}(w) > 2 + r - 1 = 1 + r = \alpha$가 만족된다. 정리 2.3(2)를 적용하고 $t = e^v$ ($dt = e^v\,dv$)로 로그 치환하면:
+1. **[주증명 정리 2.1(1)](../../main_proof/02_analytic_reduction.md)의 두 번째 등식 (이동 멜린 표현 유도)**:
+   $r \in \{0, 1\}$과 $\mathrm{Re}(s) > 2$를 고정하자. 수열을 $a_k := \lambda_{d,q}(k)k^{r-1}$로 놓자. $S_r(t) = t^{-r}\sum_{k=1}^{\lfloor t \rfloor}\lambda_{d,q}(k)k^{r-1}$의 정의에서 앞의 나눗셈 인자가 가우스 기호 $\lfloor t \rfloor^r$이 아니라 연속 실수 변수 $t^r$으로 정의되어 있으므로, 양변에 $t^r$을 곱하면 **모든 실수 $t \ge 1$에서 누적합이 정확히 $A_r(t) = \sum_{k=1}^{\lfloor t \rfloor}\lambda_{d,q}(k)k^{r-1} = t^r S_r(t)$가 된다.** 정리 2.2(3)($t = e^v$)에 의해 $0 \le A_r(t) \le 2 t^{1+r}$이므로 지수 $\alpha = 1 + r$이다. 한편 $\mathrm{Re}(s) > 2$이므로 $w := s + r - 1$로 놓으면 $\mathrm{Re}(w) > 2 + r - 1 = 1 + r = \alpha$가 만족된다. 정리 2.3(2)를 적용하고 $t = e^v$ ($dt = e^v\,dv$)로 로그 치환하면:
    $$
    \begin{aligned}
    \sum_{n=1}^{\infty} \lambda_{d,q}(n)n^{-s} &= \sum_{n=1}^{\infty} \big(\lambda_{d,q}(n)n^{r-1}\big)n^{-(s + r - 1)} \\
@@ -258,9 +258,9 @@ $$
 
 ## 3. 이 단원을 마치면 바로 읽을 수 있는 주증명(`main_proof/`) 대목
 
-1. **제2장 2.1절 도입부 전체 및 정리 2.1(1) 증명 완료**:
+1. **[제2장 2.1절 도입부 전체 및 정리 2.1(1) 증명 완료](../../main_proof/02_analytic_reduction.md)**:
    - $R_q(z)$의 양의 부분 동치식, 초등적 메르텐스 상계 $\sum_{n=1}^N \frac{\Lambda(n)}{n} \le 2\log N$, 지수 성장 상계 $|R_q(e^v)| \le (|c_q| + 5)e^v$, 그리고 정리 2.1(1)의 디리클레 급수 및 이동 멜린(라플라스) 등식 두 개가 모두 완성되었다([`01_complex_analysis/`](../01_complex_analysis/README.md)와 합치면 정리 2.1(3)까지 이미 해결되었다).
-2. **제2장 2.3절 명제 2.4(1) 증명 전체 및 제4장 4.3절 정리 4.3 마지막 단락**:
+2. **[제2장 2.3절 명제 2.4(1) 증명 전체](../../main_proof/02_analytic_reduction.md) 및 제4장 4.3절 정리 4.3 마지막 단락**:
    - 2.3절에서 증명한 $|R_q(z) - R_q(y)| \le \frac{13}{y}(z - y)$와 $|R_q(e^v) - R_q(e^u)| \le 26(v - u)$가 명제 2.4(1)의 증명 전문이며, 제4.3절 정리 4.3 말미에서 정수점 상계 $R_{q_0}(\lfloor y \rfloor) \le C\lfloor y \rfloor^{t_0}$를 연속 실수 변수 $y$로 건너뛰게 해 주는 다리 $R_{q_0}(y) \le R_{q_0}(\lfloor y \rfloor) + \frac{13}{\lfloor y \rfloor}(y - \lfloor y \rfloor)$ 역시 바로 이 식이다.
 3. **제4장 4.1절 명제 4.1(1)~(2)의 유한 소수 합 상계와 총 나머지 $\mathrm{rem}$ 분해**:
    - 정리 2.2(1)의 메르텐스 상계를 $\lfloor x_1 \rfloor$에 적용해 $0 \le s_{\mathrm{fin}}(y, \sigma) \le 4y\log x_1 \le y\log b$를 얻고, 2.1절의 양의 부분 표현으로 $\mathrm{rem} = a\big(|\Phi_b|(R_{q_0}(x) - R_{q_0}(x_1)) + |\Phi_a|R_1(x_1)\big)$을 도출하는 계산을 그대로 따라갈 수 있다.

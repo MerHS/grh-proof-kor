@@ -13,7 +13,7 @@
 - **선수 지식**: [`00_bridge/`](../00_bridge/README.md) ([`01`단원](../00_bridge/01_complex_plane_and_euler.md) 필수)
 - **다음 단계**: [`02_analytic_number_theory/`](../02_analytic_number_theory/README.md)
 - **연계 부록**: [`appendix/01_analytic_theorems/`](../../appendix/01_analytic_theorems/README.md) ([코시 해석성·감마함수](../../appendix/01_analytic_theorems/cauchy_analyticity_and_gamma_function.md), [토넬리 정리·스털링 부등식](../../appendix/01_analytic_theorems/tonelli_and_stirling_bounds.md))
-- **직결되는 주증명**: [`main_proof` 제1장·제2장](../../main_proof/README.md)
+- **직결되는 주증명**: [`main_proof` 제1장](../../main_proof/01_introduction_and_main_results.md) · [제2장](../../main_proof/02_analytic_reduction.md)
 
 ---
 
