@@ -6,6 +6,8 @@
 
 - [`plot_style.py`](./plot_style.py): 한국어 폰트, Computer Modern 수식 폰트, 공통 색상 팔레트 및 축 스타일을 정의하는 공용 모듈이다.
 - [`00_bridge/generate_figures.py`](./00_bridge/generate_figures.py): [`textbook/00_bridge/`](../textbook/00_bridge/README.md) 4개 단원의 시각 자료 7종을 `img/00_bridge/`에 렌더링한다.
+- [`01_complex_analysis/generate_figures.py`](./01_complex_analysis/generate_figures.py): [`textbook/01_complex_analysis/`](../textbook/01_complex_analysis/README.md) 3개 단원의 시각 자료 4종을 `img/01_complex_analysis/`에 렌더링한다.
+- [`02_analytic_number_theory/generate_figures.py`](./02_analytic_number_theory/generate_figures.py): [`textbook/02_analytic_number_theory/`](../textbook/02_analytic_number_theory/README.md) 4개 단원의 시각 자료 4종을 `img/02_analytic_number_theory/`에 렌더링한다.
 
 ## 실행 방법
 
