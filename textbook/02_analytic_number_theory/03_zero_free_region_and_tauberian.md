@@ -145,4 +145,4 @@ $$
 2. **제4장 4.3절 정리 4.3 증명(중간 척도 $x_1$ 오차 소거) 및 최종 완결 증명의 $\rho = 1$ 처리**:
    - 정리 4.3에서 정리 2.5를 $B \ge 24/\delta$로 호출하여 $|R_{q_0}(x_1)|, |R_1(x_1)| \le x^{-2}$을 얻는 단계와, 최종 완결 증명 첫머리에서 $\rho = 1, \chi \neq 1$인 경우를 정리 3.1(1)의 $L(1, \chi) \neq 0$으로 즉시 종결짓는 단계를 완벽히 이해할 수 있다.
 
-이제 `textbook/02_analytic_number_theory/`의 대미를 장식할 마지막 단원인 [`04_landau_lemma_and_quadratic_twists.md`](./04_landau_lemma_and_quadratic_twists.md)로 넘어가, 제2장의 심장부인 **단측 란다우 보조정리와 이차 비틀림 극점 분리(보조정리 2.2, 정리 2.3)** 를 완성하자.
+이제 `textbook/02_analytic_number_theory/`의 마지막 단원인 [`04_landau_lemma_and_quadratic_twists.md`](./04_landau_lemma_and_quadratic_twists.md)로 넘어가, 제2장의 핵심 결과인 **단측 란다우 보조정리와 이차 비틀림 극점 분리(보조정리 2.2, 정리 2.3)** 를 살펴보자.

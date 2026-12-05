@@ -102,8 +102,8 @@ $$
 
 ## 4. 주증명(`main_proof/`)에서의 활용 위치
 
-1. **제3.3절 명제 3.3(2) 공부피 상계 및 켤레 쌍대성**:
+1. **[제3장 3.3절 명제 3.3(2) 공부피 상계 및 켤레 쌍대성](../../main_proof/03_admissible_data_and_lattice_heights.md)**:
    - 정리 B에 $X = \mathrm{coord}_{\sigma'}(y)$, $Y = \mathrm{coord}_\sigma(y)$를 대입해 $\mathrm{cov}(y) \le c \implies |\sigma(\det(\langle \Theta_1 y_i, \Theta_1 y_k \rangle))| \le e^c$를 유도한다.
    - 정리 A(2)(아다마르 부등식)로 보조 벡터들의 공부피 $\mathrm{cov}(z) \le n'h$를 얻고, 정리 A(1)(피셔 부등식)로 전체 완비 기저의 공부피 $\mathrm{cov}(y, z) \le c + n'h$를 결합한다(상세 검산은 [`00_bridge/04`단원 3.5절](../../textbook/00_bridge/04_linear_algebra_and_hermitian_spaces.md) 수록).
-2. **제3.3절 정리 3.4(비틀린 격자 곱 공식) 증명 Step 3**: 위 피셔 결합을 $h = b_{\mathrm{short}}$에 적용해 $|\sigma(\mathrm{Gram}(1))| \le \exp(c + n'b_{\mathrm{short}})$를 얻는다.
-3. **제4.3절 정리 4.2(주 부등식) 증명(4)**: 정리 A(1)과 정리 B로 추출한 $n$개의 짧은 선형독립 벡터 $y_1, \dots, y_n$에 아다마르 부등식을 적용하여 공부피 상계 $\mathrm{cov}(y) \le n(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L})$을 도출한다.
+2. **[제3장 3.3절 정리 3.4(비틀린 격자 곱 공식) 증명 Step 3](../../main_proof/03_admissible_data_and_lattice_heights.md)**: 위 피셔 결합을 $h = b_{\mathrm{short}}$에 적용해 $|\sigma(\mathrm{Gram}(1))| \le \exp(c + n'b_{\mathrm{short}})$를 얻는다.
+3. **[제4장 4.3절 정리 4.2(주 부등식) 증명(4)](../../main_proof/04_core_theorems_and_closure.md)**: 정리 A(1)과 정리 B로 추출한 $n$개의 짧은 선형독립 벡터 $y_1, \dots, y_n$에 아다마르 부등식을 적용하여 공부피 상계 $\mathrm{cov}(y) \le n(\mathcal{M} - m\cdot\mathrm{rem} + \mathcal{L})$을 도출한다.

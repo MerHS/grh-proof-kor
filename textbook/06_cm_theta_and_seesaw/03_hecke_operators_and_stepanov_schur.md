@@ -30,7 +30,7 @@
   - 단원 원소 $z_w$ (위수 $N - 1$)들의 곱 $\prod_{w \mid \pi_N}(1 - z_w)$에 의한 분기 공간 표현 $V_X^{\mathrm{ram}} = \mathrm{im}\,\prod(1 - z_w)$
   - 단일 단계 제트 로그 크기 $s_\infty(a) = \log(a!) + a\log(M/\Omega)$와 기댓값 주항 $s_{\mathrm{main}} = a(\log a - \bar{\kappa}_{\log} + c_1)$의 비교
 - **다룰 정리 및 보조정리**:
-  - **스털링 상계(Stirling's bound)** $\log(a!) \le a\log a - a + 1 + \frac{1}{2}\log a$ ([`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)와 주기 로그 $\log\Omega = -1 - c_1 + \log(2\pi / \mathrm{rd}_E)$의 마법 같은 결합:
+  - **스털링 상계(Stirling's bound)** $\log(a!) \le a\log a - a + 1 + \frac{1}{2}\log a$ ([`appendix/01`](../../appendix/01_analytic_theorems/README.md) 연계)와 주기 로그 $\log\Omega = -1 - c_1 + \log(2\pi / \mathrm{rd}_E)$의 결합과 상쇄:
     $$
     s_\infty(a) - s_{\mathrm{main}} \le \big(a\log a - a + a\log M + a + ac_1 - a\log(2\pi/\mathrm{rd}_E)\big) - \big(a\log a - a\bar{\kappa}_{\log} + ac_1\big) + \cdots
     $$

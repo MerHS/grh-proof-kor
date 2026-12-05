@@ -11,7 +11,7 @@
 
 ## 1. 지겔-바일 교환 정사각형 항등식과 사슬 행렬식 인수분해(정리 7.1)
 
-- **도입 동기 및 직관**: $m$번 합성한 선형사상 $\Theta_\vartheta = \Theta_m \circ \dots \circ \Theta_1$은 중간 공간들이 정사각 동형이 아니라 차원이 계속 커지는 직사각 단사 사상들이기 때문에, 원래는 $\det(\Theta_\vartheta^* \Theta_\vartheta)$가 각 단계 행렬식의 곱으로 그냥 쪼개지지 않는다. 그러나 **지겔-바일 교환 정사각형 항등식을** 쓰면 두 단계의 순서를 바꿀 때마다 $L$-함수 비율 스칼라 $R_{i,j}(\vartheta)$만 톡 튀어나오면서 삼각 배열 전체가 단일 단계 행렬식 $Z_j(\vartheta)$들의 곱으로 기적처럼 인수분해된다.
+- **도입 동기 및 직관**: $m$번 합성한 선형사상 $\Theta_\vartheta = \Theta_m \circ \dots \circ \Theta_1$은 중간 공간들이 정사각 동형이 아니라 차원이 계속 커지는 직사각 단사 사상들이기 때문에, 일반적인 선형사상에서는 $\det(\Theta_\vartheta^* \Theta_\vartheta)$가 각 단계 행렬식의 곱으로 바로 분해되지 않는다. 그러나 **지겔-바일 교환 정사각형 항등식을** 쓰면 두 단계의 순서를 바꿀 때마다 $L$-함수 비율 스칼라 $R_{i,j}(\vartheta)$가 분리되면서 삼각 배열 전체가 단일 단계 행렬식 $Z_j(\vartheta)$들의 곱으로 인수분해된다.
 - **설명할 핵심 개념**:
   - **정칙화 지겔-바일 공식(Regularized Siegel–Weil formula)** 및 **랄리스 내적 공식(Rallis inner-product formula)** (Weil 1965, Rallis 1984, Kudla–Rallis 1994, Gan–Qiu–Takeda 2014 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계): 세타 리프트된 형식의 내적이 기저 공간 위의 랄리스 연산자 $\mathcal{R}$과 헤케 $L$-함수 특수값의 곱으로 주어지는 원리
   - 직합 공간 $W = U_1 \oplus U_2$ 위에서 위쪽 경로 $U_1 \to A \to U_2$와 아래쪽 경로 $U_1 \to A' \to U_2$를 잇는 법-매칭 교환 정사각형 항등식(정리 7.1(1))

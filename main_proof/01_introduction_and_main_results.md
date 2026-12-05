@@ -20,7 +20,7 @@
 
 본 논문은 모든 **디리클레 $L$-함수(Dirichlet $L$-function)** 에 대한 **일반화 리만 가설(Generalized Riemann Hypothesis, GRH)과** **리만 제타 함수(Riemann zeta function)** $\zeta(s)$에 대한 **리만 가설(Riemann Hypothesis, RH)의** 자기완결적인(Self-contained) 순수 수학 자연어 증명을 제시한다. 전체 7장의 역할 분담은 다음과 같다.
 
-- **제1장 ~ 제4장 (주 줄기 완결)**: 최상위 정리들을 가중 소수 거듭제곱 합의 **단측 나머지 판정법(One-sided remainder criterion)으로** 환원하는 해석적 단계([제1장](./01_introduction_and_main_results.md)~[제2장](./02_analytic_reduction.md)), **원분 CM 체(Cyclotomic CM field)** 위의 허용 데이터(Admissible data)와 **비틀린 격자 높이 이론(Twisted-lattice height theory)** (제3장), 그리고 세 가지 핵심 산술 정리인 **정리 A, B, C를** 결합해 주 높이항을 상쇄시키고 주 부등식을 완결하는 최종 단계(제4장)를 다룬다.
+- **제1장 ~ 제4장 (주 줄기 완결)**: 최상위 정리들을 가중 소수 거듭제곱 합의 **단측 나머지 판정법(One-sided remainder criterion)으로** 환원하는 해석적 단계([제1장](./01_introduction_and_main_results.md)~[제2장](./02_analytic_reduction.md)), **원분 CM 체(Cyclotomic CM field)** 위의 허용 데이터(Admissible data)와 **비틀린 격자 높이 이론(Twisted-lattice height theory)** ([제3장](./03_admissible_data_and_lattice_heights.md)), 그리고 세 가지 핵심 산술 정리인 **정리 A, B, C를** 결합해 주 높이항을 상쇄시키고 주 부등식을 완결하는 최종 단계([제4장](./04_core_theorems_and_closure.md))를 다룬다.
 - **제5장 ~ 제7장 (세 핵심 기둥의 독립 증명)**: 제4장에서 호출한 세 핵심 산술 정리인 **정리 A** (제5장), **정리 B** (제6장), **정리 C** (제7장) 각각의 완전한 증명을 제공한다.
 
 주정리에 등장하는 기본 대상들의 정확한 정의는 [`textbook/02_analytic_number_theory/01`단원](../textbook/02_analytic_number_theory/01_zeta_and_dirichlet_l_functions.md)에서 자세히 다루었으며, 핵심만 요약하면 다음과 같다.

@@ -34,7 +34,7 @@ $$
 \frac{1}{1 - p^{-s}} = 1 + \frac{1}{p^s} + \frac{1}{p^{2s}} + \frac{1}{p^{3s}} + \cdots \qquad (|p^{-s}| = p^{-\sigma} < 1)
 $$
 
-를 세운 뒤, 모든 소수에 걸쳐 이 괄호들을 곱해 보는 경이로운 실험을 수행했다.
+를 세운 뒤, 모든 소수에 걸쳐 이 괄호들을 곱하는 항등식을 도입했다.
 
 $$
 \left(1 + \frac{1}{2^s} + \frac{1}{4^s} + \frac{1}{8^s} + \cdots\right)\left(1 + \frac{1}{3^s} + \frac{1}{9^s} + \cdots\right)\left(1 + \frac{1}{5^s} + \frac{1}{25^s} + \cdots\right)\cdots
@@ -45,7 +45,7 @@ $$
 - 첫째 괄호에서 $\frac{1}{4^s} = \frac{1}{2^{2s}}$, 둘째 괄호에서 $\frac{1}{3^s}$, 나머지 모든 소수 괄호에서 $1$을 택해 곱하면 지수법칙에 의해 $\frac{1}{(2^2 \cdot 3)^s} = \frac{1}{12^s}$이 나온다.
 - **산술의 기본 정리(Fundamental theorem of arithmetic)** 에 의해 $2$ 이상의 모든 자연수 $n$은 소수들의 거듭제곱 곱 $n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}$으로 **단 한 가지 방식으로만** 소인수분해된다. 따라서 전개식에는 모든 자연수 $n \ge 1$에 대한 $\frac{1}{n^s}$이 **하나도 빠짐없이, 그리고 중복 없이 정확히 한 번씩만** 등장한다.
 
-이 관찰을 유한 절단 체(Sieve) 논리로 엄밀하게 다듬으면 오일러 곱 공식과 함께 우반평면 $\mathrm{Re}(s) > 1$에서의 무영점성이 단번에 증명된다.
+이 관찰을 유한 절단 체(Sieve) 논리로 엄밀하게 정리하면 오일러 곱 공식과 함께 우반평면 $\mathrm{Re}(s) > 1$에서의 무영점성이 증명된다.
 
 **정리 1.1 (리만 제타 함수의 오일러 곱 공식과 $\mathrm{Re}(s) > 1$ 무영점성)**
 실수부가 $1$보다 큰 모든 복소수 $s \in \mathbb{C}$ ($\mathrm{Re}(s) > 1$)에 대하여 다음 **오일러 곱(Euler product)** 항등식이 성립하며, $\zeta(s)$는 $\mathrm{Re}(s) > 1$에서 절대 $0$이 되지 않는다($\zeta(s) \neq 0$).
@@ -60,7 +60,7 @@ $\sigma := \mathrm{Re}(s) > 1$을 고정하고 임의의 절단 자연수 $P \ge
    $$
    \prod_{p \le P} \frac{1}{1 - p^{-s}} = \prod_{p \le P}\left(\sum_{a=0}^{\infty} p^{-as}\right) = \sum_{n \in \mathcal{S}(P)} \frac{1}{n^s}
    $$
-   한편 $1, 2, \dots, P$까지의 모든 자연수는 자명하게 모든 소인수가 $P$ 이하이므로 $\mathcal{S}(P)$에 이미 들어 있다. 따라서 전체 급수 $\zeta(s)$에서 위 부분곱을 빼면 $n \le P$인 항들은 모조리 지워지고 기껏해야 $n > P$인 항들만 남는다.
+   한편 $1, 2, \dots, P$까지의 모든 자연수는 자명하게 모든 소인수가 $P$ 이하이므로 $\mathcal{S}(P)$에 이미 들어 있다. 따라서 전체 급수 $\zeta(s)$에서 위 부분곱을 빼면 $n \le P$인 항들은 모두 소거되고 $n > P$인 항들만 남는다.
    $$
    \left|\zeta(s) - \prod_{p \le P} \frac{1}{1 - p^{-s}}\right| = \left|\sum_{n \notin \mathcal{S}(P)} \frac{1}{n^s}\right| \le \sum_{n = P + 1}^{\infty} \frac{1}{n^\sigma}
    $$
@@ -121,7 +121,7 @@ $$
 > $$
 > c_1 := \mathrm{Re}\,G_1(1) = \mathrm{Re}\frac{L'}{L}(1, \chi_K) - \gamma - 1 = -1 - \left(\gamma - \mathrm{Re}\frac{L'}{L}(1, \chi_K)\right)
 > $$
-> 을 얻는다. 이 낯설어 보이는 상수 $\gamma - \mathrm{Re}\frac{L'}{L}(1, \chi_K)$는 소수 나머지항 $R_1(y)$를 $0$으로 수렴시키기 위해 뺀 상수인데, 놀랍게도 제3.1절과 제5.2절에서 CM 타원곡선의 **차울라-셀베르그 주기(Chowla–Selberg period)** $\Omega = \exp\left(\gamma - \mathrm{Re}\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E} = \exp(-1 - c_1)\frac{2\pi}{\mathrm{rd}_E}$ 속에도 한 치의 오차 없이 똑같은 모양으로 나타나 제5장 명제 5.6의 아르키메데스 주항 계산에서 극적으로 상쇄된다.
+> 을 얻는다. 상수 $\gamma - \mathrm{Re}\frac{L'}{L}(1, \chi_K)$는 소수 나머지항 $R_1(y)$를 $0$으로 수렴시키기 위해 뺀 값인데, 제3.1절과 제5.2절에서 CM 타원곡선의 **차울라-셀베르그 주기(Chowla–Selberg period)** $\Omega = \exp\left(\gamma - \mathrm{Re}\frac{L'}{L}(1, \chi_K)\right)\frac{2\pi}{\mathrm{rd}_E} = \exp(-1 - c_1)\frac{2\pi}{\mathrm{rd}_E}$ 속에도 동일한 형태로 나타나 제5장 명제 5.6의 아르키메데스 주항 계산에서 정확히 상쇄된다.
 
 ![오일러 상수 감마의 적분 기하학과 디리클레 지표 직교성 필터](../../img/02_analytic_number_theory/01_euler_gamma_and_character_filter.png)
 

@@ -35,6 +35,6 @@
   - 정수 지수 $g_\ell := \lfloor \gamma_\ell - \mathrm{err}(\ell) \rfloor$로 만든 유리수 스칼라 **역이득 인자(Inverse gain factor)** $c_B := \prod_{\ell \in \mathcal{S}_{\mathrm{ns}} \cup \{N\}} \ell^{-g_\ell} \in \mathbb{Q}_{>0}$와 정규화된 푸앵카레 사상 $\mathcal{P}_s(\varphi) := c_B |\mathfrak{G}| e_0 s(\mathcal{P}(c_{\mathrm{ss}}^{-1}\varphi))$
 - **다룰 정리 및 보조정리**:
   - 큰 소수에서의 이득 소멸 확인: $\chi_K(l) = 1$이면 $\Lambda_K(l^e) = 0$이고, $l \ge x_1$이면 모든 $e \ge 1$에서 $a/l^e \le a/x_1 \le \kappa(\cdot)$ 및 $\kappa(\sigma)/l^e \le b/x_1 < a/x_1 \le \kappa(\cdot)$이므로 양의 부분 $(\cdot)_+$가 모두 $0$이 되어 $\gamma_l = 0$이다. 특히 척도 부등식 $N \ge b^{101} > x_1$에 의해 레벨 소수에서 무조건 $\gamma_N = 0$이다.
-  - 왜 유리수 $c_B \approx \prod \ell^{-\gamma_\ell} < 1$을 곱하는가?: 제5장에서 리프트된 벡터의 $\ell$-진 노름이 $\ell^{-\gamma_\ell}$만큼 작아지므로(즉 $\ell^{\gamma_\ell}$로 나누어떨어지므로), 분수 $c_B$를 곱해 그 $\ell^{\gamma_\ell}$ 인자를 나누어 내어도 여전히 $\ell$-진 적분성($\le 1$)은 깨지지 않으면서, **아르키메데스(복소수) 크기 제곱은 $c_B^2 \approx \exp(-2\sum \gamma_p \log p)$배만큼 확 줄어드는 마법이** 일어난다.
+  - 왜 유리수 $c_B \approx \prod \ell^{-\gamma_\ell} < 1$을 곱하는가?: 제5장에서 리프트된 벡터의 $\ell$-진 노름이 $\ell^{-\gamma_\ell}$만큼 작아지므로(즉 $\ell^{\gamma_\ell}$로 나누어떨어지므로), 분수 $c_B$를 곱해 그 $\ell^{\gamma_\ell}$ 인자를 나누어 내어도 여전히 $\ell$-진 적분성($\le 1$)은 유지되면서, **아르키메데스(복소수) 크기 제곱은 $c_B^2 \approx \exp(-2\sum \gamma_p \log p)$배만큼 감소한다.**
 - **이 절을 마치면 이해 가능한 `main_proof` 범위**:
   - [`main_proof` 제4장](../../main_proof/README.md) **4.2절 도입부 전체**($\mathcal{E}, \mathcal{L}, I_0, \gamma_l, c_B, \mathcal{P}_s^{(0)}, \mathcal{P}_s$의 정의와 $\gamma_N = 0$ 확인, 그리고 왜 $c_B$ 정규화가 복소 노름 감소와 $\ell$-진 적분성 보존을 동시에 달성하는지)를 완벽히 이해할 수 있다.

@@ -118,7 +118,7 @@ $$
 \end{aligned}
 $$
 
-가 한 치의 빈틈도 없이 도출된다. 왜 $G_q(s)$의 정의 대괄호 끝에 굳이 상수 $-1$이 빼져 있었는지도 이제 투명하게 보인다: 주항 분자를 $1$이 아니라 $s$로 맞추어, 뒤이어 나올 이동 라플라스 변환에서 $\left(\frac{1}{s-1} - \frac{1}{s}\right)\frac{s}{\varphi(q)(s-1)} = \frac{1}{\varphi(q)(s-1)^2}$이 로그 주항의 라플라스 변환과 깔끔히 지워지게 설계한 것이다([`01_complex_analysis/03`단원 2.1절](../01_complex_analysis/03_gamma_and_laplace_mellin.md) 검산 참고).
+가 도출된다. 왜 $G_q(s)$의 정의 대괄호 끝에 상수 $-1$을 빼 두었는지도 분명해진다: 주항 분자를 $1$이 아니라 $s$로 맞추어, 뒤이어 나올 이동 라플라스 변환에서 $\left(\frac{1}{s-1} - \frac{1}{s}\right)\frac{s}{\varphi(q)(s-1)} = \frac{1}{\varphi(q)(s-1)^2}$이 로그 주항의 라플라스 변환과 소거되도록 구성한 것이다([`01_complex_analysis/03`단원 2.1절](../01_complex_analysis/03_gamma_and_laplace_mellin.md) 검산 참고).
 
 ---
 

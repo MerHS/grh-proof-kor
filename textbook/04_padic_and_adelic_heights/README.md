@@ -2,15 +2,15 @@
 
 ## 왜 이 파트를 배우는가?
 
-$0$이 아닌 정수 $n$은 절댓값 $|n| \ge 1$보다 작아질 수 없다. 이 지극히 당연해 보이는 사실 하나가 유리수 $\mathbb{Q}^\times$에서는 **곱 공식(Product formula)**
+$0$이 아닌 정수 $n$은 절댓값 $|n| \ge 1$보다 작아질 수 없다. 이 기본 성질은 유리수체 $\mathbb{Q}^\times$에서 복소수 절댓값 $|\cdot|$과 모든 소수 $p$에서의 $p$-진 절댓값 $|\cdot|_p$를 묶는 **유리수 곱 공식(Product formula)**
 
 $$
 \log |q| + \sum_{p} \log |q|_p = 0
 $$
 
-으로 정교화된다. 즉, 어떤 $0$이 아닌 수 $q$가 수많은 소수 $p$들로 거듭 나누어떨어져 $p$-진 크기 $|q|_p$들이 작아졌다면, 그 대가로 보통의 복소수 크기 $|q|$는 반드시 그만큼 커져야만 한다.
+으로 확장된다. 즉, $0$이 아닌 유리수 $q$가 여러 소수 $p$의 거듭제곱으로 나누어떨어져 $p$-진 크기 $|q|_p$들이 작아졌다면, 합이 $0$을 유지하기 위해 보통의 절댓값 $|q|$는 그만큼 커져야 한다.
 
-본 증명의 제3.3절은 이 단순하고도 절대적인 법칙을 복소 내적공간 $V$ 위의 **비틀린 격자(Twisted lattice)와** 그람 행렬식 $\mathrm{Gram}(\xi)$으로 확장하여 **비틀린 격자 곱 공식(정리 3.4)을** 세운다. 이것이 바로 제4장에서 소수 오차항의 성장을 가로막는 디오판토스 장벽의 본체이다.
+주증명 [제3장 3.3절](../../main_proof/03_admissible_data_and_lattice_heights.md)은 이 원리를 복소 내적공간 $V$ 위의 **비틀린 격자($T$-twisted lattice)** 와 그람 행렬식 $\mathrm{Gram}(\xi)$으로 일반화하여 **비틀린 격자 곱 공식(정리 3.4)** 을 세운다. 이 파트를 마치면 주증명 제3장 3.3절의 모든 정의와 정리(명제 3.2, 명제 3.3, 정리 3.4)를 자력으로 완독할 수 있으며, 제7장 7.4절(정리 C 증명)의 마감 구조를 이해할 수 있다.
 
 ---
 
@@ -18,18 +18,18 @@ $$
 
 - **선수 지식**: [`00_bridge/`](../00_bridge/README.md) ([`03`단원](../00_bridge/03_sets_groups_rings_fields.md), [`04`단원](../00_bridge/04_linear_algebra_and_hermitian_spaces.md)), [`03_algebraic_number_theory/`](../03_algebraic_number_theory/README.md)
 - **다음 단계**: [`05_unitary_modular_forms_overview/`](../05_unitary_modular_forms_overview/README.md)
-- **직결되는 주증명**: [`main_proof` 제3장 (3.3절)](../../main_proof/README.md)
-- **연계 부록**: [`appendix/02_algebra_and_geometry_theorems/`](../../appendix/02_algebra_and_geometry_theorems/README.md)
+- **직결되는 주증명**: [`main_proof` 제3장 (3.3절)](../../main_proof/03_admissible_data_and_lattice_heights.md)
+- **연계 부록**: [`appendix/02_algebra_and_geometry_theorems/`](../../appendix/02_algebra_and_geometry_theorems/README.md) ([아다마르·피셔 부등식](../../appendix/02_algebra_and_geometry_theorems/hadamard_and_fischer_inequalities.md), [스미스 표준형·나카야마 보조정리](../../appendix/02_algebra_and_geometry_theorems/smith_normal_form_and_nakayama.md))
 
 ---
 
-## 세부 단원 목록 (초안 작성 완료 · 본문 집필 예정)
+## 세부 단원 목록
 
-- [ ] [`01_padic_numbers_and_valuations.md`](./01_padic_numbers_and_valuations.md) — **수를 재는 새로운 자: $p$-진 부치, $\overline{\mathbb{Q}}_\ell$, 그리고 유리수 곱 공식**
-  - 두 수의 차가 소수 $p$의 높은 거듭제곱으로 나누어떨어질수록 '가깝다'고 재는 $p$-진 부치(Valuation) $v_p(x)$와 $p$-진 절댓값 $|x|_p = p^{-v_p(x)}$, 덧셈이 최댓값을 넘지 않는 초거리 삼각부등식(Ultrametric triangle inequality) $\|x + y\|_\iota \le \max(\|x\|_\iota, \|y\|_\iota)$을 직관적으로 소개한다. 복소수체 $\mathbb{C}$와 대수적 폐포 $\overline{\mathbb{Q}}_\ell$ 사이의 체 동형사상 $\iota : \mathbb{C} \xrightarrow{\sim} \overline{\mathbb{Q}}_\ell$ 및 부치환 $\mathcal{O}_\iota$의 역할과 유리수 곱 공식을 다룬다.
+- [x] [`01_padic_numbers_and_valuations.md`](./01_padic_numbers_and_valuations.md) — **수를 재는 새로운 자: $p$-진 부치, $\overline{\mathbb{Q}}_\ell$, 그리고 유리수 곱 공식**
+  - 두 수의 차가 소수 $p$의 높은 거듭제곱으로 나누어떨어질수록 가깝게 재는 $p$-진 부치 $v_p(x)$와 $p$-진 절댓값 $|x|_p = p^{-v_p(x)}$, 덧셈에서 최댓값을 넘지 않는 초거리 삼각부등식 $\|x + y\|_\iota \le \max(\|x\|_\iota, \|y\|_\iota)$과 $\mathcal{O}_\iota$-성분 행렬식 상계, 그리고 르장드르의 팩토리얼 부치 공식 $v_p(m!) = \frac{m - s_p(m)}{p - 1}$을 유도한다. 이어서 체 동형사상 $\iota : \mathbb{C} \xrightarrow{\sim} \overline{\mathbb{Q}}_\ell$ 및 부치환 $\mathcal{O}_\iota$의 성질과 유리수 로그 곱 공식, 유계 $\iota$-노름 대수성 판정 및 체 노름 투영 부등식을 증명한다.
 
-- [ ] [`02_modules_colength_and_smith_form.md`](./02_modules_colength_and_smith_form.md) — **가군의 공길이(Colength) 미적분과 스미스 표준형**
-  - 체(Field) 대신 환(Ring) $O$를 스칼라로 쓰는 가군(Module)과 격자(Lattice)의 개념, 부분가군 $N \subseteq M$이 얼마나 작은지 행렬식의 약수 관계로 측정하는 **공길이 가분성(Colength divisibility)** 정의(명제 3.2)를 해설한다. 이산부치환(DVR) 위에서 행렬을 대각화하는 스미스 표준형(Smith normal form, [`appendix/02`](../../appendix/02_algebra_and_geometry_theorems/README.md) 연계)이 왜 공길이와 가군 길이를 연결하는지 살펴본다.
+- [x] [`02_modules_colength_and_smith_form.md`](./02_modules_colength_and_smith_form.md) — **가군의 공길이(Colength) 미적분과 스미스 표준형**
+  - 가환환 $O$ 위의 가군(Module) 개념을 소개하고, 부치 값들이 조밀한 $\mathcal{O}_\iota$ 위에서도 부분가군 $N \subseteq M$의 상대적 크기를 행렬식의 약수 관계로 측정하는 **공길이 가분성(Colength divisibility)** 과 연산 법칙(단조성, 추이성, 당김·밀어내기, 합성 덧셈성 — 명제 3.2(1)–(2))을 증명한다. 이어서 부치 정역 위의 최대 주 아이디얼 피벗 소거와 스미스 표준형([`appendix/02` 스미스 표준형 문서](../../appendix/02_algebra_and_geometry_theorems/smith_normal_form_and_nakayama.md) 연계)을 통해 이산부치환(DVR) 가군 길이 상계 $\ell_O(M/(M \cap N)) \le v(z)$(명제 3.2(3))를 유도한다.
 
-- [ ] [`03_adelic_heights_and_twisted_lattices.md`](./03_adelic_heights_and_twisted_lattices.md) — **아델 높이($\mathrm{ht}$), 공부피($\mathrm{cov}$), 비틀린 격자 곱 공식**
-  - 모든 $\ell$-진 자리 $\iota \mid \ell$와 복소 자기동형사상 $\sigma \in \mathrm{Aut}(\mathbb{C})$를 공통 승수 $\eta \in \mathbb{C}^\times$로 묶어 측정하는 아델 높이(Adelic height) $\mathrm{ht}(\alpha) \le H$의 정의와 덧셈 법칙(명제 3.3)을 차근차근 뜯어본다. 이어서 왜 하나의 고정된 격자 대신 소수 $\ell$마다 허용 가능한 비틀림 사상 $\Theta_\xi$를 갈아끼우는 **비틀린 격자($T$-twisted lattice)를** 도입하는지, 그리고 공부피 $\mathrm{cov}(y)$, 지표 $\mathrm{ind}(y)$, 부피 비 $Z(1)/Z(\xi_\iota)$가 어떻게 $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{vol}}$이라는 하나의 부등식(정리 3.4)으로 합쳐지는지 완벽히 이해한다.
+- [x] [`03_adelic_heights_and_twisted_lattices.md`](./03_adelic_heights_and_twisted_lattices.md) — **아델 높이($\mathrm{ht}$), 공부피($\mathrm{cov}$), 그리고 비틀린 격자 곱 공식**
+  - 복소수 가족 $\alpha = (\alpha_\iota)_{\iota \mid \ell}$를 공통 비영 승수 $\eta \in \mathbb{C}^\times$로 묶어 측정하는 아델 높이 $\mathrm{ht}(\alpha) \le H$의 정의, 음수 높이의 원리, 덧셈 법칙 및 곱 공식 하계(명제 3.3(1))를 다룬다. 이어서 자리마다 허용 비틀림 사상 $\Theta_{\xi_\iota}$를 적용하는 **$T$-비틀린 격자** 의 공리계와 아다마르·피셔 공부피 상계(명제 3.3(2))를 결합하여, **비틀린 격자 곱 공식** $0 \le c + 2\delta + n'(b_{\mathrm{short}} + b_{\mathrm{denom}}) + b_{\mathrm{vol}}$(정리 3.4)의 3단계 증명을 완성한다.

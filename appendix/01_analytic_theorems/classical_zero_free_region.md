@@ -95,6 +95,6 @@ $$
 
 ## 5. 주증명(`main_proof/`)에서의 활용 위치
 
-1. **[제2장 2.1절 정리 2.1(2)](../../main_proof/02_analytic_reduction.md) 및 제4.3절 완결 증명**: 정리 B(1)의 경계 무영점성으로부터 $G_q(s)$가 $\mathrm{Re}(s) \ge 1$에서 정칙임을 얻고, 제4.3절에서 $\rho = 1, \chi \neq 1$인 경우를 $L(1, \chi) \neq 0$으로 즉시 처리한다.
+1. **[제2장 2.1절 정리 2.1(2)](../../main_proof/02_analytic_reduction.md) 및 [제4장 4.3절 완결 증명](../../main_proof/04_core_theorems_and_closure.md)**: 정리 B(1)의 경계 무영점성으로부터 $G_q(s)$가 $\mathrm{Re}(s) \ge 1$에서 정칙임을 얻고, 제4.3절에서 $\rho = 1, \chi \neq 1$인 경우를 $L(1, \chi) \neq 0$으로 즉시 처리한다.
 2. **[제2장 2.3절 명제 2.4(1)~(2)](../../main_proof/02_analytic_reduction.md)**: 정리 A의 체비쇼프 상계 $\psi(t) \le 6t$로부터 $|\mathcal{E}_q(t)| \le 13t$와 립시츠 조건 $|R_q(e^v) - R_q(e^u)| \le 26(v - u)$를 유도하고, 정리 B(2)로부터 $\left|\frac{G_q(s)}{s}\right| \le l^{26}$을 도출한다.
-3. **[제2장 2.3절 정리 2.5](../../main_proof/02_analytic_reduction.md) 및 제4.3절 정리 4.3 증명**: 정리 C를 $f(v) = R_q(e^v)$, $F(s) = G_q(s)/s$에 적용하여 $|R_q(y)| \le (\log y)^{-B}$를 확립하고, 제4.3절에서 $B \ge 24/\delta$를 대입해 중간 척도 $x_1$의 오차항 $|R_{q_0}(x_1)|, |R_1(x_1)| \le x^{-2}$을 소거한다.
+3. **[제2장 2.3절 정리 2.5](../../main_proof/02_analytic_reduction.md) 및 [제4장 4.3절 정리 4.3 증명](../../main_proof/04_core_theorems_and_closure.md)**: 정리 C를 $f(v) = R_q(e^v)$, $F(s) = G_q(s)/s$에 적용하여 $|R_q(y)| \le (\log y)^{-B}$를 확립하고, 제4.3절에서 $B \ge 24/\delta$를 대입해 중간 척도 $x_1$의 오차항 $|R_{q_0}(x_1)|, |R_1(x_1)| \le x^{-2}$을 소거한다.

@@ -1,6 +1,6 @@
 # 제2장. 해석적 환원: 가중 소수 거듭제곱 나머지와 단측 무영점 판정법
 
-> **상위 목차**: [`main_proof/`](./README.md) | **원문 대응**: [`GRH_Proof_EN.tex`](../GRH_Proof_EN.tex) Section 2 | **이전 장**: [제1장: 서론 및 주정리](./01_introduction_and_main_results.md) | **선수 교재**: [`01_complex_analysis/`](../textbook/01_complex_analysis/README.md), [`02_analytic_number_theory/`](../textbook/02_analytic_number_theory/README.md) | **다음 장**: 제3장: 허용 데이터, 원분 CM 체, 비틀린 격자 높이 이론 (`main_proof/` [2부 안내](./README.md))
+> **상위 목차**: [`main_proof/`](./README.md) | **원문 대응**: [`GRH_Proof_EN.tex`](../GRH_Proof_EN.tex) Section 2 | **이전 장**: [제1장: 서론 및 주정리](./01_introduction_and_main_results.md) | **선수 교재**: [`01_complex_analysis/`](../textbook/01_complex_analysis/README.md), [`02_analytic_number_theory/`](../textbook/02_analytic_number_theory/README.md) | **다음 장**: [제3장: 허용 데이터, 원분 CM 체, 비틀린 격자 높이 이론](./03_admissible_data_and_lattice_heights.md)
 
 ---
 
@@ -400,4 +400,4 @@ $$
 | 경계 및 고전적 무영점 영역 로그 도함수 경계, 멱급수 정량적 타우버 정리(정리 2.5) | [`02_analytic_number_theory/03`단원](../textbook/02_analytic_number_theory/03_zero_free_region_and_tauberian.md) | [`classical_zero_free_region.md`](../appendix/01_analytic_theorems/classical_zero_free_region.md) |
 | 단측 란다우 보조정리, 이차 비틀림 극점 분리, 단측 무영점 판정법(정리 2.3) | [`02_analytic_number_theory/04`단원](../textbook/02_analytic_number_theory/04_landau_lemma_and_quadratic_twists.md) | [`quadratic_twist_zero_density.md`](../appendix/01_analytic_theorems/quadratic_twist_zero_density.md) |
 
-이제 **2부(제3장 · 제4장)** 로 나아가기 전에는 [`textbook/03_algebraic_number_theory/`](../textbook/03_algebraic_number_theory/README.md) ~ [`05_unitary_modular_forms_overview/`](../textbook/05_unitary_modular_forms_overview/README.md)를 통해 원분 CM 체 $E = K(\zeta_{q_1})$, 유리수 곱 공식과 비틀린 격자 높이, 그리고 유니타리 보형 형식 사슬의 큰 그림을 차례로 다지면 된다.
+이제 **2부([제3장](./03_admissible_data_and_lattice_heights.md) · [제4장](./04_core_theorems_and_closure.md))** 로 나아가기 전에는 [`textbook/03_algebraic_number_theory/`](../textbook/03_algebraic_number_theory/README.md) ~ [`05_unitary_modular_forms_overview/`](../textbook/05_unitary_modular_forms_overview/README.md)를 통해 원분 CM 체 $E = K(\zeta_{q_1})$, 유리수 곱 공식과 비틀린 격자 높이, 그리고 유니타리 보형 형식 사슬의 큰 그림을 차례로 다지면 된다.

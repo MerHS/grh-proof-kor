@@ -31,12 +31,12 @@
 
 ### 2부: 비틀린 격자 높이 이론과 주 부등식의 상쇄 완결
 
-- [ ] `03_admissible_data_and_lattice_heights.md` — **제3장: 허용 데이터, 원분 CM 체, 비틀린 격자 높이 이론**
+- [x] [`03_admissible_data_and_lattice_heights.md`](./03_admissible_data_and_lattice_heights.md) — **제3장: 허용 데이터, 원분 CM 체, 비틀린 격자 높이 이론**
   - **원문 대응**: Section 3 (Theorem 3.1, Proposition 3.2, Proposition 3.3, Theorem 3.4)
   - **핵심 내용**: 원분 CM 체(Cyclotomic CM field) $E = K(\zeta_{q_1})$ 위의 매개변수 체계와 3단계 절단 척도 $(x, x_1, b, a = xb)$, 구면 베렌트(Behrend) 희소 집합 $\Phi_b$와 지겔-발피시(Siegel–Walfisz) 정리를 통한 허용 데이터(Admissible data)의 존재성 증명. 이어서 가군의 공길이(Colength) 미적분, 아델 높이(Adelic height), 유리수 곱 공식($\log|q| + \sum_p \log|q|_p = 0$)을 결합해 증명의 대수적 심장인 **비틀린 격자 곱 공식(Twisted-lattice product formula, 정리 3.4)을** 증명한다.
   - **선수 교재**: [`textbook/03_algebraic_number_theory/`](../textbook/03_algebraic_number_theory/README.md), [`textbook/04_padic_and_adelic_heights/`](../textbook/04_padic_and_adelic_heights/README.md), [`textbook/05_unitary_modular_forms_overview/`](../textbook/05_unitary_modular_forms_overview/README.md) (`01`~`02`단원)
 
-- [ ] `04_core_theorems_and_closure.md` — **제4장: 세 가지 핵심 산술 정리(A·B·C)와 주증명의 완결**
+- [x] [`04_core_theorems_and_closure.md`](./04_core_theorems_and_closure.md) — **제4장: 세 가지 핵심 산술 정리(A·B·C)와 주증명의 완결**
   - **원문 대응**: Section 4 (Proposition 4.1, Theorems A/B/C 진술, Theorem 4.2, Theorem 4.3, Final Closure Proof)
   - **핵심 내용**: 총 나머지항 $\mathrm{rem}$을 $R_{q_0}(x)$, $R_{q_0}(x_1)$, $R_1(x_1)$로 분해하고, 핵심 산술 정리 A(짧은 적분 형식 상계)·정리 B(차원 덮개)·정리 C(긴 적분 기저 하계)를 결합한다. 양변에서 거대한 주 높이항 $d_T \mathcal{M}$이 **정확히 상쇄(Cancellation)되어** 주 부등식 $m \cdot \mathrm{rem} \le f a \log^5 b$가 도출되고, 이로부터 $R_{q_0}(y) \le y^{-1/2 + \varepsilon}$과 GRH·RH가 최종 완결되는 클라이맥스를 다룬다.
   - **선수 교재**: [`textbook/05_unitary_modular_forms_overview/`](../textbook/05_unitary_modular_forms_overview/README.md) 전체

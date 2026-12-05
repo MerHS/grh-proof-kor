@@ -11,7 +11,7 @@
 ## 연결 관계
 
 - **선수 지식**: [`03_algebraic_number_theory/`](../03_algebraic_number_theory/README.md), [`04_padic_and_adelic_heights/`](../04_padic_and_adelic_heights/README.md)
-- **다음 단계**: **중간 기착지 2 (1차 완주)** — [`main_proof` 제3장·제4장](../../main_proof/README.md) 완독 후, 3부 심화 과정(`06`, `07`, `08`) 중 원하는 기둥으로 진입
+- **다음 단계**: **중간 기착지 2 (1차 완주)** — [`main_proof` 제3장](../../main_proof/03_admissible_data_and_lattice_heights.md)·[제4장](../../main_proof/04_core_theorems_and_closure.md) 완독 후, 3부 심화 과정(`06`, `07`, `08`) 중 원하는 기둥으로 진입
 - **연계 부록**: [`appendix/03_automorphic_and_theta_theorems/`](../../appendix/03_automorphic_and_theta_theorems/README.md)
 
 ---

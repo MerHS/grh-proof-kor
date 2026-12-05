@@ -1,6 +1,6 @@
 # 가우스의 이차상호법칙과 페르마의 두 제곱수 합 정리
 
-> **상위 목차**: [`appendix/02_algebra_and_geometry_theorems/`](./README.md) | **연계 교과서**: [`textbook/00_bridge/02`단원](../../textbook/00_bridge/02_modular_arithmetic_and_primes.md)
+> **상위 목차**: [`appendix/02_algebra_and_geometry_theorems/`](./README.md) | **연계 교과서**: [`textbook/00_bridge/02`단원](../../textbook/00_bridge/02_modular_arithmetic_and_primes.md), [`textbook/03_algebraic_number_theory/02`단원](../../textbook/03_algebraic_number_theory/02_ideals_splitting_and_class_group.md)
 
 ## 출처 문헌 (References)
 
@@ -95,5 +95,5 @@ $$
 
 ## 4. 주증명(`main_proof/`)에서의 활용 위치
 
-1. **제3.1절(1) 고정 매개변수 분해 성질**: $d \equiv 7 \pmod 8$과 $q_0 \mid 2(d + 1)$로부터 $q_1$의 모든 소인수 $p$가 $4p \mid (d + 1)$을 만족함을 보인 뒤, 정리 A(이차상호법칙 및 야코비 기호)를 대입하여 $\chi_K(p) = \left(\frac{p}{d}\right) = \left(\frac{4p}{4p-1}\right) = 1$을 얻는다(상세 풀이는 [`00_bridge/02`단원 3.4절](../../textbook/00_bridge/02_modular_arithmetic_and_primes.md) 수록).
-2. **제3.2절 정리 3.1 증명(3) 레벨 소수 $N$의 원소 분해**: 지겔-발피시 정리로 뽑은 레벨 소수 $N \equiv 1 \pmod{q_2^2}$은 $4 \mid q_2^2$에 의해 $N \equiv 1 \pmod 4$를 만족한다. 여기에 정리 B(페르마의 두 제곱수 합 정리)를 적용해 $N = a_0^2 + b_0^2$로 쓰고, $4 \mid 5040 \mid q_1$ 덕분에 원분 CM 체 정수환 $\mathcal{O}_E$ 안에 $i = \sqrt{-1} = \zeta_{q_1}^{q_1/4} \in \mathcal{O}_E$가 들어 있음을 결합하여 아이디얼이 아닌 진짜 원소 $\pi_N := a_0 + b_0 \sqrt{-1} \in \mathcal{O}_E$로 $N = \pi_N \bar{\pi}_N$을 인수분해한다.
+1. **[제3장 3.1절(1) 고정 매개변수 분해 성질](../../main_proof/03_admissible_data_and_lattice_heights.md)**: $d \equiv 7 \pmod 8$과 $q_0 \mid 2(d + 1)$로부터 $q_1$의 모든 소인수 $p$가 $4p \mid (d + 1)$을 만족함을 보인 뒤, 정리 A(이차상호법칙 및 야코비 기호)를 대입하여 $\chi_K(p) = \left(\frac{p}{d}\right) = \left(\frac{4p}{4p-1}\right) = 1$을 얻는다(상세 풀이는 [`00_bridge/02`단원 3.4절](../../textbook/00_bridge/02_modular_arithmetic_and_primes.md) 수록).
+2. **[제3장 3.2절 정리 3.1 증명(3) 레벨 소수 $N$의 원소 분해](../../main_proof/03_admissible_data_and_lattice_heights.md)**: 지겔-발피시 정리로 뽑은 레벨 소수 $N \equiv 1 \pmod{q_2^2}$은 $4 \mid q_2^2$에 의해 $N \equiv 1 \pmod 4$를 만족한다. 여기에 정리 B(페르마의 두 제곱수 합 정리)를 적용해 $N = a_0^2 + b_0^2$로 쓰고, $4 \mid 5040 \mid q_1$ 덕분에 원분 CM 체 정수환 $\mathcal{O}_E$ 안에 $i = \sqrt{-1} = \zeta_{q_1}^{q_1/4} \in \mathcal{O}_E$가 들어 있음을 결합하여 아이디얼이 아닌 진짜 원소 $\pi_N := a_0 + b_0 \sqrt{-1} \in \mathcal{O}_E$로 $N = \pi_N \bar{\pi}_N$을 인수분해한다.

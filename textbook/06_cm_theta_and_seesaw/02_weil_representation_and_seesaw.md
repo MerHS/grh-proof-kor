@@ -24,7 +24,7 @@
 
 ## 2. 쿠들라 시소 쌍대성과 $m$단계 이산 절단점 붕괴(정리 5.3)
 
-- **도입 동기 및 직관**: 두 개의 이중 환원 쌍 $(G, H')$와 $(G', H)$ ($G \subset G'$, $H \subset H'$)를 엇갈려 연결한 다이어그램을 시소(Seesaw)라고 부른다. 똑같은 이변수 세타 커널을 두고 $G$-적분과 $H$-적분의 순서만 푸비니 정리로 맞바꾸면, '작은 군에서 유도해 큰 군으로 리프트하기'가 '큰 군으로 먼저 리프트한 뒤 작은 군으로 제한하기'로 마법처럼 뒤집힌다.
+- **도입 동기 및 직관**: 두 개의 이중 환원 쌍 $(G, H')$와 $(G', H)$ ($G \subset G'$, $H \subset H'$)를 엇갈려 연결한 다이어그램을 시소(Seesaw)라고 부른다. 동일한 이변수 세타 커널에 대해 $G$-적분과 $H$-적분의 순서를 푸비니 정리로 교환하면, '작은 군에서 유도해 큰 군으로 리프트하기'가 '큰 군으로 먼저 리프트한 뒤 작은 군으로 제한하기'로 전환된다.
 - **설명할 핵심 개념**:
   - **시소 쌍대성(Seesaw duality)** (Kudla 1984 — [`appendix/03`](../../appendix/03_automorphic_and_theta_theorems/README.md) 연계) 다이어그램과 수반 하강 연산자(Adjoint downward operator) 전치
   - 유한 절단점 집합(Cut-points) $\Omega_0 \times \dots \times \Omega_{m-1}$과 허용 사슬 데이터(Chain data) $\Psi$ ($\mathrm{Nm}(\vartheta)$ 밖에서 분모 $1$, $\vartheta = 1$에서 계수 절댓값 합 $\le M^{3f m n_m^2}$)

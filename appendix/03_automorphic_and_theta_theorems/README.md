@@ -8,9 +8,9 @@
   - **출처**: A. Selberg & S. Chowla, *J. Reine Angew. Math.* 227 (1967); G. Shimura (1976); N. M. Katz (1978, 1981); K. Bannai & S. Kobayashi (2010), Bannai–Kobayashi–Yasuda (2017)
   - **활용처**: 제3.1절 주기 상수 $\Omega$, 제5장 명제 5.1~5.2 (진공 슈바르츠 데이터 $\theta^\circ$와 테일러 제트 $p$-진 가분성)
 
-- [ ] `gross_algebraic_modular_forms.md` — **그로스의 완전 정부호 군 위 대수적 보형 형식**
+- [x] [`gross_algebraic_modular_forms.md`](./gross_algebraic_modular_forms.md) — **그로스의 완전 정부호 군 위 대수적 보형 형식**
   - **출처**: B. H. Gross, *Israel J. Math.* 113 (1999), 61–93
-  - **활용처**: 제3~7장 전반 ($U(X_j)$, $U(Y_m)$, $U(W_m)$ 위의 유한차원 보형 형식 공간과 유리수 그람 내적)
+  - **활용처**: [제3장](../../main_proof/03_admissible_data_and_lattice_heights.md)·[제4장](../../main_proof/04_core_theorems_and_closure.md) 및 제5~7장 전반 ($U(X_j)$, $U(Y_m)$, $U(W_m)$ 위의 유한차원 보형 형식 공간과 유리수 그람 내적)
 
 - [ ] `kudla_seesaw_and_siegel_weil_rallis.md` — **쿠들라 시소 쌍대성, 정칙화 지겔-바일 공식, 랄리스 내적 공식**
   - **출처**: A. Weil (1965); S. S. Kudla (1984); S. Rallis (1984); S. S. Kudla & S. Rallis, *Ann. of Math.* 140 (1994); W. T. Gan, Y. Qiu & S. Takeda, *Invent. Math.* 198 (2014)

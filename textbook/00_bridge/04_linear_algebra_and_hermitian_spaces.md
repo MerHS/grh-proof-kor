@@ -217,7 +217,7 @@ $$
 $$
 를 얻는다. 마지막으로 $0 \neq v \in V$이면 $\Theta$가 단사이므로 $\Theta v \neq 0$이고, 따라서 $\langle v, \Theta^* \Theta v \rangle_V = \|\Theta v\|_S^2 > 0$이다. 즉 $A$는 양정부호 에르미트 행렬이므로 모든 고유값이 양의 실수여서 $Z = \det(\Theta^* \Theta) = \det A > 0$이다. $\square$
 
-> **왜 이 공식이 제3.3절 정리 3.4에서 기적을 일으키는가?**: 비틀린 격자에는 비틀림 지표 $\xi \in T$마다 서로 다른 사상 $\Theta_\xi : V \to S(\xi)$가 달려 있다. 출발 공간 $V$의 추상적 기저 부피 $D_0 := \det(\langle w_i, w_k \rangle_V) > 0$는 직접 계산하기 어렵지만 **$\xi$에 전혀 의존하지 않는다.** 따라서 정리 4.4에 의해 $\mathrm{Gram}(1) = Z(1) D_0$와 $\mathrm{Gram}(\xi) = Z(\xi) D_0$를 나누는 순간 미지의 $D_0$가 통째로 약분되어 $\mathrm{Gram}(1) = \mathrm{Gram}(\xi) \cdot \frac{Z(1)}{Z(\xi)}$라는 깔끔한 비례식만 남게 된다.
+> **제3.3절 정리 3.4에서의 활용 원리**: 비틀린 격자에는 비틀림 지표 $\xi \in T$마다 서로 다른 사상 $\Theta_\xi : V \to S(\xi)$가 달려 있다. 출발 공간 $V$의 추상적 기저 부피 $D_0 := \det(\langle w_i, w_k \rangle_V) > 0$는 직접 계산하기 어렵지만 **$\xi$에 의존하지 않는다.** 따라서 정리 4.4에 의해 $\mathrm{Gram}(1) = Z(1) D_0$와 $\mathrm{Gram}(\xi) = Z(\xi) D_0$를 나누면 미지의 $D_0$가 약분되어 $\mathrm{Gram}(1) = \mathrm{Gram}(\xi) \cdot \frac{Z(1)}{Z(\xi)}$라는 비례식만 남게 된다.
 
 ### 3.4 아다마르 부등식, 피셔 블록 부등식, 외거듭제곱 코시-슈바르츠
 
@@ -272,7 +272,7 @@ $$
    $$
    \Big|\sigma\big(\det(\langle \Theta_1 y_i, \Theta_1 y_k \rangle)\big)\Big|^2 = \big|\det(X^* G_0 Y)\big|^2 \le \det(X^* G_0 X)\det(Y^* G_0 Y) \le e^c \cdot e^c = e^{2c}
    $$
-   이므로 양변에 제곱근을 취해 $|\sigma(\det(\langle \Theta_1 y_i, \Theta_1 y_k \rangle))| \le e^c$가 한 치의 빈틈도 없이 증명된다.
+   이므로 양변에 제곱근을 취해 $|\sigma(\det(\langle \Theta_1 y_i, \Theta_1 y_k \rangle))| \le e^c$가 증명된다.
 
 ---
 

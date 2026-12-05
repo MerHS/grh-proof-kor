@@ -5,7 +5,7 @@
 
 ## 단원 개요
 
-이 단원은 **1차 등반(주증명 1장~4장 완주)의 마지막 관문이다.** 두 유니타리 군 사이에서 보형 형식을 옮기는 **세타 리프트** $\Theta_\vartheta$가 어떻게 목표 공간 $V_Y$ 위에 [`04_padic_and_adelic_heights/03`단원](../04_padic_and_adelic_heights/03_adelic_heights_and_twisted_lattices.md)에서 배운 비틀린 격자를 장착시키는지 살펴보고, 정리 A·B·C가 제4.3절에서 맞물릴 때 왜 거대 높이항 $d_T\mathcal{M}$이 한 치의 오차도 없이 상쇄되어 일반화 리만 가설이 증명되는지 모든 수식 조각을 맞춰 본다.
+이 단원은 **1차 등반(주증명 1장~4장 완주)의 마지막 단계이다.** 두 유니타리 군 사이에서 보형 형식을 옮기는 **세타 리프트** $\Theta_\vartheta$가 어떻게 목표 공간 $V_Y$ 위에 [`04_padic_and_adelic_heights/03`단원](../04_padic_and_adelic_heights/03_adelic_heights_and_twisted_lattices.md)에서 배운 비틀린 격자를 부여하는지 살펴보고, 정리 A·B·C가 제4.3절에서 결합될 때 거대 높이항 $d_T\mathcal{M}$이 정확히 상쇄되어 일반화 리만 가설이 증명되는 수식 과정을 확인한다.
 
 ---
 
